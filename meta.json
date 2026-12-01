@@ -1,0 +1,26 @@
+{
+  "slug": "chzmlighting",
+  "source": "https://www.chzmlighting.com/",
+  "title": "CHZM Lighting — LED & Solar Lighting Manufacturer | OEM/ODM Wholesale",
+  "h1": "",
+  "css": [
+    "/chzmlighting/assets/0003-base.css",
+    "/chzmlighting/assets/0053-component-cart-items.css",
+    "/chzmlighting/assets/0055-component-predictive-search.css",
+    "/chzmlighting/assets/0001-css2",
+    "/chzmlighting/assets/0006-otsb-style.min.css",
+    "/chzmlighting/assets/0004-smi-base.min.css",
+    "/chzmlighting/assets/0002-order-button.css",
+    "/chzmlighting/assets/0058-component-list-menu.css",
+    "/chzmlighting/assets/0056-component-search.css",
+    "/chzmlighting/assets/0054-component-menu-drawer.css",
+    "/chzmlighting/assets/0057-component-cart-notification.css",
+    "/chzmlighting/assets/0060-component-price.css",
+    "/chzmlighting/assets/0059-component-mega-menu.css",
+    "/chzmlighting/assets/0007-chzm-landing.css",
+    "/chzmlighting/assets/0015-primy-form-driver.css",
+    "/chzmlighting/assets/inline-1.css",
+    "/chzmlighting/assets/fonts-extra.css"
+  ],
+  "assets": 61
+}
