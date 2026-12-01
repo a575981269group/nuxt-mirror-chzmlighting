@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://www.chzmlighting.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://www.chzmlighting.com/collections/led-strip-lights.atom"/>
+  <title>chzmlighting</title>
+  <updated>2025-10-12T06:47:22-04:00</updated>
+  <author>
+    <name>chzmlighting</name>
+  </author>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137207017709</id>
+    <published>2025-10-12T06:47:22-04:00</published>
+    <updated>2025-10-12T06:47:22-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/led-light-strip"/>
+    <title>Customizable LED Light Strip</title>
+    <s:type>Indoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/1.jpg?v=1762173000"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Indoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Customizable LED light strip with wire or no-wire options, adjustable length, bead count, color, and double-row configuration. Ideal for indoor lighting projects.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>customizable lighting</s:tag>
+    <s:tag>decorative lighting</s:tag>
+    <s:tag>indoor lighting</s:tag>
+    <s:tag>LED strip lights</s:tag>
+    <s:tag>wholesale</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137207017709</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137202036973</id>
+    <published>2025-10-12T06:45:59-04:00</published>
+    <updated>2025-10-12T06:45:59-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/dc-24v-12v-light-strip"/>
+    <title>24V LED Strip Light Indoor Decor</title>
+    <s:type>LED Strip Lights</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/1_83854d1e-22c6-456e-a9d7-d3ee5ef7141e.png?v=1762253781"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>LED Strip Lights<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Flexible 12V/24V LED strip light with 2835 chips and bright output for indoor decorative lighting. Factory wholesale and OEM available.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Decorative Lighting</s:tag>
+    <s:tag>Indoor Lighting</s:tag>
+    <s:tag>LED Strip Light</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137202036973</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

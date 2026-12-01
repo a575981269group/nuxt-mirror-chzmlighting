@@ -1,0 +1,412 @@
+
+  
+  
+      
+
+    body .smi-section,
+body  .smi-color-scheme_1 {
+    --color-background: 255,255,255;
+    --color-background-alpha: 1.0;
+    
+        --gradient-background: #ffffff;
+    
+    --color-foreground: 0,0,0;
+    --color-subtext: 0,0,0;
+    --color-shadow: 0,0,0;
+    --color-button: 0,0,0;
+    --color-button-text: 255,255,255;
+    --color-secondary-button: 255,255,255;
+    --color-secondary-button-text: 0,0,0;
+    --color-link: 0,0,0;
+    --color-badge-border: 0,0,0;
+    }
+
+    
+body  .smi-color-scheme_2 {
+    --color-background: 252,248,245;
+    --color-background-alpha: 1.0;
+    
+        --gradient-background: #fcf8f5;
+    
+    --color-foreground: 0,0,0;
+    --color-subtext: 0,0,0;
+    --color-shadow: 0,0,0;
+    --color-button: 0,0,0;
+    --color-button-text: 252,248,245;
+    --color-secondary-button: 252,248,245;
+    --color-secondary-button-text: 0,0,0;
+    --color-link: 0,0,0;
+    --color-badge-border: 0,0,0;
+    }
+
+    
+body  .smi-color-scheme_3 {
+    --color-background: 40,40,40;
+    --color-background-alpha: 1.0;
+    
+        --gradient-background: #282828;
+    
+    --color-foreground: 255,255,255;
+    --color-subtext: 255,255,255;
+    --color-shadow: 255,255,255;
+    --color-button: 255,255,255;
+    --color-button-text: 40,40,40;
+    --color-secondary-button: 40,40,40;
+    --color-secondary-button-text: 255,255,255;
+    --color-link: 255,255,255;
+    --color-badge-border: 255,255,255;
+    }
+
+    
+body  .smi-color-scheme_4 {
+    --color-background: 99,81,63;
+    --color-background-alpha: 1.0;
+    
+        --gradient-background: #63513f;
+    
+    --color-foreground: 255,255,255;
+    --color-subtext: 255,255,255;
+    --color-shadow: 255,255,255;
+    --color-button: 255,255,255;
+    --color-button-text: 99,81,63;
+    --color-secondary-button: 99,81,63;
+    --color-secondary-button-text: 255,255,255;
+    --color-link: 255,255,255;
+    --color-badge-border: 255,255,255;
+    }
+
+    
+body  .smi-color-scheme_5 {
+    --color-background: 91,63,44;
+    --color-background-alpha: 1.0;
+    
+        --gradient-background: #5b3f2c;
+    
+    --color-foreground: 255,255,255;
+    --color-subtext: 255,255,255;
+    --color-shadow: 255,255,255;
+    --color-button: 255,255,255;
+    --color-button-text: 91,63,44;
+    --color-secondary-button: 91,63,44;
+    --color-secondary-button-text: 255,255,255;
+    --color-link: 255,255,255;
+    --color-badge-border: 255,255,255;
+    }
+
+    
+body  .smi-color-scheme_6 {
+    --color-background: 255,255,255;
+    --color-background-alpha: 1.0;
+    
+        --gradient-background: #ffffff;
+    
+    --color-foreground: 0,0,0;
+    --color-subtext: 0,0,0;
+    --color-shadow: 0,0,0;
+    --color-button: 0,0,0;
+    --color-button-text: 255,255,255;
+    --color-secondary-button: 255,255,255;
+    --color-secondary-button-text: 0,0,0;
+    --color-link: 0,0,0;
+    --color-badge-border: 0,0,0;
+    }
+
+    
+body  .smi-color-scheme_7 {
+    --color-background: 255,255,255;
+    --color-background-alpha: 1.0;
+    
+        --gradient-background: #ffffff;
+    
+    --color-foreground: 0,0,0;
+    --color-subtext: 0,0,0;
+    --color-shadow: 0,0,0;
+    --color-button: 0,0,0;
+    --color-button-text: 255,255,255;
+    --color-secondary-button: 255,255,255;
+    --color-secondary-button-text: 0,0,0;
+    --color-link: 0,0,0;
+    --color-badge-border: 0,0,0;
+    }
+
+    
+body  .smi-color-scheme_8 {
+    --color-background: 255,255,255;
+    --color-background-alpha: 1.0;
+    
+        --gradient-background: #ffffff;
+    
+    --color-foreground: 0,0,0;
+    --color-subtext: 0,0,0;
+    --color-shadow: 0,0,0;
+    --color-button: 0,0,0;
+    --color-button-text: 255,255,255;
+    --color-secondary-button: 255,255,255;
+    --color-secondary-button-text: 0,0,0;
+    --color-link: 0,0,0;
+    --color-badge-border: 0,0,0;
+    }
+
+    
+body  .smi-color-scheme_9 {
+    --color-background: 255,255,255;
+    --color-background-alpha: 1.0;
+    
+        --gradient-background: #ffffff;
+    
+    --color-foreground: 0,0,0;
+    --color-subtext: 0,0,0;
+    --color-shadow: 0,0,0;
+    --color-button: 0,0,0;
+    --color-button-text: 255,255,255;
+    --color-secondary-button: 255,255,255;
+    --color-secondary-button-text: 0,0,0;
+    --color-link: 0,0,0;
+    --color-badge-border: 0,0,0;
+    }
+
+    
+body  .smi-color-scheme_10 {
+    --color-background: 255,255,255;
+    --color-background-alpha: 1.0;
+    
+        --gradient-background: #ffffff;
+    
+    --color-foreground: 0,0,0;
+    --color-subtext: 0,0,0;
+    --color-shadow: 0,0,0;
+    --color-button: 0,0,0;
+    --color-button-text: 255,255,255;
+    --color-secondary-button: 255,255,255;
+    --color-secondary-button-text: 0,0,0;
+    --color-link: 0,0,0;
+    --color-badge-border: 0,0,0;
+    }
+
+body .smi-section, body .smi-color-scheme_1, body .smi-color-scheme_2, body .smi-color-scheme_3, body .smi-color-scheme_4, body .smi-color-scheme_5, body .smi-color-scheme_6, body .smi-color-scheme_7, body .smi-color-scheme_8, body .smi-color-scheme_9, body .smi-color-scheme_10 {
+    color: rgba(var(--color-foreground), 1);
+    background-color: rgba(var(--color-background), var(--color-background-alpha, 1));
+}
+          
+  
+      
+
+
+body .smi-section {
+
+--font-heading-scale: 1.0;
+
+  --font-heading-scale-max: 1.0;
+
+--heading-line-height-scale: 1.0;
+--heading-letter-spacing-scale: 0.4px;
+--heading-text-case:unset;
+--font-body-scale: 1.0;
+--body-line-height-scale: 1.0;
+--body-letter-spacing-scale: 0.3px;
+--body-line-height: calc((1 + .8 /1.0) * 1.0);
+--button-font-family: var(--font-body-family);
+--button-text-case: uppercase; --price-font-family: var(--font-body-family);
+--menu-font-family: var(--font-body-family);
+--subheading-font-family: var(--font-body-family);
+}
+
+          
+  
+      
+    body .smi-section {
+        --h1-font-size: 44;
+        --h2-font-size: 34;
+        --h3-font-size: 26;
+        --h4-font-size: 20;
+        --h5-font-size: 16;
+        --h6-font-size: 14;
+        --h1-font-size-xs: 40;
+        --h2-font-size-xs: 30;
+        --h3-font-size-xs: 22;
+        --h4-font-size-xs: 20;
+        --h5-font-size-xs: 16;
+        --h6-font-size-xs: 14;
+        --button-font-size: 14;
+        --button-font-weight: 500;
+        --subheading-font-size: 14;
+        --subheading-font-weight: 400;
+        --badge-font-size: 14;
+        --badge-font-weight: 400;
+        --menu-font-size: 14;
+        --menu-font-weight: 500;
+        --price-font-size-xl: 24;
+        --price-font-size-lg: 18;
+        --price-font-size-md: 16;
+        --price-font-weight: 400;
+        --button-letter-spacing-scale: 0.7px;
+        --subheading-letter-spacing-scale: 0px;
+        --badge-letter-spacing-scale: 0px;
+        --menu-letter-spacing-scale: 0.8px;
+        --price-letter-spacing-scale: 0px;
+    }
+          
+  
+      
+              body .smi-section {
+    --page-width: 1200px;
+    --page-width-margin: 0rem;
+    --spacing-sections-desktop: 0px;
+    --spacing-sections-mobile: 0px;
+    --spacing-elements: 1.0;
+    --grid-desktop-vertical-spacing: 30px;
+    --grid-desktop-horizontal-spacing: 30px;
+    --grid-mobile-vertical-spacing: 15px;
+    --grid-mobile-horizontal-spacing: 15px;
+}
+@media screen and (min-width: 992px){
+    body .smi-section{
+        --spacing-elements: 1.0;
+    }
+}
+          
+  
+      
+              body .smi-section {
+    --buttons-scale: 1.0;
+    --buttons-radius: 0px;
+    --buttons-radius-outset: 0px;
+    --buttons-border-width: 1px;
+    --buttons-border-opacity: 0.8;
+    --buttons-shadow-opacity: 0.2;
+    --buttons-shadow-visible: 0;
+    
+    --buttons-shadow-horizontal-offset: 0px;
+    --buttons-shadow-vertical-offset: 0px;
+    --buttons-shadow-blur-radius: 0px;
+    --buttons-border-offset: 0.3px;
+}
+          
+  
+      
+              body .smi-section {
+    
+    --variant-pills-border-width-min: 1px;
+    --border-product-button-20: 0.2;
+    --variant-pills-border-width-20-min: 1px;
+    
+    --variant-pills-border-width: 1px;
+    --variant-pills-radius: 0px;
+    --variant-pills-shadow-opacity: 0.0;
+    
+    --variant-pills-shadow-horizontal-offset: px;
+    --variant-pills-shadow-vertical-offset: px;
+    --variant-pills-shadow-blur-radius: px;
+}
+          
+  
+      
+              body .smi-section {
+--inputs-radius: 0px;
+--inputs-border-width: 1px;
+--inputs-border-opacity: 0.55;
+--inputs-shadow-opacity: 0.2;
+
+--inputs-shadow-horizontal-offset: 0px;
+--inputs-margin-offset: 0px;
+--inputs-shadow-vertical-offset: 0px;
+--inputs-shadow-blur-radius: 0px;
+--inputs-radius-outset: 0px;
+--inputs-shadow-visible: 0;
+}
+          
+  
+      
+body .smi-section {
+--svg-stroke-width: 0.5;
+--svg-width: 24.0px;
+--svg-height: 24.0px;
+--icon-scale: 1.0;
+}
+          
+  
+      
+              body .smi-section {
+--product-card-image-padding: 0px;
+--product-card-corner-radius: 0px;
+--product-card-text-alignment: ;
+--product-card-border-width: 0px;
+--product-card-border-opacity: 0.55;
+--product-card-shadow-opacity: 0.2;
+--product-card-shadow-visible: 0;
+
+--product-card-shadow-horizontal-offset: 0px;
+--product-card-shadow-vertical-offset: 0px;
+--product-card-shadow-blur-radius: 0px;
+}
+          
+  
+      
+              body .smi-section {
+--badge-corner-radius: 40px;
+--color-badge-foreground: 255,255,255;
+--color-badge-background: 208,23,23;
+--color-sold-badge-foreground: 255,255,255;
+--color-sold-badge-background: 140,140,140;
+}
+          
+  
+      
+              body .smi-section {
+    --blog-card-image-padding: 0px;
+    --blog-card-corner-radius: 0px;
+    --blog-card-border-width: 0px;
+    --blog-card-border-opacity: 0.55;
+    --blog-card-shadow-opacity: 0.2;
+    --blog-card-shadow-visible: 1;
+    
+    --blog-card-shadow-horizontal-offset: 0px;
+    --blog-card-shadow-vertical-offset: 0px;
+    --blog-card-shadow-blur-radius: 0px;
+}
+          
+  
+      
+              body .smi-section {
+    --text-boxes-border-opacity: 0.55;
+    --text-boxes-border-width: 0px;
+    
+        --text-boxes-border-width-min: 1px;
+        
+    --text-boxes-radius: 0px;
+    --text-boxes-shadow-opacity: 0.2;
+    --text-boxes-shadow-visible: 0;
+    
+    --text-boxes-shadow-horizontal-offset: 0px;
+    --text-boxes-shadow-vertical-offset: 0px;
+    --text-boxes-shadow-blur-radius: 0px;
+}
+          
+  
+      
+              body .smi-section {
+--media-border-opacity: 0.55;
+--media-border-width: 0px;
+--media-radius: 0px;
+--media-shadow-opacity: 0.2;
+
+--media-shadow-horizontal-offset: 0px;
+--media-shadow-vertical-offset: 0px;
+--media-shadow-blur-radius: 0px;
+--media-shadow-visible: 1;
+}
+          
+  
+      
+              body .smi-section {
+--popup-border-width: 1px;
+--popup-border-opacity: 0.1;
+--popup-corner-radius: 0px;
+--popup-shadow-opacity: 0.2;
+
+--popup-shadow-horizontal-offset: 0px;
+--popup-shadow-vertical-offset: 0px;
+--popup-shadow-blur-radius: 0px;
+}
+      
+  

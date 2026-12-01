@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://www.chzmlighting.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://www.chzmlighting.com/collections/led-night-lamp.atom"/>
+  <title>chzmlighting</title>
+  <updated>2025-10-12T06:46:16-04:00</updated>
+  <author>
+    <name>chzmlighting</name>
+  </author>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137202954477</id>
+    <published>2025-10-12T06:46:16-04:00</published>
+    <updated>2025-10-12T06:46:16-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/led-night-light"/>
+    <title>Touch Dimmable LED Night Light</title>
+    <s:type>Indoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/6391ace427ade714b70fb966024ae804_176c295f-ab25-4c87-9206-95391fddc579.jpg?v=1762238389"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Indoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Convenient touch-sensitive LED night light with three color modes: white, natural, and warm light. Features stepless dimming and low 1.2W power consumption for bedrooms, hallways, and bedside use.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Dimmable Light</s:tag>
+    <s:tag>Indoor Lighting</s:tag>
+    <s:tag>LED Night Light</s:tag>
+    <s:tag>Touch Lamp</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137202954477</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

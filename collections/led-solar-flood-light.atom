@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://www.chzmlighting.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://www.chzmlighting.com/collections/led-solar-flood-light.atom"/>
+  <title>chzmlighting</title>
+  <updated>2025-10-12T06:46:12-04:00</updated>
+  <author>
+    <name>chzmlighting</name>
+  </author>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137202757869</id>
+    <published>2025-10-12T06:46:12-04:00</published>
+    <updated>2025-10-12T06:46:12-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/high-lumen-led-solar-flood-light"/>
+    <title>100W-500W Solar LED Flood Light Outdoor</title>
+    <s:type>Outdoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/6391ace427ade714b70fb966024ae804_805df63b-8d9b-4b75-b586-fd6135d7b546.avif?v=1762249883"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Outdoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Solar LED flood light available from 100W to 500W with aluminum housing and large-capacity battery options for outdoor applications. Factory wholesale and OEM/ODM support. Request a quote today.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>LED Flood Light</s:tag>
+    <s:tag>Outdoor Lighting</s:tag>
+    <s:tag>Solar Flood Light</s:tag>
+    <s:tag>Solar Lighting</s:tag>
+    <s:tag>Wholesale</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137202757869</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137199087853</id>
+    <published>2025-10-12T06:45:08-04:00</published>
+    <updated>2025-10-12T06:45:08-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/ultra-bright-led-solar-flood-light"/>
+    <title>Ultra-Bright Solar LED Flood Light, Outdoor Waterproof Security Lamp</title>
+    <s:type>Outdoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/6391ace427ade714b70fb966024ae804_73208709-35dd-4aca-9bb3-5d9b5638b85b.avif?v=1762250796"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Outdoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>High-power solar flood light available in multiple wattages from 100W to 500W, with aluminum housing and separate solar battery options. Designed for outdoor security, gardens, yards, pathways, and large-area illumination with energy-saving solar operation.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>garden light</s:tag>
+    <s:tag>LED flood light</s:tag>
+    <s:tag>outdoor lighting</s:tag>
+    <s:tag>security light</s:tag>
+    <s:tag>solar flood light</s:tag>
+    <s:tag>solar LED lamp</s:tag>
+    <s:tag>waterproof floodlight</s:tag>
+    <s:tag>yard light</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137199087853</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

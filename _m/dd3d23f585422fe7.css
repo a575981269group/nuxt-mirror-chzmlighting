@@ -1,0 +1,27 @@
+
+.cc{font-family:'Barlow',sans-serif}
+.cc *{box-sizing:border-box;margin:0;padding:0}
+.cc-w{max-width:1280px;margin:0 auto;padding:0 24px}
+.cc-hero{padding:60px 24px 48px;background:#f8f8f8;border-bottom:1px solid #e8e8e8}
+.cc-hero-inner{max-width:1280px;margin:0 auto}
+.cc-crumb{font-size:12px;color:#999;margin-bottom:18px}
+.cc-crumb a{color:#999;text-decoration:none}
+.cc-h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(2rem,4vw,3.5rem);font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#121212;margin-bottom:10px}
+.cc-desc{font-size:15px;color:#666;max-width:640px;line-height:1.7}
+.cc-toolbar{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid #e8e8e8;margin-bottom:32px;flex-wrap:wrap;gap:12px}
+.cc-count{font-size:13px;color:#888}
+.cc-sort{padding:9px 14px;border:1px solid #ddd;font-family:'Barlow',sans-serif;font-size:13px;background:#fff;cursor:pointer}
+.cc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:60px}
+.cc-card{background:#fff;border:1px solid #e8e8e8;transition:border-color .3s,box-shadow .3s;text-decoration:none;display:block;position:relative}
+.cc-card:hover{border-color:#c70b0b;box-shadow:0 8px 28px rgba(0,0,0,.1)}
+.cc-card-img{aspect-ratio:1;overflow:hidden;background:#f8f8f8;position:relative}
+.cc-card-img img{width:100%;height:100%;object-fit:cover;transition:transform .55s cubic-bezier(.16,1,.3,1)}
+.cc-card:hover .cc-card-img img{transform:scale(1.06)}
+.cc-card-tag{position:absolute;top:10px;left:10px;font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;background:#c70b0b;color:#fff}
+.cc-card-body{padding:18px 16px}
+.cc-card-title{font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#121212;margin-bottom:10px}
+.cc-card-cta{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#c70b0b;display:flex;align-items:center;gap:6px;transition:gap .25s}
+.cc-card:hover .cc-card-cta{gap:10px}
+.cc-empty{text-align:center;padding:80px 20px;grid-column:1/-1}
+@media(max-width:900px){.cc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.cc-grid{grid-template-columns:1fr}}

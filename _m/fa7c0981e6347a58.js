@@ -1,0 +1,8 @@
+
+  window.ShopifyAnalytics = window.ShopifyAnalytics || {};
+  window.ShopifyAnalytics.meta = window.ShopifyAnalytics.meta || {};
+  window.ShopifyAnalytics.meta.currency = 'CNY';
+  var meta = {"products":[{"id":9137199382765,"gid":"gid:\/\/shopify\/Product\/9137199382765","vendor":"yiwu-jiehui-lighting-electrical-appliance-co-ltd-en","type":"","handle":"adjustable-pro-led-track-light-series","variants":[{"id":48862202527981,"price":0,"name":"Adjustable LED Track Light for Commercial Spaces","public_title":null,"sku":null}],"remote":false},{"id":9137202168045,"gid":"gid:\/\/shopify\/Product\/9137202168045","vendor":"yiwu-jiehui-lighting-electrical-appliance-co-ltd-en","type":"Indoor Lighting","handle":"magnetic-track-light","variants":[{"id":48862208065773,"price":0,"name":"Magnetic Track LED Light","public_title":null,"sku":null}],"remote":false},{"id":9137204166893,"gid":"gid:\/\/shopify\/Product\/9137204166893","vendor":"yiwu-jiehui-lighting-electrical-appliance-co-ltd-en","type":"LED Track Lights","handle":"led-track-lights","variants":[{"id":48862211997933,"price":0,"name":"Compact LED Track Light, Aluminium Housing","public_title":null,"sku":null}],"remote":false},{"id":9137204232429,"gid":"gid:\/\/shopify\/Product\/9137204232429","vendor":"yiwu-jiehui-lighting-electrical-appliance-co-ltd-en","type":"LED Track Lights","handle":"led-spot-lighting","variants":[{"id":48862212096237,"price":0,"name":"LED Spot Light","public_title":null,"sku":null}],"remote":false}],"page":{"pageType":"collection","resourceType":"collection","resourceId":462327808237,"requestId":"7be26caf-29a7-4980-b8bb-fbdf0b8ac7e8-1796118221"}};
+  for (var attr in meta) {
+    window.ShopifyAnalytics.meta[attr] = meta[attr];
+  }

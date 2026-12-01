@@ -1,0 +1,138 @@
+
+  
+  #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD {
+    
+      --colors-text-link: 255, 255, 255;
+    
+    
+      width: 100%;
+      z-index: 99;
+      transition: top 0.3s ease;
+      position: sticky;
+      top: 0;
+    
+  }
+  
+
+  #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD.no-sticky-header,
+  #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD.sticky-under-header.no-sticky-header {
+    top:0;
+  }
+  
+.shopify-section-header-sticky ~ #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD.sticky-under-header,
+.shopify-section-header-sticky ~ #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD {
+  top: calc(var(--header-height, 60px) - 1px) /* cần xác định chiều cao header */
+}
+#shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD.sticky-top {
+  top:0;
+}
+.shopify-section-header-hidden ~ #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD {
+  top: 0!important;
+}
+#shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD ~ .shopify-section-header-sticky {
+  
+}
+
+#shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD.sticky-under-header {
+  top: calc(var(--header-height, 60px) - 1px) /* cần xác định chiều cao header */
+  position: sticky; /* Cần thiết để `top` hoạt động */
+}
+#shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD  a {
+  
+    --colors-text-link: var(255, 255, 255);
+    color: #ffffff
+  
+
+}
+.section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD {
+    --duration : s;
+    --direction: normal;--colors-text: ,,;
+    
+--colors-line-and-border: 255, 255, 255;
+    
+    }
+    
+    .bg-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD {
+      background: #616161;
+    
+    }
+    .section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD .icon-stick-bar,
+    .section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD .header-contact__icon,
+    .section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD .splide__arrow {
+      
+       color: #ffffff;
+      
+    }
+    .section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD .text-sticky-bar,
+    .section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD .contact-text {
+      
+       color: #ffffff;
+      
+      font-size: 14px;
+      line-height:14px;
+    }
+    .space-blocks-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD {
+      padding-inline-end: 20px;
+      padding-inline-start: 20px;
+    } 
+    #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD .splide__slide {
+        width: 100%;
+      }
+    @media (min-width: 768px){
+      #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD .otsb_sticky_announcement {
+        display: flex;
+      }
+      #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD .announcement-col-2 {
+        width: 80%;
+      }
+    }
+    @media (min-width: 1020px) {
+      #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD .splide__slide {
+        width: auto;
+      }
+      .space-blocks-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD.splide__slide {
+        flex-shrink: unset;
+      }
+      .section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD .text-sticky-bar,
+      .section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD .contact-text {
+        font-size: 14px;
+        line-height: 14px; 
+      }
+      #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD .otsb_sticky_announcement {
+        max-width: 1200px;
+        margin:0 auto;
+      }
+      .space-blocks-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD {
+      padding-inline-end: 45px;
+      padding-inline-start: 0;
+      }
+      .section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD .phone_number {
+        
+        
+          padding-left: 45px;
+        
+      }
+      .space-blocks-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD.last-item-sticky {
+        padding-inline-end: 0px;
+      }
+      .space-blocks-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD.first-item-sticky {
+        padding-inline-start: 0;
+      }
+      
+      
+    .section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD .announcement-col-3 a {
+      
+      justify-content: right;
+      
+    }
+    #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD .text-sticky-bar {
+      width: calc(100% - px);
+    }
+  }
+  @media (min-width: 1200px) {
+    #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD .announcement-col-2 {
+      width: auto;
+    }
+    
+  }
+  

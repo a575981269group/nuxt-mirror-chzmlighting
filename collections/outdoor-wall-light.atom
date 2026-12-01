@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://www.chzmlighting.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://www.chzmlighting.com/collections/outdoor-wall-light.atom"/>
+  <title>chzmlighting</title>
+  <updated>2026-06-03T01:27:26-04:00</updated>
+  <author>
+    <name>chzmlighting</name>
+  </author>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9390611267821</id>
+    <published>2026-06-03T01:27:26-04:00</published>
+    <updated>2026-06-03T01:27:26-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/solar-wall-light"/>
+    <title>Solar Wall Light Outdoor</title>
+    <s:type>Outdoor Lighting</s:type>
+    <s:vendor>chzmlighting</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/LED.jpg?v=1780464349"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>chzmlighting<br>
+        <strong>Type: </strong>Outdoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Energy-saving solar wall light with efficient solar panel and rechargeable battery. Designed for outdoor walls, entrances, yards, and wholesale lighting projects.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Outdoor Lighting</s:tag>
+    <s:tag>Solar Light</s:tag>
+    <s:tag>Solar Wall Light</s:tag>
+    <s:tag>Wall Lamp</s:tag>
+    <s:tag>Wholesale</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9390611267821</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9390575288557</id>
+    <published>2026-06-02T22:54:11-04:00</published>
+    <updated>2026-06-02T22:54:11-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/solar-garden-light"/>
+    <title>Solar Garden Light Outdoor</title>
+    <s:type>Outdoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/7_c644eb22-8967-4eef-a4d4-d3f9d1d90f8e.jpg?v=1780455005"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Outdoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>All-in-one solar garden light with automatic charging and dusk-to-dawn lighting. Ideal for gardens, pathways, landscapes, and wholesale outdoor projects. OEM and factory supply available.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Landscape Light</s:tag>
+    <s:tag>Outdoor Lighting</s:tag>
+    <s:tag>Solar Garden Light</s:tag>
+    <s:tag>Solar Light</s:tag>
+    <s:tag>Wholesale</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9390575288557</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137206132973</id>
+    <published>2025-10-12T06:47:08-04:00</published>
+    <updated>2025-10-12T06:47:08-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/outdoor-wall-light-rgb"/>
+    <title>RGB Outdoor Wall Light</title>
+    <s:type>Outdoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/6391ace427ade714b70fb966024ae804_b798f5a7-7ff6-4630-8414-1a198255c8da.avif?v=1762249188"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Outdoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>RGB outdoor wall light with aluminum construction, IP66 waterproof rating, and multiple voltage options for decorative exterior lighting. Ideal for facades, gardens, patios, and architectural accents. Factory direct supply available.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>decorative lighting</s:tag>
+    <s:tag>IP66</s:tag>
+    <s:tag>outdoor lighting</s:tag>
+    <s:tag>RGB wall light</s:tag>
+    <s:tag>waterproof</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137206132973</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137206067437</id>
+    <published>2025-10-12T06:47:07-04:00</published>
+    <updated>2025-10-12T06:47:07-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/led-wall-light"/>
+    <title>Outdoor LED Wall Light</title>
+    <s:type>Outdoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/6391ace427ade714b70fb966024ae804_115393a8-ecd5-4866-a47c-bc9b4b956521.avif?v=1762249080"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Outdoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Durable outdoor LED wall light with aluminum housing and IP66 waterproof isolated driver. Available in 10W with 3000K, 4000K, or 6500K color temperatures for flexible exterior lighting. Suitable for patios, entrances, gardens, and building facades.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>exterior lighting</s:tag>
+    <s:tag>IP66 light</s:tag>
+    <s:tag>LED wall light</s:tag>
+    <s:tag>outdoor lighting</s:tag>
+    <s:tag>waterproof wall light</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137206067437</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137204068589</id>
+    <published>2025-10-12T06:46:34-04:00</published>
+    <updated>2025-10-12T06:46:34-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/outdoor-wall-light"/>
+    <title>Outdoor Wall Light</title>
+    <s:type>Outdoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/6391ace427ade714b70fb966024ae804_5f5f60c2-bb68-4609-8e6c-6e2dfce50eee.avif?v=1762249609"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Outdoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Outdoor wall light with durable aluminum body, IP66 waterproof protection, and selectable color temperatures for dependable exterior illumination. Suitable for residential and commercial outdoor spaces. Available for factory supply and wholesale orders.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>IP66</s:tag>
+    <s:tag>outdoor lighting</s:tag>
+    <s:tag>outdoor wall light</s:tag>
+    <s:tag>waterproof</s:tag>
+    <s:tag>wholesale</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137204068589</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

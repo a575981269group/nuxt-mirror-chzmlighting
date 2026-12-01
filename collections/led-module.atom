@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://www.chzmlighting.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://www.chzmlighting.com/collections/led-module.atom"/>
+  <title>chzmlighting</title>
+  <updated>2025-10-12T06:47:12-04:00</updated>
+  <author>
+    <name>chzmlighting</name>
+  </author>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137206329581</id>
+    <published>2025-10-12T06:47:12-04:00</published>
+    <updated>2025-10-12T06:47:12-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/led-module"/>
+    <title>Adjustable LED Module for Lighting Fixtures</title>
+    <s:type>Indoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/1_dbf32d20-7dae-4ad3-9785-d0df38954980.jpg?v=1762173569"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Indoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>High-performance LED module available in 6W, 12W, and 18W options with color temperatures from 3000K to 10000K. Compact sizes include 110×20mm and 130×20mm, ideal for upgrading LED lighting systems.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Indoor Lighting</s:tag>
+    <s:tag>LED Module</s:tag>
+    <s:tag>Lighting Accessories</s:tag>
+    <s:tag>OEM Lighting</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137206329581</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137204789485</id>
+    <published>2025-10-12T06:46:46-04:00</published>
+    <updated>2025-10-12T06:46:46-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/customizable-led-module-light-source"/>
+    <title>Custom LED Signage Module Light Source</title>
+    <s:type></s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/6391ace427ade714b70fb966024ae804_a475b132-111b-414b-bcbb-592e4f8bf1d3.jpg?v=1762253190"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Custom LED module light source for signage applications with stable performance, reliable quality and OEM support. Factory wholesale available. Request a quote today.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>custom signage</s:tag>
+    <s:tag>LED lamp</s:tag>
+    <s:tag>LED module</s:tag>
+    <s:tag>signage lighting</s:tag>
+    <s:tag>wholesale</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137204789485</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

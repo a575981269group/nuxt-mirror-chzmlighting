@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://www.chzmlighting.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://www.chzmlighting.com/collections/led-office-light.atom"/>
+  <title>chzmlighting</title>
+  <updated>2026-04-25T05:07:31-04:00</updated>
+  <author>
+    <name>chzmlighting</name>
+  </author>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9354608476397</id>
+    <published>2026-04-25T05:07:31-04:00</published>
+    <updated>2026-04-25T05:07:31-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/chzm-anti-glare-led-grill-panel-light-72w-96w-595x595mm-recessed-office-ceiling-light-ugr-19-low-glare-lighting"/>
+    <title>96W Anti-Glare LED Panel Light for Office</title>
+    <s:type>Indoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/ZT0.png?v=1777107786"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Indoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>72W/96W anti-glare LED panel light with UGR&lt;19 and 595x595mm recessed design for office lighting. Factory wholesale with OEM customization available. Request a quote today.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Anti-Glare Panel Light</s:tag>
+    <s:tag>LED Panel Light</s:tag>
+    <s:tag>Office Lighting</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9354608476397</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137198596333</id>
+    <published>2025-10-12T06:45:00-04:00</published>
+    <updated>2025-10-12T06:45:00-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/custom-prooffice-led-energy-saver-light"/>
+    <title>Energy-Saving LED Office Ceiling Light</title>
+    <s:type>Indoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/1_2.jpg?v=1769400226"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Indoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Custom pro office LED ceiling light designed for commercial workspaces. Delivers efficient, high-quality illumination with a modern design suited for offices, meeting rooms, and business interiors.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Ceiling Light</s:tag>
+    <s:tag>Commercial Lighting</s:tag>
+    <s:tag>Energy-Saving Light</s:tag>
+    <s:tag>LED Office Light</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137198596333</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

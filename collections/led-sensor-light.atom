@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://www.chzmlighting.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://www.chzmlighting.com/collections/led-sensor-light.atom"/>
+  <title>chzmlighting</title>
+  <updated>2025-10-12T06:47:02-04:00</updated>
+  <author>
+    <name>chzmlighting</name>
+  </author>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137205739757</id>
+    <published>2025-10-12T06:47:02-04:00</published>
+    <updated>2025-10-12T06:47:02-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/induction-lamp"/>
+    <title>11W LED Sensor Lamp Indoor Motion Light</title>
+    <s:type>Indoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/1_fdf8bf87-5e1e-4517-9fef-a538c3df7696.jpg?v=1762173863"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Indoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>11W LED sensor lamp with sound control and 56 LED beads for automatic indoor lighting. Factory wholesale, request a quote today.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Indoor Lighting</s:tag>
+    <s:tag>LED Lamp</s:tag>
+    <s:tag>Motion Sensor Light</s:tag>
+    <s:tag>Sensor Lamp</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137205739757</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137205248237</id>
+    <published>2025-10-12T06:46:53-04:00</published>
+    <updated>2025-10-12T06:46:53-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/induction-led-ceiling-light"/>
+    <title>18W LED Ceiling Light with Motion Sensor</title>
+    <s:type>Indoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/1_994a0fbf-779d-4712-9dcd-8791cce83ccd.jpg?v=1762174601"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Indoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>18W LED ceiling light with 3-8m motion sensing range, 40-second delay, and 300mm size. An energy-saving solution for indoor lighting applications. Request factory pricing today.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Indoor Lighting</s:tag>
+    <s:tag>LED Ceiling Light</s:tag>
+    <s:tag>Motion Sensor Light</s:tag>
+    <s:tag>Sensor Ceiling Light</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137205248237</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137205149933</id>
+    <published>2025-10-12T06:46:53-04:00</published>
+    <updated>2025-10-12T06:46:53-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/adar-induction-garage-light-tube"/>
+    <title>18W Radar Sensor Garage Light Tube</title>
+    <s:type>Indoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/1_247d463c-735b-414b-8dba-9a131ad54a28.jpg?v=1762174619"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Indoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>18W radar induction garage light tube with a 5-8m sensing distance and durable aluminum body. Ideal for sensor-based garage and indoor lighting. Request a wholesale quote today.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Garage Light</s:tag>
+    <s:tag>Indoor Lighting</s:tag>
+    <s:tag>Radar Sensor Light</s:tag>
+    <s:tag>Sensor Light</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137205149933</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137205084397</id>
+    <published>2025-10-12T06:46:51-04:00</published>
+    <updated>2025-10-12T06:46:51-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/fire-emergency-ceiling-light"/>
+    <title>Fire Emergency Ceiling Light with Voice Control</title>
+    <s:type>Indoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/1_a9b61214-8092-4052-b0fe-a31269bcbeff.jpg?v=1762174693"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Indoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Fire emergency ceiling light with voice control, 90-minute backup time and 320mm surface diameter. Factory wholesale available. Request a quote now.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>ceiling light</s:tag>
+    <s:tag>emergency light</s:tag>
+    <s:tag>indoor lighting</s:tag>
+    <s:tag>safety lighting</s:tag>
+    <s:tag>voice control</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137205084397</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137205051629</id>
+    <published>2025-10-12T06:46:51-04:00</published>
+    <updated>2025-10-12T06:46:51-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/induction-downlight"/>
+    <title>18W Induction LED Downlight with Motion Sensor</title>
+    <s:type>Indoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/1_0637a1d3-8d96-4649-b028-3aa89e43612c.jpg?v=1762174713"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Indoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Energy-saving 18W induction LED downlight with built-in motion sensor for efficient indoor lighting. Suitable for homes, offices, and commercial spaces. Factory wholesale available; request a quote today.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Indoor Lighting</s:tag>
+    <s:tag>LED Downlight</s:tag>
+    <s:tag>Motion Sensor Light</s:tag>
+    <s:tag>Sensor Downlight</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137205051629</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137204887789</id>
+    <published>2025-10-12T06:46:48-04:00</published>
+    <updated>2025-10-12T06:46:48-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/fire-emergency-ceiling-sensor-light"/>
+    <title>Fire Emergency Sensor Ceiling Light with Voice Control</title>
+    <s:type>Indoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/6391ace427ade714b70fb966024ae804_6840da77-7b72-40db-a640-ba00382e7aa8.jpg?v=1762174862"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Indoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Fire emergency sensor ceiling light with voice control and 90-minute backup time for reliable safety lighting. Factory wholesale. Request OEM pricing.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>ceiling light</s:tag>
+    <s:tag>emergency light</s:tag>
+    <s:tag>safety lighting</s:tag>
+    <s:tag>sensor light</s:tag>
+    <s:tag>voice control</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137204887789</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137203609837</id>
+    <published>2025-10-12T06:46:27-04:00</published>
+    <updated>2025-10-12T06:46:27-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/led-induction-wardrobe-light"/>
+    <title>LED Induction Wardrobe Light</title>
+    <s:type>Indoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/b58ce7b99582c961375527c3c6b27ebb_62a8060f-2ae8-47f0-8381-f06fee90454e.png?v=1762236469"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Indoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Smart LED wardrobe light with induction sensing, three-color light change, and stepless dimming. Ideal for closets, cabinets, and other indoor storage spaces.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>dimmable lighting</s:tag>
+    <s:tag>indoor lighting</s:tag>
+    <s:tag>LED closet light</s:tag>
+    <s:tag>motion sensor light</s:tag>
+    <s:tag>wardrobe light</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137203609837</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137203314925</id>
+    <published>2025-10-12T06:46:22-04:00</published>
+    <updated>2025-10-12T06:46:22-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/induction-lamp-holder-wholesale"/>
+    <title>Indoor Motion Sensor Lamp Holder</title>
+    <s:type>Indoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/6391ace427ade714b70fb966024ae804_ea49fe88-5159-4d4a-9d1e-b09c3aa9668c.jpg?v=1762237241"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Indoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Energy-saving indoor induction lamp holder with motion sensor control, designed for durable performance and factory wholesale supply. OEM support available. Request a quote today.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>energy saving</s:tag>
+    <s:tag>indoor lighting</s:tag>
+    <s:tag>induction lamp holder</s:tag>
+    <s:tag>motion sensor light</s:tag>
+    <s:tag>OEM wholesale</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137203314925</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137200169197</id>
+    <published>2025-10-12T06:45:25-04:00</published>
+    <updated>2025-10-12T06:45:25-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/induction-wall-light-wholesale"/>
+    <title>220V Induction Wall Light Emergency Indoor</title>
+    <s:type>Indoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/1_4df4c920-b5f1-4422-97de-6340c04a1d21.jpg?v=1762242461"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Indoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>220V induction wall light with 5-8m sensing, sound control, and 90-minute emergency backup. Wholesale supply. Request a quote today.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Emergency Lighting</s:tag>
+    <s:tag>Indoor Lighting</s:tag>
+    <s:tag>Induction Wall Light</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137200169197</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137199907053</id>
+    <published>2025-10-12T06:45:21-04:00</published>
+    <updated>2025-10-12T06:45:21-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/induction-switch"/>
+    <title>86x86mm Motion Sensor Switch for Smart Lighting</title>
+    <s:type>Indoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/1_1dc0a88f-1354-443b-830d-83773444bb16.jpg?v=1762242094"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Indoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>86x86mm motion sensor switch with 120° sensing angle, 5-8m detection range, and 200W load support. Factory wholesale with OEM customization available. Request a quote today.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Induction Switch</s:tag>
+    <s:tag>Motion Sensor Switch</s:tag>
+    <s:tag>Smart Lighting</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137199907053</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.chzmlighting.com/products/9137199874285</id>
+    <published>2025-10-12T06:45:20-04:00</published>
+    <updated>2025-10-12T06:45:20-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.chzmlighting.com/products/radar-sensor-bulb"/>
+    <title>Radar Sensor LED Bulb</title>
+    <s:type>Indoor Lighting</s:type>
+    <s:vendor>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/1_9a3653ae-d499-4a0b-ab90-274a59480a72.jpg?v=1762243430"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yiwu-jiehui-lighting-electrical-appliance-co-ltd-en<br>
+        <strong>Type: </strong>Indoor Lighting<br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Radar Sensor LED Bulb with advanced motion-sensing technology for automatic illumination. Compact 12W design in 70 x 130 mm size, ideal for energy-saving indoor lighting in homes, hallways, stairways, and utility areas.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Energy Saving</s:tag>
+    <s:tag>Indoor Lighting</s:tag>
+    <s:tag>LED Sensor Light</s:tag>
+    <s:tag>Motion Sensor Bulb</s:tag>
+    <s:variant>
+      <id>https://www.chzmlighting.com/products/9137199874285</id>
+      <title>Default Title</title>
+      <s:price currency="CNY">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>
