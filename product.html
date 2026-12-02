@@ -4,37 +4,37 @@
 `,r===13&&de(t,o+1)===10&&(o+=1),n=o+1)}return n===0?t:e+H(t,n)},xo=t=>{try{return It(xn(t))}catch{return""}},Oo=(t,e,n)=>{let o;try{o=Ie(t,e)}catch{return}try{let r=new b(n.href),s=new _n;return Jt(o,(l,u)=>{bn(s,It(u),typeof l=="string"?It(l):xo(l))}),En(r,`?${Nn(s)}`),L(ft(r))??n}catch{return n}},ko=(t,e)=>{let n=[],o=!0;try{Jt(Ie(t,e),(r,s)=>{typeof r!="string"&&!F&&(o=!1),Et(n,[s,r])})}catch{return}return o?n:void 0},Co=(t,e)=>{let n;if(typeof e!="string"){n=j(m,"input");let o=new F;Rn(wn(o),e),x(n,"type","file"),Sn(n,Tn(o))}else e!=="UTF-8"&&D(t)==="_charset_"?(n=j(m,"textarea"),to(n,e)):(n=j(m,"input"),x(n,"type","hidden"),x(n,"value",e));return x(n,"name",t),n},Mt=null,Io=(t,e)=>{let n=j(m,"form");for(let o=0;o<t.length;o+=2)t[o+1]!==null&&x(n,t[o],t[o+1]);for(let o=0;o<e.length;o+=1)ht(n,Co(e[o][0],e[o][1]));Mt=n;try{ht(jn(m),n),pe(n)}finally{Mt=null,Fn(n)}},Mo=t=>{if(!(!t||R(t)==="input"&&D(w(t,"type")??"")==="image"))return w(t,"value")??void 0},Do=t=>{ee(t)===Mt&&Zt(t)},Me=(t,e,n)=>{if(!et(t))return Y;if(ke(t,e)==="dialog"){let c=ue&&eo(t,"dialog"),p=Mo(e);return{__proto__:null,go:()=>(c&&ue(c,p),!1)}}let r=Ct(t,e),s=bo(t,e,n);if(k(r)){let c={target:St?"":s,noReferrer:Bt(w(t,"rel"),null,rt()),replaces:!1},p=Oo(t,e,r);return p&&et(t)?{__proto__:null,here:c.target==="",go:()=>(q(p,"submit",c),c.target==="")}:Y}let l=Ce(t,e);if(!l)return Y;let u=["action",l.href,"method",G(t,e,"formmethod","method"),"enctype",G(t,e,"formenctype","enctype"),"target",s||"_self","accept-charset",w(t,"accept-charset"),"rel",w(t,"rel")],f=ko(t,e);return f&&et(t)?{__proto__:null,go:()=>(Io(u,f),s==="")}:Y},Lo=(t,e,n)=>({__proto__:null,plan:()=>Me(t,e,n)}),vo=t=>{if(!t.isTrusted)return;let e=ee(t);if(R(e)!=="form")return;let n=ne?ne(t):null;if(!k(Ct(e,n)))return;let o=n?z(Ot,n):void 0;Oe(t,"submit",Lo(e,n,o?.details??it),o)},Dt=t=>{try{return Bn(t)}catch{return null}},Ao=t=>{try{return zn(t)}catch{try{return qn(t)}catch{return null}}},Po=(t,e,n)=>{let o=Ao(t);if(o)return o;let r=M(t);return r===null&&(n||t!==e)?Dt(t):r},Lt=t=>{try{return R(t)!=="fieldset"&&Vn(t,":disabled")}catch{return!1}},Fo=t=>{try{let e=R(t);if(e==="summary"){let o=M(t);return R(o)==="details"&&Xn(o,":scope > summary")===t}if(e==="button"){let o=Gn(t);return(o==="submit"||o==="reset")&&oe(t)!==null&&!Lt(t)}let n=e==="input"?Yn(t):"";return n==="submit"||n==="image"||n==="reset"?re(t)!==null&&!Lt(t):n==="checkbox"||n==="radio"||n==="file"||n==="color"}catch{return!1}},Ho=(t,e,n)=>{let o,r;try{o=le(t),r=ie(t)}catch{return}if(!(o!==m||(n?ie(t,Lr):r)===m))for(let s=t;s!==null;){let l=R(s);if(l==="a"||l==="area")return l==="a"||et(s)?s:void 0;if(!e||Fo(s))return;s=Po(s,r,n)}},De=t=>{t.here?xt(t.go):t.go()},Le=(t,e,n,o)=>{let r=Ho(t,e,n);return!r||!k(be(r))?!1:(De(xe(r,"click",o)),!0)},Uo=t=>{try{return te(t)}catch{return}};HTMLElement.prototype.click={click(){(Lt(this)||!Le(this,!0,!0,it))&&ae(this)}}.click,EventTarget.prototype.dispatchEvent={dispatchEvent(t){if(Uo(t)==="click"&&!yt(t)){let e=Se(t);if(e&&Le(this,Jn(t),Qn(t),e))return!0}return Zn(this,t)}}.dispatchEvent,HTMLFormElement.prototype.submit={submit(){let t=R(this)==="form"&&le(this)===m&&k(Ct(this,null))?Me(this,null,it):void 0;if(t){De(t);return}pe(this)}}.submit;let Wo=t=>{let e=_(vr,t);return e!==null&&_(Ar,e[1]??"")!==null};y.windowOpen==="enforce"&&(d.open={open(t,e,n){let o=t===void 0?"":`${t}`,r=e===void 0?"_blank":`${e}`,s=n===void 0?"":`${n}`,l=L(o,tt(m));if(!k(l))return fe(d,o,r,s);let u={target:St?"":Q(r||"_blank",it),noReferrer:Wo(s)||rt(),replaces:!1};return u.target===""?xt(()=>q(l,"navigate",u)):q(l,"navigate",u),null}}.open);let $o=i(Element.prototype.attachShadow),Ko=a(ShadowRoot.prototype,"mode"),X=(t,e)=>{let n=Object.getOwnPropertyDescriptor(t,e);return n?.get?i(n.get):void 0},vt=X(ShadowRoot.prototype,"clonable"),ve=X(ShadowRoot.prototype,"delegatesFocus"),Ae=X(ShadowRoot.prototype,"serializable"),Pe=X(ShadowRoot.prototype,"slotAssignment"),Fe=X(ShadowRoot.prototype,"customElementRegistry"),jo=d.customElements,Bo=Boolean,He=t=>kt(t,!0),zo=Node.prototype.cloneNode,qo=Document.prototype.importNode,Ue=HTMLElement.prototype.attachInternals,W=a(Node.prototype,"firstChild"),Yo=a(Node.prototype,"lastChild"),ct=a(Node.prototype,"nextSibling"),Go=i(Node.prototype.contains),We=a(Node.prototype,"nodeName"),Xo=a(Element.prototype,"shadowRoot"),$e=a(HTMLTemplateElement.prototype,"content"),Vo=i(Element.prototype.matches),At=t=>{try{return Xo(t)}catch{return null}},Ke=t=>R(t)==="template"&&K(t)===fn,Jo=t=>{try{return!Vo(t,":defined")}catch{return!1}},Qo=t=>{let e={__proto__:null,mode:"closed",clonable:!0};if(ve&&(e.delegatesFocus=ve(t)),Ae&&(e.serializable=Ae(t)),Pe&&(e.slotAssignment=Pe(t)),Fe){let n=Fe(t);n!==jo&&(e.customElementRegistry=n)}return e},Pt=new B,je=new wt,Ft=!1,v,Ht=new wt,Be=(t,e)=>{let n=e,o=!1;if(vt&&e!==null&&(typeof e=="object"||typeof e=="function")){let s=`${e.mode}`,l=Bo(e.clonable);o=l&&s==="closed",n={__proto__:e,mode:s,clonable:l&&!o}}let r=$o(t,n);return Ko(r)==="closed"&&(U(r,"click",He,!0),U(r,"auxclick",He,!0)),o&&(Tt(Pt,t,r),Rt(je,r),Ft=!0),r},ze=(t,e,n)=>{let o;try{o=Be(e,Qo(t))}catch{return}for(let r=W(t);r;r=ct(r))ht(o,n(r))},qe=(t,e,n,o=W(t))=>{for(let r=o,s=W(e);r&&s;)n(r,s),r=ct(r),s=ct(s)},Zo=(t,e,n)=>{let o={__proto__:null},r=0;for(let l=t,u=M(l)||Dt(l);u;l=u,u=M(l)||Dt(l))o[r]=l,r+=1;let s=e;for(;s&&r>0;){r-=1;let l=o[r],u=M(l),f=null;u?n(s,u,(c,p)=>{p===l&&(f=c)}):f=At(s),s=f}return s},Ye=t=>{if(!v||!Jo(t)||ot(Ht,t))return;let e=Zo(t,v.source,v.pairs),n=e&&z(Pt,e);n&&R(t)===mt(e)&&K(t)===K(e)&&(Rt(Ht,t),ze(n,t,v.cloneChild))},tr={attachShadow(t){return Ye(this),Be(this,t)}}.attachShadow;if(Element.prototype.attachShadow=tr,Ue&&(HTMLElement.prototype.attachInternals={attachInternals(...t){return Ye(this),O(Ue,this,t)}}.attachInternals),vt){let{configurable:t,enumerable:e}=Object.getOwnPropertyDescriptor(ShadowRoot.prototype,"clonable");me(ShadowRoot.prototype,"clonable",{__proto__:null,configurable:t,enumerable:e,get:Object.getOwnPropertyDescriptor({get clonable(){return ot(je,this)||vt(this)}},"clonable").get})}let er=(t,e,n,o,r)=>{let s={__proto__:null},l=0,u=(f,c)=>{s[l]=f,s[l+1]=c,l+=2};for(r?u(t,e):o(t,e,u);l>0;){l-=2;let f=s[l],c=s[l+1];if(We(f)===We(c)){let p=z(Pt,f);p&&!ot(Ht,c)&&ze(p,c,n),o(f,c,u),Ke(f)&&Ke(c)&&u($e(f),$e(c));let h=At(f),g=At(c);h&&g&&u(h,g)}}},Ut=(t,e,n,o,r,s=qe,l=!0)=>{if(!Ft)return O(t,e,n);let u=v;v={__proto__:null,source:o,cloneChild:r,pairs:s};let f;try{f=O(t,e,n)}finally{v=u}return er(o,f,r,s,l),f},Wt={cloneNode(...t){return Ut(zo,this,t,this,e=>O(Wt,e,[!0]))}}.cloneNode;Node.prototype.cloneNode=Wt;let Ge={importNode(...t){return Ut(qo,this,t,t[0],e=>O(Ge,this,[e,!0]))}}.importNode;Document.prototype.importNode=Ge;let nr=a(Range.prototype,"startContainer"),or=a(Range.prototype,"startOffset"),rr=a(Range.prototype,"endContainer"),sr=a(Range.prototype,"commonAncestorContainer"),cr=Range.prototype.cloneContents,lr=Range.prototype.extractContents,Xe=(t,e)=>{if(t===e||!Go(t,e))return null;let n=e;for(;M(n)!==t;)n=M(n);return n},ir=(t,e)=>{let n=W(t);for(let o=e;n&&o>0;o-=1)n=ct(n);return n},Ve=(t,e,n,o)=>{if(!Ft)return O(t,e,n);let r=nr(e),s=or(e),l=rr(e),u=(f,c,p)=>{let h=Xe(f,r),g=Xe(f,l);if(o&&(h||g||f===r||f===l)){let A=W(c),E=Yo(c);h&&A&&p(h,A),g&&E&&p(g,E);return}qe(f,c,p,f===r?ir(f,s):h??W(f))};return Ut(t,e,n,sr(e),f=>O(Wt,f,[!0]),u,!1)};Range.prototype.cloneContents={cloneContents(...t){return Ve(cr,this,t,!1)}}.cloneContents,Range.prototype.extractContents={extractContents(...t){return Ve(lr,this,t,!0)}}.extractContents;let ar=typeof TrustedHTML=="function"?i(TrustedHTML.prototype.toString):void 0,pr=d.trustedTypes,ur=typeof TrustedTypePolicyFactory=="function"?i(TrustedTypePolicyFactory.prototype.createPolicy):void 0,fr=typeof TrustedTypePolicy=="function"?i(TrustedTypePolicy.prototype.createHTML):void 0,V,$t,dr=t=>{if(V===void 0)try{V=ur(pr,Fr,{__proto__:null,createHTML:e=>{if(e!==$t)throw new TypeError("The exit interstitial policy makes only the markup that the guard opened.");return e}})}catch{V=null}if(V){$t=t;try{return fr(V,t)}catch{return}finally{$t=void 0}}},Je=(t,e)=>Pr[t]===!0||e&&t==="noscript",yr=t=>{let e="",n=0;pt.lastIndex=0;for(let o=_(pt,t);o;o=_(pt,t)){let r=o[1]?ye(o[1],16):ye(o[2],10);e+=`${H(t,n,o.index)}${r<128?co(r):"\uFFFD"}`,n=pt.lastIndex}return D(e+H(t,n))==="closed"},hr=(t,e,n)=>{if(n==="script"){let o=0;at.lastIndex=e;for(let r=_(at,t);r;r=_(at,t))if(r[1]==="/"){if(o<2)return r.index;o=1}else r[1]===""?o=o===1?2:o:r[0]==="-->"?o=0:(o=o||1,at.lastIndex=r.index+2)}else if(n!=="plaintext"){Xt.lastIndex=e;for(let o=_(Xt,t);o;o=_(Xt,t))if(D(o[1])===n)return o.index}return-1},mr=(t,e,n)=>{let o=!0,r;try{r=ar(t)}catch{o=!1,r=`${t}`}let s={__proto__:null},l=!1,u=(E,S)=>{let $=!S;P.lastIndex=E;for(let C=_(P,r);C;C=_(P,r)){if(C[2])return P.lastIndex;if(!$&&D(C[3])==="shadowrootmode"){$=!0;let jt=C[4]??C[5]??C[6];if(jt!==void 0&&yr(jt)){let tn=r[P.lastIndex-1],en=C[6]===void 0&&(tn==='"'||tn==="'")?P.lastIndex-1:P.lastIndex;s[en-jt.length]=en,l=!0}}}return-1},f=Je(e,n)?0:-1,c=f===0||dn[e]?-1:0,p;for(;c>=0;){p&&(c=hr(r,c,p),p=void 0),qt.lastIndex=c;let E=c<0?null:_(qt,r);if(!E)break;if(c=qt.lastIndex,E[1])r[c]===">"?c+=1:r[c]==="-"&&r[c+1]===">"?c+=2:(Yt.lastIndex=c,c=_(Yt,r)?Yt.lastIndex:-1);else if(E[2])Gt.lastIndex=c,c=_(Gt,r)?Gt.lastIndex:-1;else{let S=D(E[4]),$=E[3]==="";if(c=u(c,$&&S==="template"),$&&Je(S,n)){f=c;break}p=$&&dn[S]?S:void 0}}if(f>=0){Z.lastIndex=f;for(let E=_(Z,r);E;E=_(Z,r))u(Z.lastIndex-1,!0),Z.lastIndex=E.index+1}if(!l)return o?t:r;let h="",g=0;for(ut.lastIndex=0;_(ut,r);){let E=s[ut.lastIndex];E!==void 0&&(h+=`${H(r,g,ut.lastIndex)}open`,g=E)}let A=h+H(r,g);return o?dr(A)??t:A},gr=t=>{try{return K(t)===fn?mt(t):"svg"}catch{return}},Er=[[Element.prototype,"setHTMLUnsafe",!0],[ShadowRoot.prototype,"setHTMLUnsafe",!0],[Document,"parseHTMLUnsafe",!1],[Element.prototype,"setHTML",!0],[ShadowRoot.prototype,"setHTML",!0],[Document,"parseHTML",!1]];for(let[t,e,n]of Er){let o=t[e];typeof o=="function"&&(t[e]={[e](...r){return r.length>0&&(r[0]=mr(r[0],gr(this),n)),O(o,this,r)}}[e])}let Kt=()=>{T&&U(T,"navigate",mo,!0),nt(d,"click",kt,!0),nt(d,"auxclick",kt,!0),nt(d,"submit",vo,!0),nt(d,"formdata",Do,!0)};Kt();let lt=Reflect.apply,_r=Document.prototype.open,Qe=Document.prototype.write,wr=Document.prototype.writeln,Tr=d.trustedTypes?.emptyHTML??"",Rr=m.implementation.createDocument(null,null,null),Sr=a(DOMException.prototype,"name"),Nr=t=>{try{return Sr(t)==="InvalidStateError"}catch{return!1}},Ze=(t,e,n)=>{try{lt(e,Rr,n)}catch(o){if(!Nr(o))throw o}try{lt(Qe,t,[Tr])}finally{Kt()}return lt(e,t,n)},br={open(...t){try{return lt(_r,this,t)}finally{Kt()}},write(...t){return Ze(this,Qe,t)},writeln(...t){return Ze(this,wr,t)}};for(let t of["open","write","writeln"])Object.defineProperty(Document.prototype,t,{...Object.getOwnPropertyDescriptor(Document.prototype,t),value:br[t]})}yn({"site":"chzmlighting.com","exitPath":"\/url"});})();
 //# sourceURL=exit-interstitial.js
 </script>
-<meta content="t5dU7h-Nf1Ll8tDu3na9viyI8fmjs2SKPdSVPLkks68" name="google-site-verification"/>
-<meta charset="utf-8"/>
-<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
-<meta content="width=device-width,initial-scale=1" name="viewport"/>
-<meta content="" name="theme-color"/>
-<link href="/chzmlighting/products/skd-bulbs/" rel="canonical"/><link crossorigin="" href="https://fonts.shopifycdn.com" rel="preconnect"/><title>SKD LED Bulbs, Emergency Bulb Manufacturing Supply | CHZM</title>
-<meta content="High-quality SKD LED bulb components for emergency bulb and solar lamp manufacturing. Factory direct from CHZM. OEM/ODM, get a quote." name="description"/>
-<meta content="product" property="og:type"/>
-<meta content="SKD LED Bulbs, Emergency Bulb Manufacturing Supply | CHZM" property="og:title"/>
-<meta content="High-quality SKD LED bulb components for emergency bulb and solar lamp manufacturing. Factory direct from CHZM. OEM/ODM, get a quote." property="og:description"/>
-<meta content="https://www.chzmlighting.com/products/skd-bulbs" property="og:url"/>
-<meta content="chzmlighting" property="og:site_name"/><meta content="//cdn.shopify.com/s/files/1/0775/2142/0525/files/1_43a03a35-0e63-4e75-afb2-f501d641dc35.jpg?v=1762242604&amp;width=1200" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="summary_large_image" name="twitter:card"/>
-<meta content="SKD LED Bulbs, Emergency Bulb Manufacturing Supply | CHZM" name="twitter:title"/>
-<meta content="High-quality SKD LED bulb components for emergency bulb and solar lamp manufacturing. Factory direct from CHZM. OEM/ODM, get a quote." name="twitter:description"/>
-<meta content="chzmlighting" property="og:site_name"/>
-<meta content="https://www.chzmlighting.com/products/skd-bulbs" property="og:url"/>
-<meta content="SKD LED Bulbs, Emergency Bulb Manufacturing Supply | CHZM" property="og:title"/>
-<meta content="product" property="og:type"/>
-<meta content="High-quality SKD LED bulb components for emergency bulb and solar lamp manufacturing. Factory direct from CHZM. OEM/ODM, get a quote." property="og:description"/><meta content="http://cdn.shopify.com/s/files/1/0775/2142/0525/files/1_43a03a35-0e63-4e75-afb2-f501d641dc35.jpg?v=1762242604" property="og:image"/>
-<meta content="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/1_43a03a35-0e63-4e75-afb2-f501d641dc35.jpg?v=1762242604" property="og:image:secure_url"/>
-<meta content="800" property="og:image:width"/>
-<meta content="800" property="og:image:height"/><meta content="0.00" property="og:price:amount"/>
-<meta content="CNY" property="og:price:currency"/><meta content="summary_large_image" name="twitter:card"/>
-<meta content="SKD LED Bulbs, Emergency Bulb Manufacturing Supply | CHZM" name="twitter:title"/>
-<meta content="High-quality SKD LED bulb components for emergency bulb and solar lamp manufacturing. Factory direct from CHZM. OEM/ODM, get a quote." name="twitter:description"/>
-<script defer="defer" src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/constants.js?v=132983761750457495441785322124"></script>
-<script defer="defer" src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/pubsub.js?v=25310214064522200911785322125"></script>
-<script defer="defer" src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/global.js?v=7301445359237545521785322125"></script>
-<script defer="defer" src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/details-disclosure.js?v=13653116266235556501785322124"></script>
-<script defer="defer" src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/details-modal.js?v=25581673532751508451785322124"></script>
-<script defer="defer" src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/search-form.js?v=133129549252120666541785322125"></script><script defer="defer" src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/animations.js?v=88693664871331136111785322125"></script><!-- Structured Data -->
+<meta content="t5dU7h-Nf1Ll8tDu3na9viyI8fmjs2SKPdSVPLkks68" name="google-site-verification">
+<meta charset="utf-8">
+<meta content="IE=edge" http-equiv="X-UA-Compatible">
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<meta content="" name="theme-color">
+<link href="/chzmlighting/products/12v-dc-low-voltage-led-bulb/" rel="canonical"><link crossorigin="" href="https://fonts.shopifycdn.com" rel="preconnect"><title>12V DC Low Voltage LED Bulb with Clips | Night Market &amp; Camping</title>
+<meta content="CHZM 12V DC LED bulbs, T bulbs and tubes (3W-30W) with alligator clips and switch. Run from a 12V battery for night markets, camping and emergencies. Factory direct, OEM." name="description">
+<meta content="product" property="og:type">
+<meta content="12V DC Low Voltage LED Bulb with Clips | Night Market &amp; Camping" property="og:title">
+<meta content="CHZM 12V DC LED bulbs, T bulbs and tubes (3W-30W) with alligator clips and switch. Run from a 12V battery for night markets, camping and emergencies. Factory direct, OEM." property="og:description">
+<meta content="https://www.chzmlighting.com/products/12v-dc-low-voltage-led-bulb" property="og:url">
+<meta content="chzmlighting" property="og:site_name"><meta content="//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_01.jpg?v=1794297618&amp;width=1200" property="og:image"><meta content="1200" property="og:image:width"><meta content="summary_large_image" name="twitter:card">
+<meta content="12V DC Low Voltage LED Bulb with Clips | Night Market &amp; Camping" name="twitter:title">
+<meta content="CHZM 12V DC LED bulbs, T bulbs and tubes (3W-30W) with alligator clips and switch. Run from a 12V battery for night markets, camping and emergencies. Factory direct, OEM." name="twitter:description">
+<meta content="chzmlighting" property="og:site_name">
+<meta content="https://www.chzmlighting.com/products/12v-dc-low-voltage-led-bulb" property="og:url">
+<meta content="12V DC Low Voltage LED Bulb with Clips | Night Market &amp; Camping" property="og:title">
+<meta content="product" property="og:type">
+<meta content="CHZM 12V DC LED bulbs, T bulbs and tubes (3W-30W) with alligator clips and switch. Run from a 12V battery for night markets, camping and emergencies. Factory direct, OEM." property="og:description"><meta content="http://cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_01.jpg?v=1794297618" property="og:image">
+<meta content="https://cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_01.jpg?v=1794297618" property="og:image:secure_url">
+<meta content="1000" property="og:image:width">
+<meta content="1316" property="og:image:height"><meta content="0.00" property="og:price:amount">
+<meta content="CNY" property="og:price:currency"><meta content="summary_large_image" name="twitter:card">
+<meta content="12V DC Low Voltage LED Bulb with Clips | Night Market &amp; Camping" name="twitter:title">
+<meta content="CHZM 12V DC LED bulbs, T bulbs and tubes (3W-30W) with alligator clips and switch. Run from a 12V battery for night markets, camping and emergencies. Factory direct, OEM." name="twitter:description">
+<script defer src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/constants.js?v=132983761750457495441785322124"></script>
+<script defer src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/pubsub.js?v=25310214064522200911785322125"></script>
+<script defer src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/global.js?v=7301445359237545521785322125"></script>
+<script defer src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/details-disclosure.js?v=13653116266235556501785322124"></script>
+<script defer src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/details-modal.js?v=25581673532751508451785322124"></script>
+<script defer src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/search-form.js?v=133129549252120666541785322125"></script><script defer src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/animations.js?v=88693664871331136111785322125"></script><!-- Structured Data -->
 <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -57,9 +57,9 @@
   {
     "@context": "https://schema.org",
     "@type": "Product",
-    "name": "SKD LED Bulbs, Emergency Bulb Manufacturing Supply",
-    "description": "High-quality SKD LED bulb components for emergency bulb and solar lamp manufacturing. Designed for efficient production, stable performance, and wholesale supply for indoor lighting applications.",
-    "image": ["\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/1_43a03a35-0e63-4e75-afb2-f501d641dc35.jpg?v=1762242604","\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/2_a310acbc-aec4-4af2-be92-91380eecc996.jpg?v=1762242604"],
+    "name": "CHZM 12V DC Low Voltage LED Bulb with Alligator Clips \u0026 Switch for Night Market, Camping \u0026 Emergency (3W-30W)",
+    "description": "CHZM 12V DC Low Voltage LED Bulb&mdash;Light Anywhere, No Mains Power Needed\nSelling at a night market, camping off-grid, or facing a power cut? The CHZM 12V low voltage LED bulb connects straight to any 12V battery with alligator clips and gives bright white light right away. No inverter and no wiring work are needed.\nWhere it is used\n\n\nNight markets \u0026amp; street stalls: hang it over your stall and power it from a 12V battery\n\nOutdoor camping \u0026amp; fishing: tents, canopies and campsites\n\nEmergency...",
+    "image": ["\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/chzm-12v-low-voltage-led-bulb-xq_01.jpg?v=1794297618","\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/chzm-12v-low-voltage-led-bulb-xq_07.jpg?v=1794297618","\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/chzm-12v-low-voltage-led-bulb-xq_02.jpg?v=1794297618","\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/chzm-12v-low-voltage-led-bulb-xq_03.jpg?v=1794297618","\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/chzm-12v-low-voltage-led-bulb-xq_04.jpg?v=1794297618","\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/chzm-12v-low-voltage-led-bulb-xq_05.jpg?v=1794297619","\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/chzm-12v-low-voltage-led-bulb-xq_06.jpg?v=1794297618","\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/chzm-12v-low-voltage-led-bulb-xq_08.jpg?v=1794297618","\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/chzm-12v-low-voltage-led-bulb-xq_09.jpg?v=1794297618"],
     "brand": { "@type": "Brand", "name": "CHZM Lighting" },
     "manufacturer": { "@type": "Organization", "name": "Yiwu Jiehui Lighting Electrical Appliance Co., Ltd." },
     "offers": {
@@ -76,10 +76,10 @@
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.chzmlighting.com" },{ "@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.chzmlighting.com/collections/all" },
-      { "@type": "ListItem", "position": 3, "name": "SKD LED Bulbs, Emergency Bulb Manufacturing Supply", "item": "https://www.chzmlighting.com/products/skd-bulbs" }]
+      { "@type": "ListItem", "position": 3, "name": "CHZM 12V DC Low Voltage LED Bulb with Alligator Clips \u0026 Switch for Night Market, Camping \u0026 Emergency (3W-30W)", "item": "https://www.chzmlighting.com/products/12v-dc-low-voltage-led-bulb" }]
   }
-  </script><script>window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.start');</script><meta content="z13dHJIYOJPxbHu5IBTYCNeP1GfKhdEx3E_xWw2cskk" name="google-site-verification"/>
-<meta content="/77521420525/digital_wallets/dialog" id="shopify-digital-wallet" name="shopify-digital-wallet"/>
+  </script><script>window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.start');</script><meta content="z13dHJIYOJPxbHu5IBTYCNeP1GfKhdEx3E_xWw2cskk" name="google-site-verification">
+<meta content="/77521420525/digital_wallets/dialog" id="shopify-digital-wallet" name="shopify-digital-wallet">
 
 <script async="async" src="/chzmlighting/checkouts/internal/preloads.js"></script>
 <script id="shopify-features" type="application/json">{"accessToken":"e205e7f72be0e37abf050ac13592bff3","betas":["rich-media-storefront-analytics"],"domain":"www.chzmlighting.com","predictiveSearch":true,"shopId":77521420525,"locale":"en"}</script>
@@ -107,7 +107,7 @@ Shopify.SignInWithShop.User.recognized = false;</script>
   window.Shopify.SignInWithShop.eligible = true;
 </script>
 <script id="shop-js-analytics" type="application/json">{"pageType":"product"}</script>
-<script async="" defer="defer" src="https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js" type="module"></script>
+<script async="" defer src="https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js" type="module"></script>
 <script type="module">
   await import("https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js");
 
@@ -119,10 +119,10 @@ Shopify.SignInWithShop.User.recognized = false;</script>
   if (!window.Shopify.featureAssets) window.Shopify.featureAssets = {};
   window.Shopify.featureAssets['shop-js'] = {"avatar":["modules/v2/loader.avatar.en.esm.js"],"checkout-modal":["modules/v2/loader.checkout-modal.en.esm.js"],"init-customer-accounts-sign-up":["modules/v2/loader.init-customer-accounts-sign-up.en.esm.js"],"init-customer-accounts":["modules/v2/loader.init-customer-accounts.en.esm.js"],"init-fed-cm":["modules/v2/loader.init-fed-cm.en.esm.js"],"init-shop-cart-sync":["modules/v2/loader.init-shop-cart-sync.en.esm.js"],"init-shop-email-lookup-coordinator":["modules/v2/loader.init-shop-email-lookup-coordinator.en.esm.js"],"init-shop-user-recognition":["modules/v2/loader.init-shop-user-recognition.en.esm.js"],"init-windoid":["modules/v2/loader.init-windoid.en.esm.js"],"lead-capture":["modules/v2/loader.lead-capture.en.esm.js"],"listener":["modules/v2/loader.listener.en.esm.js"],"pay-button":["modules/v2/loader.pay-button.en.esm.js"],"payment-terms":["modules/v2/loader.payment-terms.en.esm.js"],"shop-button":["modules/v2/loader.shop-button.en.esm.js"],"shop-cart-sync":["modules/v2/loader.shop-cart-sync.en.esm.js"],"shop-cash-offers":["modules/v2/loader.shop-cash-offers.en.esm.js"],"shop-follow-button":["modules/v2/loader.shop-follow-button.en.esm.js"],"shop-login-button":["modules/v2/loader.shop-login-button.en.esm.js"],"shop-login":["modules/v2/loader.shop-login.en.esm.js"],"shop-toast-manager":["modules/v2/loader.shop-toast-manager.en.esm.js"],"shop-user-recognition":["modules/v2/loader.shop-user-recognition.en.esm.js"]};
 </script>
-<script id="__st">var __st={"a":77521420525,"offset":-18000,"reqid":"26f03ec9-d692-4c80-bcf6-142806f009f0-1796120327","pageurl":"www.chzmlighting.com\/products\/skd-bulbs","t":"prospect","u":"e5e05c35a7a6","p":"product","rtyp":"product","rid":9137200365805};</script>
+<script id="__st">var __st={"a":77521420525,"offset":-18000,"reqid":"20e162fb-a491-45fc-9d42-354a0c0d5020-1796120181","pageurl":"www.chzmlighting.com\/products\/12v-dc-low-voltage-led-bulb","t":"prospect","u":"caee5c74374a","p":"product","rtyp":"product","rid":15522088124653};</script>
 <script>window.ShopifyPaypalV4VisibilityTracking = true;</script>
 <script id="captcha-bootstrap">!function(){'use strict';const t='contact',e='account',n='new_comment',o=[[t,t],['blogs',n],['comments',n],[t,'customer']],c=[[e,'customer_login'],[e,'guest_login'],[e,'recover_customer_password'],[e,'create_customer']],r=t=>t.map((([t,e])=>`form[action*='/${t}']:not([data-nocaptcha='true']) input[name='form_type'][value='${e}']`)).join(','),a=t=>()=>t?[...document.querySelectorAll(t)].map((t=>t.form)):[];function s(){const t=[...o],e=r(t);return a(e)}const i='password',u='form_key',d=['recaptcha-v3-token','g-recaptcha-response','h-captcha-response',i],f=()=>{try{return window.sessionStorage}catch{return}},m='__shopify_v',_=t=>t.elements[u];function p(t,e,n=!1){try{const o=window.sessionStorage,c=JSON.parse(o.getItem(e)),{data:r}=function(t){const{data:e,action:n}=t;return t[m]||n?{data:e,action:n}:{data:t,action:n}}(c);for(const[e,n]of Object.entries(r))t.elements[e]&&(t.elements[e].value=n);n&&o.removeItem(e)}catch(o){console.error('form repopulation failed',{error:o})}}const l='form_type',E='cptcha';function T(t){t.dataset[E]=!0}const w=window,h=w.document,L='Shopify',v='ce_forms',y='captcha';let A=!1;((t,e)=>{const n=(g='f06e6c50-85a8-45c8-87d0-21a2b65856fe',I='https://cdn.shopify.com/shopifycloud/storefront-forms-hcaptcha/ce_storefront_forms_captcha_hcaptcha.v1.5.3.iife.js',D={infoText:'Protected by hCaptcha',privacyText:'Privacy',termsText:'Terms'},(t,e,n)=>{const o=w[L][v],c=o.bindForm;if(c)return c(t,g,e,D).then(n);var r;o.q.push([[t,g,e,D],n]),r=I,A||(h.body.append(Object.assign(h.createElement('script'),{id:'captcha-provider',async:!0,src:r})),A=!0)});var g,I,D;w[L]=w[L]||{},w[L][v]=w[L][v]||{},w[L][v].q=[],w[L][y]=w[L][y]||{},w[L][y].protect=function(t,e){n(t,void 0,e),T(t)},Object.freeze(w[L][y]),function(t,e,n,w,h,L){const[v,y,A,g]=function(t,e,n){const i=e?o:[],u=t?c:[],d=[...i,...u],f=r(d),m=r(i),_=r(d.filter((([t,e])=>n.includes(e))));return[a(f),a(m),a(_),s()]}(w,h,L),I=t=>{const e=t.target;return e instanceof HTMLFormElement?e:e&&e.form},D=t=>v().includes(t);t.addEventListener('submit',(t=>{const e=I(t);if(!e)return;const n=D(e)&&!e.dataset.hcaptchaBound&&!e.dataset.recaptchaBound,o=_(e),c=g().includes(e)&&(!o||!o.value);(n||c)&&t.preventDefault(),c&&!n&&(function(t){try{if(!f())return;!function(t){const e=f();if(!e)return;const n=_(t);if(!n)return;const o=n.value;o&&e.removeItem(o)}(t);const e=Array.from(Array(32),(()=>Math.random().toString(36)[2])).join('');!function(t,e){_(t)||t.append(Object.assign(document.createElement('input'),{type:'hidden',name:u})),t.elements[u].value=e}(t,e),function(t,e){const n=f();if(!n)return;const o=[...t.querySelectorAll(`input[type='${i}']`)].map((({name:t})=>t)),c=[...d,...o],r={};for(const[a,s]of new FormData(t).entries())c.includes(a)||(r[a]=s);n.setItem(e,JSON.stringify({[m]:1,action:t.action,data:r}))}(t,e)}catch(e){console.error('failed to persist form',e)}}(e),e.submit())}));const S=(t,e)=>{t&&!t.dataset[E]&&(n(t,e.some((e=>e===t))),T(t))};for(const o of['focusin','change'])t.addEventListener(o,(t=>{const e=I(t);D(e)&&S(e,y())}));const B=e.get('form_key'),M=e.get(l),P=B&&M;t.addEventListener('DOMContentLoaded',(()=>{const t=y();if(P)for(const e of t)e.elements[l].value===M&&p(e,B);[...new Set([...A(),...v().filter((t=>'true'===t.dataset.shopifyCaptcha))])].forEach((e=>S(e,t)))}))}(h,new URLSearchParams(w.location.search),n,t,e,['guest_login'])})(!0,!0)}();</script>
-<script data-source-attribution="shopify.loadfeatures" defer="defer" src="//cdn.shopify.com/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js"></script>
+<script data-source-attribution="shopify.loadfeatures" defer src="//cdn.shopify.com/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js"></script>
 <script>(function () {var userAgent = navigator.userAgent;var platform = navigator.platform;var maxTouchPoints = navigator.maxTouchPoints || 0;var isIOS = /iPad|iPhone|iPod/.test(platform) || (platform === 'MacIntel' && maxTouchPoints > 1);var isMacSafari = platform.indexOf('Mac') === 0 && /Safari/.test(userAgent) && !/Chrome|Chromium|CriOS|FxiOS|Edg|OPR|Android/.test(userAgent);var isAppleSafari = isIOS || isMacSafari;if (isAppleSafari) {fetch('/sf_private_access_tokens' + location.search).catch(function () {});}function browserMajorVersion(pattern) {var match = userAgent.match(pattern);return match ? parseInt(match[1], 10) : null;}function shouldLoadAutosizesPolyfill() {if (!window.PerformanceObserver?.supportedEntryTypes?.includes('paint')) {return false;}var chromeVersion = browserMajorVersion(/Chrome\/(\d+)/);if (chromeVersion !== null) {return chromeVersion < 126;}var firefoxVersion = browserMajorVersion(/Firefox\/(\d+)/);if (firefoxVersion !== null) {return firefoxVersion < 150;}var safariVersion = isAppleSafari ? browserMajorVersion(/Version\/(\d+).*Safari\//) : null;if (safariVersion !== null) {return safariVersion < 27;}return true;}if (shouldLoadAutosizesPolyfill()) {var autosizesScript = document.createElement('script');autosizesScript.async = true;autosizesScript.crossOrigin = 'anonymous';autosizesScript.src = "//cdn.shopify.com/shopifycloud/storefront/assets/storefront/autosizes-84416378.js";(document.head || document.documentElement).appendChild(autosizesScript);}window.ShopifyAnalytics = window.ShopifyAnalytics || {};window.ShopifyAnalytics.performance = window.ShopifyAnalytics.performance || {};(function () {var LONG_FRAME_THRESHOLD = 50;var longAnimationFrames = [];var activeRafId = null;function collectLongFrames() {var previousTime = null;function rafMonitor(now) {if (activeRafId === null) {return;}var delta = now - previousTime;if (delta > LONG_FRAME_THRESHOLD) {longAnimationFrames.push({startTime: previousTime,endTime: now,});}previousTime = now;activeRafId = requestAnimationFrame(rafMonitor);}previousTime = performance.now();activeRafId = requestAnimationFrame(rafMonitor);}if (!window.PerformanceObserver?.supportedEntryTypes?.includes('long-animation-frame')) {collectLongFrames();var timeoutId = setTimeout(function () {cancelAnimationFrame(activeRafId);}, 10000);window.ShopifyAnalytics.performance.getLongAnimationFrames = function (stopCollection) {if (stopCollection === undefined) {stopCollection = false;}if (stopCollection) {clearTimeout(timeoutId);cancelAnimationFrame(activeRafId);}return longAnimationFrames;};}})();})();</script><script async="async" id="shopify-origin-trials" onerror="window.__shopifyOriginTrialsDone = true" onload="window.__shopifyOriginTrialsDone = true" src="//cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js"></script>
 <script>window.Shopify=window.Shopify||{};window.Shopify.webmcp={pageVariant:true};</script>
 <script>(()=>{var d="shopify:webmcp_adapter_loaded",n=Symbol.for("shopify.webmcp_adapter_loading");function s(c,a,{win:r=window,doc:o=document}={}){function p(){try{return r.localStorage.getItem(d)==="true"}catch{return!1}}function l(){try{r.localStorage.setItem(d,"true")}catch{}}function u(){return typeof(o.modelContext||r.navigator?.modelContext)?.registerTool=="function"}function f(){if(r[n]||!u())return;let t=o.head||o.getElementsByTagName("head")[0];if(!t)return;let e=o.createElement("script");e.type="module",e.crossOrigin="anonymous",a&&(e.integrity=a),e.src=c,e.addEventListener("load",l,{once:!0}),e.addEventListener("error",()=>{r[n]=!1},{once:!0}),t.appendChild(e),r[n]=!0}function _(t){let e=o.getElementById("shopify-origin-trials");if(!e||r.__shopifyOriginTrialsDone){t();return}e.addEventListener("load",t,{once:!0}),e.addEventListener("error",t,{once:!0})}function i(){_(()=>r.setTimeout(f,0))}function m(){o.addEventListener("DOMContentLoaded",i,{once:!0})}p()?i():m()}s("\/\/cdn.shopify.com\/shopifycloud\/storefront\/assets\/storefront\/webmcp-f2c7e115.js","sha256-yxTnz8MXPs9PsqZUgco5NBrdINJtbRzOHPFz1IUHz+w=");})();
@@ -134,7 +134,7 @@ Shopify.SignInWithShop.User.recognized = false;</script>
 </script>
 <script data-source-attribution="shopify.dynamic_checkout.cart.bootstrap">document.addEventListener("DOMContentLoaded",(function(){function t(){return document.querySelector("shopify-accelerated-checkout-cart, shopify-accelerated-checkout")}if(t())Shopify.PaymentButton.init();else{new MutationObserver((function(e,n){t()&&(Shopify.PaymentButton.init(),n.disconnect())})).observe(document.body,{childList:!0,subtree:!0})}}));
 </script>
-<script data-sections="header" defer="defer" id="sections-script" src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/compiled_assets/scripts.js?v=90487813905515327061785322129"></script>
+<script data-sections="header" defer id="sections-script" src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/compiled_assets/scripts.js?v=90487813905515327061785322129"></script>
 <script id="shopify-cfh-end">window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.end');</script>
 <style data-shopify="">
       @font-face {
@@ -444,25 +444,25 @@ Shopify.SignInWithShop.User.recognized = false;</script>
         }
       }
     </style>
-<link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/base.css?v=159841507637079171801785322125" media="all" rel="stylesheet" type="text/css"/>
-<link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/component-cart-items.css?v=13033300910818915211785322125" media="print" onload="this.media='all'" rel="stylesheet"/>
-<link as="font" crossorigin="" href="https://fonts.shopifycdn.com/assistant/assistant_n4.9120912a469cad1cc292572851508ca49d12e768.woff2" rel="preload" type="font/woff2"/>
-<link as="font" crossorigin="" href="https://fonts.shopifycdn.com/assistant/assistant_n4.9120912a469cad1cc292572851508ca49d12e768.woff2" rel="preload" type="font/woff2"/>
-<link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/component-predictive-search.css?v=118923337488134913561785322125" media="print" onload="this.media='all'" rel="stylesheet"/><script>
+<link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/base.css?v=159841507637079171801785322125" media="all" rel="stylesheet" type="text/css">
+<link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/component-cart-items.css?v=13033300910818915211785322125" media="print" onload="this.media='all'" rel="stylesheet">
+<link as="font" crossorigin="" href="https://fonts.shopifycdn.com/assistant/assistant_n4.9120912a469cad1cc292572851508ca49d12e768.woff2" rel="preload" type="font/woff2">
+<link as="font" crossorigin="" href="https://fonts.shopifycdn.com/assistant/assistant_n4.9120912a469cad1cc292572851508ca49d12e768.woff2" rel="preload" type="font/woff2">
+<link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/component-predictive-search.css?v=118923337488134913561785322125" media="print" onload="this.media='all'" rel="stylesheet"><script>
       if (Shopify.designMode) {
         document.documentElement.classList.add('shopify-design-mode');
       }
     </script>
 <!-- Premium libs -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700&amp;family=Barlow+Condensed:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700&amp;family=Barlow+Condensed:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <style>
-/* ═══════════════════════════════════════════
+/* &#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;
    CHZM Visual Enhancement
    Color-matched to original: white / #121212 / #c70b0b
-   ═══════════════════════════════════════════ */
+   &#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552; */
 
 :root {
   --accent: #c70b0b;
@@ -474,7 +474,7 @@ Shopify.SignInWithShop.User.recognized = false;</script>
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* ── Typography upgrade ── */
+/* &#9472;&#9472; Typography upgrade &#9472;&#9472; */
 body,
 .shopify-section,
 .header__menu-item,
@@ -495,7 +495,7 @@ h1, h2, h3,
   letter-spacing: 0.02em !important;
 }
 
-/* ── Header upgrade ── */
+/* &#9472;&#9472; Header upgrade &#9472;&#9472; */
 .header-wrapper {
   transition: box-shadow 0.3s !important;
 }
@@ -526,7 +526,7 @@ h1, h2, h3,
   right: 0;
 }
 
-/* ── Buttons ── */
+/* &#9472;&#9472; Buttons &#9472;&#9472; */
 .button, .btn,
 .button--primary {
   border-radius: 0 !important;
@@ -542,7 +542,7 @@ h1, h2, h3,
   box-shadow: 0 6px 20px rgba(0,0,0,0.18) !important;
 }
 
-/* ── Banner / hero ── */
+/* &#9472;&#9472; Banner / hero &#9472;&#9472; */
 .banner__heading,
 .banner__content .title {
   font-family: 'Barlow Condensed', sans-serif !important;
@@ -553,7 +553,7 @@ h1, h2, h3,
   line-height: 1.05 !important;
 }
 
-/* ── Product / collection cards ── */
+/* &#9472;&#9472; Product / collection cards &#9472;&#9472; */
 .card-wrapper {
   transition: transform 0.4s var(--ease), box-shadow 0.4s !important;
 }
@@ -579,7 +579,7 @@ h1, h2, h3,
   color: var(--accent) !important;
 }
 
-/* ── Section headers ── */
+/* &#9472;&#9472; Section headers &#9472;&#9472; */
 .section-header__title,
 .featured-collection .title,
 .title--page {
@@ -590,12 +590,12 @@ h1, h2, h3,
   text-transform: uppercase !important;
 }
 
-/* ── Image overlay sections (collection tiles) ── */
+/* &#9472;&#9472; Image overlay sections (collection tiles) &#9472;&#9472; */
 .collection-list__item .card:hover .card__media img {
   transform: scale(1.07) !important;
 }
 
-/* ── Collage / multicolumn text ── */
+/* &#9472;&#9472; Collage / multicolumn text &#9472;&#9472; */
 .multicolumn-card__title {
   font-family: 'Barlow Condensed', sans-serif !important;
   font-size: 1.3rem !important;
@@ -604,7 +604,7 @@ h1, h2, h3,
   text-transform: uppercase !important;
 }
 
-/* ── Footer ── */
+/* &#9472;&#9472; Footer &#9472;&#9472; */
 .footer__heading {
   font-family: 'Barlow Condensed', sans-serif !important;
   font-size: 1.1rem !important;
@@ -616,13 +616,13 @@ h1, h2, h3,
   transition: color 0.2s !important;
 }
 
-/* ── Accent color overrides ── */
+/* &#9472;&#9472; Accent color overrides &#9472;&#9472; */
 .link,
 a.link {
   transition: color 0.25s !important;
 }
 
-/* ── Smooth image loading ── */
+/* &#9472;&#9472; Smooth image loading &#9472;&#9472; */
 img[loading="lazy"] {
   opacity: 0;
   transition: opacity 0.4s !important;
@@ -631,15 +631,15 @@ img.chzm-loaded {
   opacity: 1 !important;
 }
 
-/* ── scrollbar ── */
+/* &#9472;&#9472; scrollbar &#9472;&#9472; */
 ::-webkit-scrollbar { width: 4px; }
 ::-webkit-scrollbar-track { background: #f5f5f5; }
 ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 2px; }
 
-/* ── selection ── */
+/* &#9472;&#9472; selection &#9472;&#9472; */
 ::selection { background: var(--accent); color: #fff; }
 
-/* ── Announcement bar ── */
+/* &#9472;&#9472; Announcement bar &#9472;&#9472; */
 .announcement-bar {
   font-family: 'Barlow', sans-serif !important;
   font-size: 12px !important;
@@ -663,7 +663,7 @@ document.addEventListener('DOMContentLoaded', function() {
     else { img.addEventListener('load', function() { img.classList.add('chzm-loaded'); }); }
   });
 
-  // GSAP scroll reveal (non-blocking — graceful if GSAP loads after)
+  // GSAP scroll reveal (non-blocking &mdash; graceful if GSAP loads after)
   function initGSAP() {
     if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
     gsap.registerPlugin(ScrollTrigger);
@@ -693,50 +693,17 @@ document.addEventListener('DOMContentLoaded', function() {
   setTimeout(initGSAP, 800);
 });
 </script>
-<!-- BEGIN app block: shopify://apps/ot-theme-sections/blocks/otsb-style/45c0d634-d78b-458c-8bca-17086e7d65aa --><link href="https://cdn.shopify.com/extensions/01a22fbc-b184-7c82-8699-bebe12bf4625/ot-section-builder-7-112/assets/otsb-style.min.css" media="all" rel="stylesheet" type="text/css"/>
+<!-- BEGIN app block: shopify://apps/ot-theme-sections/blocks/otsb-style/45c0d634-d78b-458c-8bca-17086e7d65aa --><link href="https://cdn.shopify.com/extensions/01a22fbc-b184-7c82-8699-bebe12bf4625/ot-section-builder-7-112/assets/otsb-style.min.css" media="all" rel="stylesheet" type="text/css">
 <script>
   window.otsb={main_script_enabled:true,sliderScript:"https://cdn.shopify.com/extensions/01a22fbc-b184-7c82-8699-bebe12bf4625/ot-section-builder-7-112/assets/otsb-splide.min.js",loadedScript:window?.otsb?.loadedScript||[],components:{splides:{}}};
-</script><script defer="defer" src="https://cdn.shopify.com/extensions/01a22fbc-b184-7c82-8699-bebe12bf4625/ot-section-builder-7-112/assets/otsb-script.min.js"></script>
-<!-- END app block --><!-- BEGIN app block: shopify://apps/moose-whatsapp/blocks/whatsapp/b77db749-c44a-4265-8135-8b842af1b111 --><link href="https://cdn.shopify.com/extensions/01a1afae-8212-7e49-8d1f-a918da8d63fd/moosedesk-whatsapp-113/assets/wa-app.js" rel="modulepreload"/>
-<link href="https://cdn.shopify.com/extensions/01a1afae-8212-7e49-8d1f-a918da8d63fd/moosedesk-whatsapp-113/assets/wa-styled.js" rel="modulepreload"/>
-<link href="https://cdn.shopify.com/extensions/01a1afae-8212-7e49-8d1f-a918da8d63fd/moosedesk-whatsapp-113/assets/wa-launcher-shared.js" rel="modulepreload"/>
-<link href="https://cdn.shopify.com/extensions/01a1afae-8212-7e49-8d1f-a918da8d63fd/moosedesk-whatsapp-113/assets/wa-chat-button.js" rel="modulepreload"/>
-<script>
-  window.waConfigs = {
-    shop_id: "77521420525",
-    default_settings: {"whatsAppType":"web","launcherType":"icon","position":"left","bottomSpacing":20,"sideSpacing":20,"displayDevice":"desktopAndMobile","enablePrefilledMessage":false,"prefilledMessage":"","isIncludePageUrl":false,"enableWelcomeMessage":false,"hideBrandMark":false,"welcomeMessage":"Message us 🖐","welcomeMessageLength":15,"whatsAppIcon":"https:\/\/moosedesk-asset.moosedesk.com\/icons\/wa-green-icon.webp","font":"Inter, sans-serif","buttonStyle":"iconAndText","isCustomColor":false,"buttonBgColor":"#25D366","customButtonBgColor":"#25D366","textColor":"#FFFFFF","iconColor":"#FFFFFF","buttonLabel":"Help","buttonLabelLength":5,"buttonCorner":"round","buttonSizeOption":"medium","buttonCustomSize":48,"mobilePosition":"left","mobileSideSpacing":20,"mobileBottomSpacing":20,"floatingBottomSpacing":50,"mobileFloatingBottomSpacing":50,"displayPagesType":"showAll","displayPagesValues":[],"hidePagesValues":[],"timingForDisplay":"allTime","welcomeMessageDisplayDevice":"welcomeMgDesktopAndMobile","welcomeMessageFadeInTime":"0","welcomeMessageFadeInTimeUnit":"seconds","enableCountNotification":false,"countNotificationNumber":1,"visualMotionEnabled":true,"visualMotionType":"pulse","selectedIcon":"icon1","claimedSkins":[],"claimedIcons":[],"claimedMotions":[],"customIconUrl":null,"whatsAppCountryCode":"CN","whatsAppPhoneNumber":"8615088264083"},
-    advanced_settings: {"enableGA":false,"enableMetaPixel":false,"customCss":"","trackingMetaPixelEvent":"md_whatsapp_button_clicks","trackingGAEvent":"md_whatsapp_button_clicks","customJs":""},
-    custom_settings: null,
-    business_calendar: {"timezone":"America\/New_York","businessCalendarsType":"ALWAYS","days":[]},
-    profile: {"storeName":"chzmlighting","storeAvatar":""},
-    page_info: {
-      page_type: "product",
-      path: "\/products\/skd-bulbs"
-    },
-    widget_setting: {"storeAvatarType":"import","storeAvatarUrl":null,"enableGreeting":true,"enableAgent":true,"enableFaq":true,"topFaqsCount":3,"selectedAgentIds":["6a630c8b2353b4dc643ca165"],"selectedFaqIds":[],"themePreset":"green","headerBgType":"solid","headerBgColor":"#F3FCEF","headerBgGradientColor1":"#60D669","headerBgGradientColor2":"#25A244","headerBgImage":null,"headerTextColor":"#006D2F","bodyButtonColor":"#006D2F","bodyButtonTextColor":"#FFFFFF","bodyTextColor":"#151E16","overlayType":"solid","overlayColor":"#EDF6E9","overlayGradientColor1":"#EDF6E9","overlayGradientColor2":"#D4EDDA","overlayImage":null,"borderRadius":12,"footerBgColor":"#FFFFFF","footerSelectionColor":"#25D366","footerTextColor":"#FFFFFF","footerIconColor":"#FFFFFF","language":"en","widgetFont":"'Plus Jakarta Sans', 'Manrope', sans-serif","widgetLauncherType":"icon","widgetSelectedIcon":"icon1","widgetButtonLabel":"Chat","widgetCustomIconUrl":null,"widgetClaimedSkins":[],"widgetClaimedIcons":[],"widgetEnableWelcomeMessage":false,"widgetEnableCountNotification":false,"widgetCountNotificationNumber":1,"widgetVisualMotionEnabled":false,"widgetVisualMotionType":"pulse","widgetClaimedMotions":[],"enableBackgroundShadow":false},
-    agents: [{"_id":"6a630c8b2353b4dc643ca165","name":"chzmlighting","phone":"8615088264083","description":"Store Owner","status":"active"}],
-    faq_outline: [{"_id":"6a630c1ca4c61d193d8ce322","title":"Payment and discount","description":"Payment and discount","order":0,"isShowInWidget":true,"isPublish":true,"articles":[{"_id":"6a630c1ca4c61d193d8ce326","title":"What payment methods do you accept?","body":"\u003cb\u003eThis is a sample article — customize, edit, or delete as you prefer\u003c\/b\u003e\n\u003cp\u003eWe accept major credit cards, including:\u003c\/p\u003e\n\u003cul\u003e\n  \u003cli\u003eVisa\u003c\/li\u003e\n  \u003cli\u003eMasterCard\u003c\/li\u003e\n  \u003cli\u003eAmerican Express\u003c\/li\u003e\n  \u003cli\u003ePayPal\u003c\/li\u003e\n\u003c\/ul\u003e\n\u003cp\u003eWe support payments through \u003cstrong\u003eVenmo in some occasions\u003c\/strong\u003e.\u003c\/p\u003e","order":0,"isPublish":true}]},{"_id":"6a630c1ca4c61d193d8ce324","title":"Return and exchange","description":"Return \u0026 Exchange","order":1,"isShowInWidget":true,"isPublish":true,"articles":[{"_id":"6a630c1ca4c61d193d8ce327","title":"How do I return my items?","body":"\u003cb\u003eThis is a sample article — customize, edit, or delete as you prefer\u003c\/b\u003e\n\u003cp\u003eWe offer free returns to the following countries: United Kingdom (mainland), United States, Canada, Germany, France, Australia, and more.\u003c\/p\u003e\n\u003cp\u003eIf your country is not listed, you may be responsible for the cost of your return.\u003c\/p\u003e","order":0,"isPublish":true},{"_id":"6a630c1ca4c61d193d8ce329","title":"Exchange process","body":"\u003cb\u003eThis is a sample article — customize, edit, or delete as you prefer\u003c\/b\u003e\n\u003ch1\u003eInitiating Exchange:\u003c\/h1\u003e\n\u003cp\u003eContact customer service providing your order details and reason for exchange.\u003c\/p\u003e\n\u003ch1\u003ePackaging and Returning:\u003c\/h1\u003e\n\u003cp\u003eSecurely pack the item and ship it back using a reliable method.\u003c\/p\u003e\n\u003ch1\u003eReceiving Replacement:\u003c\/h1\u003e\n\u003cp\u003eOnce the exchange is processed, expect the arrival of your replacement item.\u003c\/p\u003e","order":1,"isPublish":true}]},{"_id":"6a630c1ca4c61d193d8ce323","title":"Product","description":"Product","order":2,"isShowInWidget":true,"isPublish":true,"articles":[{"_id":"6a630c1ca4c61d193d8ce32a","title":"Out of stock","body":"\u003cb\u003eThis is a sample article — customize, edit, or delete as you prefer\u003c\/b\u003e\n\u003cp\u003eWe can't always give a heads up about when products will be restocking. However, we do have a back-in-stock notification on selected product pages.\u003c\/p\u003e\n\u003ch1\u003eGET NOTIFIED ABOUT RESTOCKS\u003c\/h1\u003e\n\u003col\u003e\n  \u003cli\u003eSelect the item you're interested in\u003c\/li\u003e\n  \u003cli\u003eSelect the \u003cstrong\u003eSIZE OUT OF STOCK?\u003c\/strong\u003e link on the product page\u003c\/li\u003e\n  \u003cli\u003eHit \u003cstrong\u003eNOTIFY ME\u003c\/strong\u003e to be notified as soon as it's available\u003c\/li\u003e\n\u003c\/ol\u003e","order":0,"isPublish":true}]},{"_id":"6a630c1ca4c61d193d8ce325","title":"Policy","description":"Policy","order":3,"isShowInWidget":true,"isPublish":true,"articles":[{"_id":"6a630c1ca4c61d193d8ce328","title":"Privacy policy","body":"\u003cb\u003eThis is a sample article — customize, edit, or delete as you prefer\u003c\/b\u003e\n\u003cp\u003eWe are committed to protecting the privacy and security of your personal information. This Privacy Policy describes how we collect, use, and protect your information when you visit our website and make purchases.\u003c\/p\u003e\n\u003ch1\u003eInformation We Collect:\u003c\/h1\u003e\n\u003cp\u003e- Name, contact information, payment details, account credentials\u003c\/p\u003e\n\u003cp\u003e- Device information, cookies, and similar technologies\u003c\/p\u003e","order":0,"isPublish":true}]}],
-    translations: null,
-    languages: null,
-    is_enabled_widget: false,
-    advanced_widget_settings: {"enableGA":false,"enableMetaPixel":false,"customCss":"","customJs":"","enablePrefilledMessage":false,"prefilledMessage":"","isIncludePageUrl":false,"trackingMetaPixelEvent":"md_whatsapp_widget_clicks","trackingGAEvent":"md_whatsapp_widget_clicks"},
-    order_button_settings: null,
-    is_enabled_order_button: null,
-    money_format: "¥{{amount}} CNY",
-    store_name: "chzmlighting",
-    mode: "production"
-  };
-</script>
-<link href="https://cdn.shopify.com/extensions/01a1afae-8212-7e49-8d1f-a918da8d63fd/moosedesk-whatsapp-113/assets/order-button.css" rel="stylesheet"/>
-<script defer="" src="https://cdn.shopify.com/extensions/01a1afae-8212-7e49-8d1f-a918da8d63fd/moosedesk-whatsapp-113/assets/order-button-core.js"></script>
-<script defer="" src="https://cdn.shopify.com/extensions/01a1afae-8212-7e49-8d1f-a918da8d63fd/moosedesk-whatsapp-113/assets/order-button-cart.js"></script>
+</script><script defer src="https://cdn.shopify.com/extensions/01a22fbc-b184-7c82-8699-bebe12bf4625/ot-section-builder-7-112/assets/otsb-script.min.js"></script>
 <!-- END app block --><!-- BEGIN app block: shopify://apps/smind-sections/blocks/theme-helper/71ba2d48-8be4-4535-bc1f-0fea499001d4 -->
-<!-- BEGIN app snippet: assets --><link href="https://cdn.shopify.com/extensions/01a2307e-787f-76b4-b10e-0d8435c10d77/smind-app-331/assets/smi-base.min.css" media="all" rel="stylesheet" type="text/css"/>
+<!-- BEGIN app snippet: assets --><link href="https://cdn.shopify.com/extensions/01a2307e-787f-76b4-b10e-0d8435c10d77/smind-app-331/assets/smi-base.min.css" media="all" rel="stylesheet" type="text/css">
 <script type="text/javascript">
 	if (!window.__SMIND_CORE_INITIALIZED__) {
 		window.__SMIND_CORE_INITIALIZED__ = true;
 		window.smiObject = {
-			productId: "9137200365805",
+			productId: "15522088124653",
 			timezone: 'Asia/Phnom_Penh',
 			cartType: `drawer`,
 			routes: {
@@ -748,9 +715,9 @@ document.addEventListener('DOMContentLoaded', function() {
 			search_url: "\/search"
 			},
 			settings: {
-			currencyFormat: "¥{{amount}}",
-			moneyFormat: "¥{{amount}}",
-			moneyWithCurrencyFormat: "¥{{amount}} CNY"
+			currencyFormat: "&yen;{{amount}}",
+			moneyFormat: "&yen;{{amount}}",
+			moneyWithCurrencyFormat: "&yen;{{amount}} CNY"
 			}
 		};
 
@@ -782,23 +749,56 @@ document.addEventListener('DOMContentLoaded', function() {
 		}
 	}
 </script>
-<script defer="" src="https://cdn.shopify.com/extensions/01a2307e-787f-76b4-b10e-0d8435c10d77/smind-app-331/assets/smi-base.min.js"></script>
+<script defer src="https://cdn.shopify.com/extensions/01a2307e-787f-76b4-b10e-0d8435c10d77/smind-app-331/assets/smi-base.min.js"></script>
 <script async="" src="https://cdn.shopify.com/extensions/01a2307e-787f-76b4-b10e-0d8435c10d77/smind-app-331/assets/smi-product-blocks.js"></script>
-<script defer="" src="https://cdn.shopify.com/extensions/01a2307e-787f-76b4-b10e-0d8435c10d77/smind-app-331/assets/smi-parallax.min.js"></script>
-<script defer="" src="https://cdn.shopify.com/extensions/01a2307e-787f-76b4-b10e-0d8435c10d77/smind-app-331/assets/smi-animations.js"></script>
+<script defer src="https://cdn.shopify.com/extensions/01a2307e-787f-76b4-b10e-0d8435c10d77/smind-app-331/assets/smi-parallax.min.js"></script>
+<script defer src="https://cdn.shopify.com/extensions/01a2307e-787f-76b4-b10e-0d8435c10d77/smind-app-331/assets/smi-animations.js"></script>
 <!-- END app snippet -->
-<!-- BEGIN app snippet: theme-modal --><script data-app="free" defer="" id="smi-base-section-modal" src="https://cdn.shopify.com/extensions/01a2307e-787f-76b4-b10e-0d8435c10d77/smind-app-331/assets/smi-section-modal.min.js"></script><!-- END app snippet -->
+<!-- BEGIN app snippet: theme-modal --><script data-app="free" defer id="smi-base-section-modal" src="https://cdn.shopify.com/extensions/01a2307e-787f-76b4-b10e-0d8435c10d77/smind-app-331/assets/smi-section-modal.min.js"></script><!-- END app snippet -->
 <!-- BEGIN app snippet: check-styles --><!-- END app snippet -->
-<!-- END app block --><script defer="defer" src="https://cdn.shopify.com/extensions/01a1afae-8212-7e49-8d1f-a918da8d63fd/moosedesk-whatsapp-113/assets/wa.js" type="text/javascript"></script>
-<link href="https://monorail-edge.shopifysvc.com" rel="dns-prefetch"/>
+<!-- END app block --><!-- BEGIN app block: shopify://apps/moose-whatsapp/blocks/whatsapp/b77db749-c44a-4265-8135-8b842af1b111 --><link href="https://cdn.shopify.com/extensions/01a1afae-8212-7e49-8d1f-a918da8d63fd/moosedesk-whatsapp-113/assets/wa-app.js" rel="modulepreload">
+<link href="https://cdn.shopify.com/extensions/01a1afae-8212-7e49-8d1f-a918da8d63fd/moosedesk-whatsapp-113/assets/wa-styled.js" rel="modulepreload">
+<link href="https://cdn.shopify.com/extensions/01a1afae-8212-7e49-8d1f-a918da8d63fd/moosedesk-whatsapp-113/assets/wa-launcher-shared.js" rel="modulepreload">
+<link href="https://cdn.shopify.com/extensions/01a1afae-8212-7e49-8d1f-a918da8d63fd/moosedesk-whatsapp-113/assets/wa-chat-button.js" rel="modulepreload">
+<script>
+  window.waConfigs = {
+    shop_id: "77521420525",
+    default_settings: {"whatsAppType":"web","launcherType":"icon","position":"left","bottomSpacing":20,"sideSpacing":20,"displayDevice":"desktopAndMobile","enablePrefilledMessage":false,"prefilledMessage":"","isIncludePageUrl":false,"enableWelcomeMessage":false,"hideBrandMark":false,"welcomeMessage":"Message us &#128400;","welcomeMessageLength":15,"whatsAppIcon":"https:\/\/moosedesk-asset.moosedesk.com\/icons\/wa-green-icon.webp","font":"Inter, sans-serif","buttonStyle":"iconAndText","isCustomColor":false,"buttonBgColor":"#25D366","customButtonBgColor":"#25D366","textColor":"#FFFFFF","iconColor":"#FFFFFF","buttonLabel":"Help","buttonLabelLength":5,"buttonCorner":"round","buttonSizeOption":"medium","buttonCustomSize":48,"mobilePosition":"left","mobileSideSpacing":20,"mobileBottomSpacing":20,"floatingBottomSpacing":50,"mobileFloatingBottomSpacing":50,"displayPagesType":"showAll","displayPagesValues":[],"hidePagesValues":[],"timingForDisplay":"allTime","welcomeMessageDisplayDevice":"welcomeMgDesktopAndMobile","welcomeMessageFadeInTime":"0","welcomeMessageFadeInTimeUnit":"seconds","enableCountNotification":false,"countNotificationNumber":1,"visualMotionEnabled":true,"visualMotionType":"pulse","selectedIcon":"icon1","claimedSkins":[],"claimedIcons":[],"claimedMotions":[],"customIconUrl":null,"whatsAppCountryCode":"CN","whatsAppPhoneNumber":"8615088264083"},
+    advanced_settings: {"enableGA":false,"enableMetaPixel":false,"customCss":"","trackingMetaPixelEvent":"md_whatsapp_button_clicks","trackingGAEvent":"md_whatsapp_button_clicks","customJs":""},
+    custom_settings: null,
+    business_calendar: {"timezone":"America\/New_York","businessCalendarsType":"ALWAYS","days":[]},
+    profile: {"storeName":"chzmlighting","storeAvatar":""},
+    page_info: {
+      page_type: "product",
+      path: "\/products\/12v-dc-low-voltage-led-bulb"
+    },
+    widget_setting: {"storeAvatarType":"import","storeAvatarUrl":null,"enableGreeting":true,"enableAgent":true,"enableFaq":true,"topFaqsCount":3,"selectedAgentIds":["6a630c8b2353b4dc643ca165"],"selectedFaqIds":[],"themePreset":"green","headerBgType":"solid","headerBgColor":"#F3FCEF","headerBgGradientColor1":"#60D669","headerBgGradientColor2":"#25A244","headerBgImage":null,"headerTextColor":"#006D2F","bodyButtonColor":"#006D2F","bodyButtonTextColor":"#FFFFFF","bodyTextColor":"#151E16","overlayType":"solid","overlayColor":"#EDF6E9","overlayGradientColor1":"#EDF6E9","overlayGradientColor2":"#D4EDDA","overlayImage":null,"borderRadius":12,"footerBgColor":"#FFFFFF","footerSelectionColor":"#25D366","footerTextColor":"#FFFFFF","footerIconColor":"#FFFFFF","language":"en","widgetFont":"'Plus Jakarta Sans', 'Manrope', sans-serif","widgetLauncherType":"icon","widgetSelectedIcon":"icon1","widgetButtonLabel":"Chat","widgetCustomIconUrl":null,"widgetClaimedSkins":[],"widgetClaimedIcons":[],"widgetEnableWelcomeMessage":false,"widgetEnableCountNotification":false,"widgetCountNotificationNumber":1,"widgetVisualMotionEnabled":false,"widgetVisualMotionType":"pulse","widgetClaimedMotions":[],"enableBackgroundShadow":false},
+    agents: [{"_id":"6a630c8b2353b4dc643ca165","name":"chzmlighting","phone":"8615088264083","description":"Store Owner","status":"active"}],
+    faq_outline: [{"_id":"6a630c1ca4c61d193d8ce322","title":"Payment and discount","description":"Payment and discount","order":0,"isShowInWidget":true,"isPublish":true,"articles":[{"_id":"6a630c1ca4c61d193d8ce326","title":"What payment methods do you accept?","body":"\u003cb\u003eThis is a sample article &mdash; customize, edit, or delete as you prefer\u003c\/b\u003e\n\u003cp\u003eWe accept major credit cards, including:\u003c\/p\u003e\n\u003cul\u003e\n  \u003cli\u003eVisa\u003c\/li\u003e\n  \u003cli\u003eMasterCard\u003c\/li\u003e\n  \u003cli\u003eAmerican Express\u003c\/li\u003e\n  \u003cli\u003ePayPal\u003c\/li\u003e\n\u003c\/ul\u003e\n\u003cp\u003eWe support payments through \u003cstrong\u003eVenmo in some occasions\u003c\/strong\u003e.\u003c\/p\u003e","order":0,"isPublish":true}]},{"_id":"6a630c1ca4c61d193d8ce324","title":"Return and exchange","description":"Return \u0026 Exchange","order":1,"isShowInWidget":true,"isPublish":true,"articles":[{"_id":"6a630c1ca4c61d193d8ce327","title":"How do I return my items?","body":"\u003cb\u003eThis is a sample article &mdash; customize, edit, or delete as you prefer\u003c\/b\u003e\n\u003cp\u003eWe offer free returns to the following countries: United Kingdom (mainland), United States, Canada, Germany, France, Australia, and more.\u003c\/p\u003e\n\u003cp\u003eIf your country is not listed, you may be responsible for the cost of your return.\u003c\/p\u003e","order":0,"isPublish":true},{"_id":"6a630c1ca4c61d193d8ce329","title":"Exchange process","body":"\u003cb\u003eThis is a sample article &mdash; customize, edit, or delete as you prefer\u003c\/b\u003e\n\u003ch1\u003eInitiating Exchange:\u003c\/h1\u003e\n\u003cp\u003eContact customer service providing your order details and reason for exchange.\u003c\/p\u003e\n\u003ch1\u003ePackaging and Returning:\u003c\/h1\u003e\n\u003cp\u003eSecurely pack the item and ship it back using a reliable method.\u003c\/p\u003e\n\u003ch1\u003eReceiving Replacement:\u003c\/h1\u003e\n\u003cp\u003eOnce the exchange is processed, expect the arrival of your replacement item.\u003c\/p\u003e","order":1,"isPublish":true}]},{"_id":"6a630c1ca4c61d193d8ce323","title":"Product","description":"Product","order":2,"isShowInWidget":true,"isPublish":true,"articles":[{"_id":"6a630c1ca4c61d193d8ce32a","title":"Out of stock","body":"\u003cb\u003eThis is a sample article &mdash; customize, edit, or delete as you prefer\u003c\/b\u003e\n\u003cp\u003eWe can't always give a heads up about when products will be restocking. However, we do have a back-in-stock notification on selected product pages.\u003c\/p\u003e\n\u003ch1\u003eGET NOTIFIED ABOUT RESTOCKS\u003c\/h1\u003e\n\u003col\u003e\n  \u003cli\u003eSelect the item you're interested in\u003c\/li\u003e\n  \u003cli\u003eSelect the \u003cstrong\u003eSIZE OUT OF STOCK?\u003c\/strong\u003e link on the product page\u003c\/li\u003e\n  \u003cli\u003eHit \u003cstrong\u003eNOTIFY ME\u003c\/strong\u003e to be notified as soon as it's available\u003c\/li\u003e\n\u003c\/ol\u003e","order":0,"isPublish":true}]},{"_id":"6a630c1ca4c61d193d8ce325","title":"Policy","description":"Policy","order":3,"isShowInWidget":true,"isPublish":true,"articles":[{"_id":"6a630c1ca4c61d193d8ce328","title":"Privacy policy","body":"\u003cb\u003eThis is a sample article &mdash; customize, edit, or delete as you prefer\u003c\/b\u003e\n\u003cp\u003eWe are committed to protecting the privacy and security of your personal information. This Privacy Policy describes how we collect, use, and protect your information when you visit our website and make purchases.\u003c\/p\u003e\n\u003ch1\u003eInformation We Collect:\u003c\/h1\u003e\n\u003cp\u003e- Name, contact information, payment details, account credentials\u003c\/p\u003e\n\u003cp\u003e- Device information, cookies, and similar technologies\u003c\/p\u003e","order":0,"isPublish":true}]}],
+    translations: null,
+    languages: null,
+    is_enabled_widget: false,
+    advanced_widget_settings: {"enableGA":false,"enableMetaPixel":false,"customCss":"","customJs":"","enablePrefilledMessage":false,"prefilledMessage":"","isIncludePageUrl":false,"trackingMetaPixelEvent":"md_whatsapp_widget_clicks","trackingGAEvent":"md_whatsapp_widget_clicks"},
+    order_button_settings: null,
+    is_enabled_order_button: null,
+    money_format: "&yen;{{amount}} CNY",
+    store_name: "chzmlighting",
+    mode: "production"
+  };
+</script>
+<link href="https://cdn.shopify.com/extensions/01a1afae-8212-7e49-8d1f-a918da8d63fd/moosedesk-whatsapp-113/assets/order-button.css" rel="stylesheet">
+<script defer src="https://cdn.shopify.com/extensions/01a1afae-8212-7e49-8d1f-a918da8d63fd/moosedesk-whatsapp-113/assets/order-button-core.js"></script>
+<script defer src="https://cdn.shopify.com/extensions/01a1afae-8212-7e49-8d1f-a918da8d63fd/moosedesk-whatsapp-113/assets/order-button-cart.js"></script>
+<!-- END app block --><script defer src="https://cdn.shopify.com/extensions/01a1afae-8212-7e49-8d1f-a918da8d63fd/moosedesk-whatsapp-113/assets/wa.js" type="text/javascript"></script>
+<link href="https://monorail-edge.shopifysvc.com" rel="dns-prefetch">
 <script>
   window.__TREKKIE_SHIM_QUEUE = window.__TREKKIE_SHIM_QUEUE || [];
 </script>
-<script>(function(){var wpmLoader=function(){"use strict";var e=/Googlebot|Storebot-Google|bingbot|Baiduspider|YandexBot|DuckDuckBot|Slurp|facebookexternalhit|Twitterbot|LinkedInBot|Applebot|AdsBot-Google|Mediapartners-Google|APIs-Google|PetalBot|SemrushBot|AhrefsBot|MJ12bot|DotBot|Acunetix|PerplexityBot|Perplexity-User/i,t=/bytedance/i;function i(){try{var e=document.cookie;if(!e||"string"!=typeof e)return;for(var t=0,i=e.split(";");t<i.length;t++){var n=i[t],r=n.indexOf("=");if(-1!==r){var o=n.slice(0,r).trim();if(o){var a=void 0;try{a=decodeURIComponent(o)}catch(e){a=o}if("_shopify_s"===a){var d=n.slice(r+1).trim();try{return decodeURIComponent(d)}catch(e){return d}}}}}return}catch(e){return}}function n(e){try{"undefined"!=typeof console&&"function"==typeof console.warn&&console.warn(e)}catch(e){}}function r(e,t){return"string"==typeof e&&e.length>0&&e.length<=t?e:void 0}function o(e){var t;switch(null==(t=null==e?void 0:e.navigation)?void 0:t.type){case 0:return"navigate";case 1:return"reload";case 2:return"back_forward";default:return}}function a(){var e,t,i;try{var n=null==(i=null==(t=null==(e=self.ShopifyAnalytics)?void 0:e.lib)?void 0:t.trekkie)?void 0:i.state;return"awaiting-consent"===n||"initialized"===n?n:void 0}catch(e){return}}return function(d,s,u,l){var c=arguments.length>4&&void 0!==arguments[4]?arguments[4]:{};try{var p=c.trekkieShim;!0!==p&&"true"!==p||null!=window.__TREKKIE_SHIM_QUEUE||(window.__TREKKIE_SHIM_QUEUE=[])}catch(e){}var f,v,h,y,g=(v=(f={modern:/Edge?\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Firefox\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Chrom(ium|e)\/(9{2}|\d{3,})\.\d+(\.\d+|)|(Maci|X1{2}).+ Version\/(15\.\d+|(1[6-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(9{2}|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(15[._]\d+|(1[6-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|SamsungBrowser\/([2-9]\d|\d{3,})\.\d+/,legacy:/Edge?\/(1[6-9]|[2-9]\d|\d{3,})\.\d+(\.\d+|)|Firefox\/(5[4-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)|Chrom(ium|e)\/(5[1-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)([\d.]+$|.*Safari\/(?![\d.]+ Edge\/[\d.]+$))|(Maci|X1{2}).+ Version\/(10\.\d+|(1[1-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(3[89]|[4-9]\d|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(10[._]\d+|(1[1-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Mobile Safari.+OPR\/([89]\d|\d{3,})\.\d+\.\d+|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+(UC? ?Browser|UCWEB|U3)[ /]?(15\.([5-9]|\d{2,})|(1[6-9]|[2-9]\d|\d{3,})\.\d+)\.\d+|SamsungBrowser\/(5\.\d+|([6-9]|\d{2,})\.\d+)|Android.+MQ{2}Browser\/(14(\.(9|\d{2,})|)|(1[5-9]|[2-9]\d|\d{3,})(\.\d+|))(\.\d+|)|K[Aa][Ii]OS\/(3\.\d+|([4-9]|\d{2,})\.\d+)(\.\d+|)/}).modern,h=f.legacy,(y=navigator.userAgent).match(e)?"bot":y.match(v)?"modern":y.match(h)?"legacy":y.match(t)?"bot":"unknown"),m=function(e){var t,i,n=r(e,128);try{var a=window.performance,d=null==(t=null==a?void 0:a.getEntriesByType)?void 0:t.call(a,"navigation")[0];if(!d)return{requestId:n,navigationType:o(a)};var s="type"in d?r(d.type,64):void 0,u="serverTiming"in d&&Array.isArray(d.serverTiming)?d.serverTiming:[];return{requestId:null!=n?n:r(null==(i=u.find(function(e){return"requestID"===e.name}))?void 0:i.description,128),navigationType:s}}catch(e){return{requestId:n}}}(c.requestId),w=function(e){var t=e.version,r=e.browserTarget,o=e.surface,a=e.shopId,d=e.monorailEndpoint,s=window.location.href;return{emit:function(e){var u=e.status,l=e.errorMsg,c=e.failureReason,p=e.useKeepaliveFallback,f=void 0!==p&&p,v=e.navigationType,h=e.pagehidePersisted,y=e.requestId,g=e.trekkieState;if(d){var m,w;try{var b=(new Date).getTime();m=JSON.stringify({metadata:{event_sent_at_ms:b},events:[{schema_id:"web_pixels_manager_load/3.3",payload:{version:t,bundle_target:r,page_url:s,status:u,surface:o,error_msg:l,failure_reason:c,navigation_type:v,pagehide_persisted:h,request_id:y,trekkie_state:g,shop_id:a,visit_token:i()},metadata:{event_created_at_ms:b}}]})}catch(e){return}try{if("function"==typeof window.navigator.sendBeacon&&-1===(w=window.navigator.userAgent).indexOf("iPhone; CPU iPhone OS 12_")&&-1===w.indexOf("iPad; CPU OS 12_")&&-1===w.indexOf("iPod touch; CPU iPhone OS 12_")&&window.navigator.sendBeacon.bind(window.navigator)(d,m))return}catch(e){}if(f)try{"function"==typeof window.fetch&&window.fetch(d,{method:"POST",headers:{"Content-Type":"text/plain"},body:m,keepalive:!0}).catch(function(){})}catch(e){}else try{var _=new XMLHttpRequest;_.open("POST",d,!0),_.setRequestHeader("Content-Type","text/plain"),_.send(m)}catch(e){n("[Web Pixels Manager] Got an unhandled error while logging to Monorail.")}}else n("[Web Pixels Manager] No Monorail endpoint provided, skipping logging.")}}}({version:u,browserTarget:g,surface:d.surface,shopId:d.shopId,monorailEndpoint:d.monorailEndpoint});if(Boolean(null==(_=null==(b=window.Shopify)?void 0:b.analytics)?void 0:_.replayQueue))w.emit({status:"setup-skipped",errorMsg:"replay queue already initialized."});else{var b,_;w.emit({status:"setup-started"}),window.Shopify=window.Shopify||{};var S=window.Shopify;S.analytics=S.analytics||{};var P=S.analytics;P.replayQueue=[],P.publish=function(e,t,i){return P.replayQueue.push([e,t,i]),!0};try{self.performance.mark("wpm:start")}catch(e){}var k,C="modern"===g?"modern":"legacy",E=(null!=l?l:{modern:"",legacy:""})[C],I=[(k={baseUrl:s,hashVersion:u,buildTarget:C}).baseUrl,"/wpm","/b",k.hashVersion,"modern"===k.buildTarget?"m":"l",".js"].join(""),O=!1,T=!1;try{c.browserTarget=g,function(){O=!0;try{window.addEventListener("pagehide",M)}catch(e){O=!1}}(),R(function(){try{R(x)}catch(e){D(e)}}),w.emit({status:"loading",requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()})}catch(e){D(e)}}function U(){var e;if(q(),!function(){var e,t;return Boolean(null==(t=null==(e=window.Shopify)?void 0:e.analytics)?void 0:t.initialized)}()){var t,i,n;try{if("function"!=typeof(null==(e=window.webPixelsManager)?void 0:e.init))return void A();if(!(null!==(n=i=t=window.webPixelsManager.init(d))&&"function"!=typeof n&&Object(n)===n&&"publish"in i&&"function"==typeof i.publish&&"publishCustomEvent"in i&&"function"==typeof i.publishCustomEvent&&"visitor"in i&&"function"==typeof i.visitor))return void A()}catch(e){return void A(e)}var r=window.Shopify.analytics;r.replayQueue.forEach(function(e){var i=e[0],n=e[1],r=e[2];t.publishCustomEvent(i,n,r)}),r.replayQueue=[],r.publish=t.publishCustomEvent,r.visitor=t.visitor,r.initialized=!0}}function A(e){B("manager_api_unavailable",void 0===e?void 0:Q(e))}function x(){B("script_load_failed","".concat(I," has failed to load"))}function B(e,t){T||(T=!0,q(),w.emit({status:"failed",errorMsg:t,failureReason:e,requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()}))}function M(e){O&&(q(),w.emit({status:"pagehide-while-loading",useKeepaliveFallback:!0,pagehidePersisted:e.persisted,requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()}))}function q(){O=!1;try{window.removeEventListener("pagehide",M)}catch(e){}}function R(e){var t;!function(e){var t=e.src,i=e.async,n=void 0===i||i,r=e.onload,o=e.onerror,a=e.sri,d=e.scriptDataAttributes,s=void 0===d?{}:d,u=document.createElement("script"),l=document.querySelector("head"),c=document.querySelector("body");if(u.async=n,u.src=t,a&&(u.integrity=a,u.crossOrigin="anonymous"),s)for(var p in s)if(Object.prototype.hasOwnProperty.call(s,p))try{u.dataset[p]=String(s[p])}catch(e){}if(r&&u.addEventListener("load",r),o&&u.addEventListener("error",o),l)l.appendChild(u);else{if(!c)throw new Error("Did not find a head or body element to append the script");c.appendChild(u)}}({src:I,async:!0,onload:U,onerror:e,sri:(t=E,"string"==typeof t&&/^sha384-[A-Za-z0-9+/=]+$/.test(t)?E:""),scriptDataAttributes:c})}function D(e){B("script_append_failed",Q(e))}function Q(e){return e instanceof Error?e.message:"Unknown error"}}}();wpmLoader({shopId: 77521420525,storefrontBaseUrl: "https://www.chzmlighting.com",extensionsBaseUrl: "https://extensions.shopifycdn.com/cdn/shopifycloud/web-pixels-manager",monorailEndpoint: "https://monorail-edge.shopifysvc.com/unstable/produce_batch",surface: "storefront-renderer",enabledBetaFlags: ["7b21cf0b","b13923a8","4c64608a","08197dfb","84489765"],webPixelsConfigList: [{"id":"2813952237","configuration":"{\"config\":\"{\\\"google_tag_ids\\\":[\\\"AW-17859691328\\\",\\\"GTM-58PQD49G\\\"],\\\"target_country\\\":\\\"ZZ\\\",\\\"gtag_events\\\":[{\\\"type\\\":\\\"begin_checkout\\\",\\\"action_label\\\":\\\"AW-17859691328\\\/Y0SyCKepo74dEMCGlcRC\\\"},{\\\"type\\\":\\\"search\\\",\\\"action_label\\\":\\\"AW-17859691328\\\/UntrCKacpL4dEMCGlcRC\\\"},{\\\"type\\\":\\\"view_item\\\",\\\"action_label\\\":[\\\"AW-17859691328\\\/McvDCKOcpL4dEMCGlcRC\\\",\\\"MC-LSSH3DLVM5\\\"]},{\\\"type\\\":\\\"purchase\\\",\\\"action_label\\\":[\\\"AW-17859691328\\\/Mp0vCKSpo74dEMCGlcRC\\\",\\\"MC-LSSH3DLVM5\\\"]},{\\\"type\\\":\\\"page_view\\\",\\\"action_label\\\":[\\\"AW-17859691328\\\/1nkmCKCcpL4dEMCGlcRC\\\",\\\"MC-LSSH3DLVM5\\\"]},{\\\"type\\\":\\\"add_payment_info\\\",\\\"action_label\\\":\\\"AW-17859691328\\\/ZV54CKmcpL4dEMCGlcRC\\\"},{\\\"type\\\":\\\"add_to_cart\\\",\\\"action_label\\\":\\\"AW-17859691328\\\/sdUCCJ2cpL4dEMCGlcRC\\\"}],\\\"enable_monitoring_mode\\\":false}\"}","eventPayloadVersion":"v1","runtimeContext":"OPEN","scriptVersion":"a3321ca85cf5aaf6b57585fcd8d67b3a","type":"APP","apiClientId":1780363,"privacyPurposes":[],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized","enabledFlags":["9a3ed68a"]},{"id":"2421686509","configuration":"{\"accountID\":\"77521420525\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"700821903af30ebdde514ef59981cce4","type":"APP","apiClientId":242350882817,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized"},{"id":"shopify-app-pixel","configuration":"{}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"0540","apiClientId":"shopify-pixel","type":"APP","privacyPurposes":["ANALYTICS","MARKETING"]},{"id":"shopify-custom-pixel","eventPayloadVersion":"v1","runtimeContext":"LAX","scriptVersion":"0540","apiClientId":"shopify-pixel","type":"CUSTOM","privacyPurposes":["ANALYTICS","MARKETING"]}],isMerchantRequest: false,initData: {"shop":{"name":"chzmlighting","paymentSettings":{"currencyCode":"CNY"},"myshopifyDomain":"chzmlighting.myshopify.com","countryCode":"CN","storefrontUrl":"https:\/\/www.chzmlighting.com"},"customer":null,"cart":{"cost":{"totalAmount":{"amount":0.0,"currencyCode":"CNY"}},"lines":[{"cost":{"totalAmount":{"amount":0.0,"currencyCode":"CNY"}},"merchandise":{"price":{"amount":0.0,"currencyCode":"CNY"},"product":{"title":"LED Downlight Size Chart","vendor":"CHZM Lighting","id":"9467463860461","untranslatedTitle":"LED Downlight Size Chart","url":"\/products\/chzm-12w-anti-glare-led-downlight-4000k","type":"Indoor Lighting"},"id":"50351726002413","image":{"src":"https:\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/11_2.jpg?v=1785302609"},"sku":null,"title":"Default Title","untranslatedTitle":"Default Title"},"quantity":1}],"totalQuantity":1,"attributes":[],"id":"hWNJmNG0Azs0LcttN3V3aQXo"},"checkout":null,"productVariants":[{"price":{"amount":0.0,"currencyCode":"CNY"},"product":{"title":"SKD LED Bulbs, Emergency Bulb Manufacturing Supply","vendor":"yiwu-jiehui-lighting-electrical-appliance-co-ltd-en","id":"9137200365805","untranslatedTitle":"SKD LED Bulbs, Emergency Bulb Manufacturing Supply","url":"\/products\/skd-bulbs","type":"Indoor Lighting"},"id":"48862204362989","image":{"src":"https:\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/1_43a03a35-0e63-4e75-afb2-f501d641dc35.jpg?v=1762242604"},"sku":null,"title":"Default Title","untranslatedTitle":"Default Title"}],"products":[{"id":"9137200365805","handle":"skd-bulbs","isCollective":null,"title":"SKD LED Bulbs, Emergency Bulb Manufacturing Supply","type":"Indoor Lighting","untranslatedTitle":"SKD LED Bulbs, Emergency Bulb Manufacturing Supply","url":"\/products\/skd-bulbs","vendor":"yiwu-jiehui-lighting-electrical-appliance-co-ltd-en","remoteShopId":null,"variants":[{"id":"48862204362989","image":{"src":"https:\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/1_43a03a35-0e63-4e75-afb2-f501d641dc35.jpg?v=1762242604"},"price":{"amount":0.0,"currencyCode":"CNY"},"sku":null,"title":"Default Title","untranslatedTitle":"Default Title"}]},{"id":"9467463860461","handle":"chzm-12w-anti-glare-led-downlight-4000k","isCollective":null,"title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"50351726002413","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]}],"purchasingCompany":null},},"https://cdn.shopify.com","15451528w2c618d7fpfa16f52dm59493539",{"modern":"","legacy":""},{"trekkieShim":true,"agentContext":true,"apiClientId":"580111","facebookCapiEnabled":"true","themeId":"161526415597","themePublished":"true","eventMetadataId":"848c7705-5c0a-4be6-8649-a50ae7820702","pageType":"product","resourceId":"9137200365805","shopId":"77521420525","storefrontBaseUrl":"https:\/\/www.chzmlighting.com","extensionBaseUrl":"https:\/\/extensions.shopifycdn.com\/cdn\/shopifycloud\/web-pixels-manager","surface":"storefront-renderer","enabledBetaFlags":"[\"7b21cf0b\", \"b13923a8\", \"4c64608a\", \"08197dfb\", \"84489765\"]","isMerchantRequest":"false","hashVersion":"15451528w2c618d7fpfa16f52dm59493539","publish":"custom","events":"[[\"page_viewed\",{}],[\"product_viewed\",{\"productVariant\":{\"price\":{\"amount\":0.0,\"currencyCode\":\"CNY\"},\"product\":{\"title\":\"SKD LED Bulbs, Emergency Bulb Manufacturing Supply\",\"vendor\":\"yiwu-jiehui-lighting-electrical-appliance-co-ltd-en\",\"id\":\"9137200365805\",\"untranslatedTitle\":\"SKD LED Bulbs, Emergency Bulb Manufacturing Supply\",\"url\":\"\/products\/skd-bulbs\",\"type\":\"Indoor Lighting\"},\"id\":\"48862204362989\",\"image\":{\"src\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/1_43a03a35-0e63-4e75-afb2-f501d641dc35.jpg?v=1762242604\"},\"sku\":null,\"title\":\"Default Title\",\"untranslatedTitle\":\"Default Title\"}}]]"});})();</script><script>
+<script>(function(){var wpmLoader=function(){"use strict";var e=/Googlebot|Storebot-Google|bingbot|Baiduspider|YandexBot|DuckDuckBot|Slurp|facebookexternalhit|Twitterbot|LinkedInBot|Applebot|AdsBot-Google|Mediapartners-Google|APIs-Google|PetalBot|SemrushBot|AhrefsBot|MJ12bot|DotBot|Acunetix|PerplexityBot|Perplexity-User/i,t=/bytedance/i;function i(){try{var e=document.cookie;if(!e||"string"!=typeof e)return;for(var t=0,i=e.split(";");t<i.length;t++){var n=i[t],r=n.indexOf("=");if(-1!==r){var o=n.slice(0,r).trim();if(o){var a=void 0;try{a=decodeURIComponent(o)}catch(e){a=o}if("_shopify_s"===a){var d=n.slice(r+1).trim();try{return decodeURIComponent(d)}catch(e){return d}}}}}return}catch(e){return}}function n(e){try{"undefined"!=typeof console&&"function"==typeof console.warn&&console.warn(e)}catch(e){}}function r(e,t){return"string"==typeof e&&e.length>0&&e.length<=t?e:void 0}function o(e){var t;switch(null==(t=null==e?void 0:e.navigation)?void 0:t.type){case 0:return"navigate";case 1:return"reload";case 2:return"back_forward";default:return}}function a(){var e,t,i;try{var n=null==(i=null==(t=null==(e=self.ShopifyAnalytics)?void 0:e.lib)?void 0:t.trekkie)?void 0:i.state;return"awaiting-consent"===n||"initialized"===n?n:void 0}catch(e){return}}return function(d,s,u,l){var c=arguments.length>4&&void 0!==arguments[4]?arguments[4]:{};try{var p=c.trekkieShim;!0!==p&&"true"!==p||null!=window.__TREKKIE_SHIM_QUEUE||(window.__TREKKIE_SHIM_QUEUE=[])}catch(e){}var f,v,h,y,g=(v=(f={modern:/Edge?\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Firefox\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Chrom(ium|e)\/(9{2}|\d{3,})\.\d+(\.\d+|)|(Maci|X1{2}).+ Version\/(15\.\d+|(1[6-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(9{2}|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(15[._]\d+|(1[6-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|SamsungBrowser\/([2-9]\d|\d{3,})\.\d+/,legacy:/Edge?\/(1[6-9]|[2-9]\d|\d{3,})\.\d+(\.\d+|)|Firefox\/(5[4-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)|Chrom(ium|e)\/(5[1-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)([\d.]+$|.*Safari\/(?![\d.]+ Edge\/[\d.]+$))|(Maci|X1{2}).+ Version\/(10\.\d+|(1[1-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(3[89]|[4-9]\d|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(10[._]\d+|(1[1-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Mobile Safari.+OPR\/([89]\d|\d{3,})\.\d+\.\d+|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+(UC? ?Browser|UCWEB|U3)[ /]?(15\.([5-9]|\d{2,})|(1[6-9]|[2-9]\d|\d{3,})\.\d+)\.\d+|SamsungBrowser\/(5\.\d+|([6-9]|\d{2,})\.\d+)|Android.+MQ{2}Browser\/(14(\.(9|\d{2,})|)|(1[5-9]|[2-9]\d|\d{3,})(\.\d+|))(\.\d+|)|K[Aa][Ii]OS\/(3\.\d+|([4-9]|\d{2,})\.\d+)(\.\d+|)/}).modern,h=f.legacy,(y=navigator.userAgent).match(e)?"bot":y.match(v)?"modern":y.match(h)?"legacy":y.match(t)?"bot":"unknown"),m=function(e){var t,i,n=r(e,128);try{var a=window.performance,d=null==(t=null==a?void 0:a.getEntriesByType)?void 0:t.call(a,"navigation")[0];if(!d)return{requestId:n,navigationType:o(a)};var s="type"in d?r(d.type,64):void 0,u="serverTiming"in d&&Array.isArray(d.serverTiming)?d.serverTiming:[];return{requestId:null!=n?n:r(null==(i=u.find(function(e){return"requestID"===e.name}))?void 0:i.description,128),navigationType:s}}catch(e){return{requestId:n}}}(c.requestId),w=function(e){var t=e.version,r=e.browserTarget,o=e.surface,a=e.shopId,d=e.monorailEndpoint,s=window.location.href;return{emit:function(e){var u=e.status,l=e.errorMsg,c=e.failureReason,p=e.useKeepaliveFallback,f=void 0!==p&&p,v=e.navigationType,h=e.pagehidePersisted,y=e.requestId,g=e.trekkieState;if(d){var m,w;try{var b=(new Date).getTime();m=JSON.stringify({metadata:{event_sent_at_ms:b},events:[{schema_id:"web_pixels_manager_load/3.3",payload:{version:t,bundle_target:r,page_url:s,status:u,surface:o,error_msg:l,failure_reason:c,navigation_type:v,pagehide_persisted:h,request_id:y,trekkie_state:g,shop_id:a,visit_token:i()},metadata:{event_created_at_ms:b}}]})}catch(e){return}try{if("function"==typeof window.navigator.sendBeacon&&-1===(w=window.navigator.userAgent).indexOf("iPhone; CPU iPhone OS 12_")&&-1===w.indexOf("iPad; CPU OS 12_")&&-1===w.indexOf("iPod touch; CPU iPhone OS 12_")&&window.navigator.sendBeacon.bind(window.navigator)(d,m))return}catch(e){}if(f)try{"function"==typeof window.fetch&&window.fetch(d,{method:"POST",headers:{"Content-Type":"text/plain"},body:m,keepalive:!0}).catch(function(){})}catch(e){}else try{var _=new XMLHttpRequest;_.open("POST",d,!0),_.setRequestHeader("Content-Type","text/plain"),_.send(m)}catch(e){n("[Web Pixels Manager] Got an unhandled error while logging to Monorail.")}}else n("[Web Pixels Manager] No Monorail endpoint provided, skipping logging.")}}}({version:u,browserTarget:g,surface:d.surface,shopId:d.shopId,monorailEndpoint:d.monorailEndpoint});if(Boolean(null==(_=null==(b=window.Shopify)?void 0:b.analytics)?void 0:_.replayQueue))w.emit({status:"setup-skipped",errorMsg:"replay queue already initialized."});else{var b,_;w.emit({status:"setup-started"}),window.Shopify=window.Shopify||{};var S=window.Shopify;S.analytics=S.analytics||{};var P=S.analytics;P.replayQueue=[],P.publish=function(e,t,i){return P.replayQueue.push([e,t,i]),!0};try{self.performance.mark("wpm:start")}catch(e){}var k,C="modern"===g?"modern":"legacy",E=(null!=l?l:{modern:"",legacy:""})[C],I=[(k={baseUrl:s,hashVersion:u,buildTarget:C}).baseUrl,"/wpm","/b",k.hashVersion,"modern"===k.buildTarget?"m":"l",".js"].join(""),O=!1,T=!1;try{c.browserTarget=g,function(){O=!0;try{window.addEventListener("pagehide",M)}catch(e){O=!1}}(),R(function(){try{R(x)}catch(e){D(e)}}),w.emit({status:"loading",requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()})}catch(e){D(e)}}function U(){var e;if(q(),!function(){var e,t;return Boolean(null==(t=null==(e=window.Shopify)?void 0:e.analytics)?void 0:t.initialized)}()){var t,i,n;try{if("function"!=typeof(null==(e=window.webPixelsManager)?void 0:e.init))return void A();if(!(null!==(n=i=t=window.webPixelsManager.init(d))&&"function"!=typeof n&&Object(n)===n&&"publish"in i&&"function"==typeof i.publish&&"publishCustomEvent"in i&&"function"==typeof i.publishCustomEvent&&"visitor"in i&&"function"==typeof i.visitor))return void A()}catch(e){return void A(e)}var r=window.Shopify.analytics;r.replayQueue.forEach(function(e){var i=e[0],n=e[1],r=e[2];t.publishCustomEvent(i,n,r)}),r.replayQueue=[],r.publish=t.publishCustomEvent,r.visitor=t.visitor,r.initialized=!0}}function A(e){B("manager_api_unavailable",void 0===e?void 0:Q(e))}function x(){B("script_load_failed","".concat(I," has failed to load"))}function B(e,t){T||(T=!0,q(),w.emit({status:"failed",errorMsg:t,failureReason:e,requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()}))}function M(e){O&&(q(),w.emit({status:"pagehide-while-loading",useKeepaliveFallback:!0,pagehidePersisted:e.persisted,requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()}))}function q(){O=!1;try{window.removeEventListener("pagehide",M)}catch(e){}}function R(e){var t;!function(e){var t=e.src,i=e.async,n=void 0===i||i,r=e.onload,o=e.onerror,a=e.sri,d=e.scriptDataAttributes,s=void 0===d?{}:d,u=document.createElement("script"),l=document.querySelector("head"),c=document.querySelector("body");if(u.async=n,u.src=t,a&&(u.integrity=a,u.crossOrigin="anonymous"),s)for(var p in s)if(Object.prototype.hasOwnProperty.call(s,p))try{u.dataset[p]=String(s[p])}catch(e){}if(r&&u.addEventListener("load",r),o&&u.addEventListener("error",o),l)l.appendChild(u);else{if(!c)throw new Error("Did not find a head or body element to append the script");c.appendChild(u)}}({src:I,async:!0,onload:U,onerror:e,sri:(t=E,"string"==typeof t&&/^sha384-[A-Za-z0-9+/=]+$/.test(t)?E:""),scriptDataAttributes:c})}function D(e){B("script_append_failed",Q(e))}function Q(e){return e instanceof Error?e.message:"Unknown error"}}}();wpmLoader({shopId: 77521420525,storefrontBaseUrl: "https://www.chzmlighting.com",extensionsBaseUrl: "https://extensions.shopifycdn.com/cdn/shopifycloud/web-pixels-manager",monorailEndpoint: "https://monorail-edge.shopifysvc.com/unstable/produce_batch",surface: "storefront-renderer",enabledBetaFlags: ["7b21cf0b","b13923a8","4c64608a","08197dfb","84489765"],webPixelsConfigList: [{"id":"2813952237","configuration":"{\"config\":\"{\\\"google_tag_ids\\\":[\\\"AW-17859691328\\\",\\\"GTM-58PQD49G\\\"],\\\"target_country\\\":\\\"ZZ\\\",\\\"gtag_events\\\":[{\\\"type\\\":\\\"begin_checkout\\\",\\\"action_label\\\":\\\"AW-17859691328\\\/Y0SyCKepo74dEMCGlcRC\\\"},{\\\"type\\\":\\\"search\\\",\\\"action_label\\\":\\\"AW-17859691328\\\/UntrCKacpL4dEMCGlcRC\\\"},{\\\"type\\\":\\\"view_item\\\",\\\"action_label\\\":[\\\"AW-17859691328\\\/McvDCKOcpL4dEMCGlcRC\\\",\\\"MC-LSSH3DLVM5\\\"]},{\\\"type\\\":\\\"purchase\\\",\\\"action_label\\\":[\\\"AW-17859691328\\\/Mp0vCKSpo74dEMCGlcRC\\\",\\\"MC-LSSH3DLVM5\\\"]},{\\\"type\\\":\\\"page_view\\\",\\\"action_label\\\":[\\\"AW-17859691328\\\/1nkmCKCcpL4dEMCGlcRC\\\",\\\"MC-LSSH3DLVM5\\\"]},{\\\"type\\\":\\\"add_payment_info\\\",\\\"action_label\\\":\\\"AW-17859691328\\\/ZV54CKmcpL4dEMCGlcRC\\\"},{\\\"type\\\":\\\"add_to_cart\\\",\\\"action_label\\\":\\\"AW-17859691328\\\/sdUCCJ2cpL4dEMCGlcRC\\\"}],\\\"enable_monitoring_mode\\\":false}\"}","eventPayloadVersion":"v1","runtimeContext":"OPEN","scriptVersion":"a3321ca85cf5aaf6b57585fcd8d67b3a","type":"APP","apiClientId":1780363,"privacyPurposes":[],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized","enabledFlags":["9a3ed68a"]},{"id":"2421686509","configuration":"{\"accountID\":\"77521420525\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"700821903af30ebdde514ef59981cce4","type":"APP","apiClientId":242350882817,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized"},{"id":"shopify-app-pixel","configuration":"{}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"0540","apiClientId":"shopify-pixel","type":"APP","privacyPurposes":["ANALYTICS","MARKETING"]},{"id":"shopify-custom-pixel","eventPayloadVersion":"v1","runtimeContext":"LAX","scriptVersion":"0540","apiClientId":"shopify-pixel","type":"CUSTOM","privacyPurposes":["ANALYTICS","MARKETING"]}],isMerchantRequest: false,initData: {"shop":{"name":"chzmlighting","paymentSettings":{"currencyCode":"CNY"},"myshopifyDomain":"chzmlighting.myshopify.com","countryCode":"CN","storefrontUrl":"https:\/\/www.chzmlighting.com"},"customer":null,"cart":{"cost":{"totalAmount":{"amount":0.0,"currencyCode":"CNY"}},"lines":[{"cost":{"totalAmount":{"amount":0.0,"currencyCode":"CNY"}},"merchandise":{"price":{"amount":0.0,"currencyCode":"CNY"},"product":{"title":"LED Downlight Size Chart","vendor":"CHZM Lighting","id":"9467463860461","untranslatedTitle":"LED Downlight Size Chart","url":"\/products\/chzm-12w-anti-glare-led-downlight-4000k","type":"Indoor Lighting"},"id":"50351726002413","image":{"src":"https:\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/11_2.jpg?v=1785302609"},"sku":null,"title":"Default Title","untranslatedTitle":"Default Title"},"quantity":1}],"totalQuantity":1,"attributes":[],"id":"hWNJmNG0Azs0LcttN3V3aQXo"},"checkout":null,"productVariants":[{"price":{"amount":0.0,"currencyCode":"CNY"},"product":{"title":"CHZM 12V DC Low Voltage LED Bulb with Alligator Clips \u0026 Switch for Night Market, Camping \u0026 Emergency (3W-30W)","vendor":"chzmlighting","id":"15522088124653","untranslatedTitle":"CHZM 12V DC Low Voltage LED Bulb with Alligator Clips \u0026 Switch for Night Market, Camping \u0026 Emergency (3W-30W)","url":"\/products\/12v-dc-low-voltage-led-bulb","type":"Indoor Lighting"},"id":"68249796935917","image":{"src":"https:\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/chzm-12v-low-voltage-led-bulb-xq_01.jpg?v=1794297618"},"sku":null,"title":"Default Title","untranslatedTitle":"Default Title"}],"products":[{"id":"15522088124653","handle":"12v-dc-low-voltage-led-bulb","isCollective":null,"title":"CHZM 12V DC Low Voltage LED Bulb with Alligator Clips \u0026 Switch for Night Market, Camping \u0026 Emergency (3W-30W)","type":"Indoor Lighting","untranslatedTitle":"CHZM 12V DC Low Voltage LED Bulb with Alligator Clips \u0026 Switch for Night Market, Camping \u0026 Emergency (3W-30W)","url":"\/products\/12v-dc-low-voltage-led-bulb","vendor":"chzmlighting","remoteShopId":null,"variants":[{"id":"68249796935917","image":{"src":"https:\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/chzm-12v-low-voltage-led-bulb-xq_01.jpg?v=1794297618"},"price":{"amount":0.0,"currencyCode":"CNY"},"sku":null,"title":"Default Title","untranslatedTitle":"Default Title"}]},{"id":"9467463860461","handle":"chzm-12w-anti-glare-led-downlight-4000k","isCollective":null,"title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"50351726002413","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]}],"purchasingCompany":null},},"https://cdn.shopify.com","15451528w2c618d7fpfa16f52dm59493539",{"modern":"","legacy":""},{"trekkieShim":true,"agentContext":true,"apiClientId":"580111","facebookCapiEnabled":"true","themeId":"161526415597","themePublished":"true","eventMetadataId":"53d46754-4455-477b-905d-35b02c52e75c","pageType":"product","resourceId":"15522088124653","shopId":"77521420525","storefrontBaseUrl":"https:\/\/www.chzmlighting.com","extensionBaseUrl":"https:\/\/extensions.shopifycdn.com\/cdn\/shopifycloud\/web-pixels-manager","surface":"storefront-renderer","enabledBetaFlags":"[\"7b21cf0b\", \"b13923a8\", \"4c64608a\", \"08197dfb\", \"84489765\"]","isMerchantRequest":"false","hashVersion":"15451528w2c618d7fpfa16f52dm59493539","publish":"custom","events":"[[\"page_viewed\",{}],[\"product_viewed\",{\"productVariant\":{\"price\":{\"amount\":0.0,\"currencyCode\":\"CNY\"},\"product\":{\"title\":\"CHZM 12V DC Low Voltage LED Bulb with Alligator Clips \u0026 Switch for Night Market, Camping \u0026 Emergency (3W-30W)\",\"vendor\":\"chzmlighting\",\"id\":\"15522088124653\",\"untranslatedTitle\":\"CHZM 12V DC Low Voltage LED Bulb with Alligator Clips \u0026 Switch for Night Market, Camping \u0026 Emergency (3W-30W)\",\"url\":\"\/products\/12v-dc-low-voltage-led-bulb\",\"type\":\"Indoor Lighting\"},\"id\":\"68249796935917\",\"image\":{\"src\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0775\/2142\/0525\/files\/chzm-12v-low-voltage-led-bulb-xq_01.jpg?v=1794297618\"},\"sku\":null,\"title\":\"Default Title\",\"untranslatedTitle\":\"Default Title\"}}]]"});})();</script><script>
   window.ShopifyAnalytics = window.ShopifyAnalytics || {};
   window.ShopifyAnalytics.meta = window.ShopifyAnalytics.meta || {};
   window.ShopifyAnalytics.meta.currency = 'CNY';
-  var meta = {"product":{"id":9137200365805,"gid":"gid:\/\/shopify\/Product\/9137200365805","vendor":"yiwu-jiehui-lighting-electrical-appliance-co-ltd-en","type":"Indoor Lighting","handle":"skd-bulbs","variants":[{"id":48862204362989,"price":0,"name":"SKD LED Bulbs, Emergency Bulb Manufacturing Supply","public_title":null,"sku":null}],"remote":false},"page":{"pageType":"product","resourceType":"product","resourceId":9137200365805,"requestId":"26f03ec9-d692-4c80-bcf6-142806f009f0-1796120327"}};
+  var meta = {"product":{"id":15522088124653,"gid":"gid:\/\/shopify\/Product\/15522088124653","vendor":"chzmlighting","type":"Indoor Lighting","handle":"12v-dc-low-voltage-led-bulb","variants":[{"id":68249796935917,"price":0,"name":"CHZM 12V DC Low Voltage LED Bulb with Alligator Clips \u0026 Switch for Night Market, Camping \u0026 Emergency (3W-30W)","public_title":null,"sku":null}],"remote":false},"page":{"pageType":"product","resourceType":"product","resourceId":15522088124653,"requestId":"20e162fb-a491-45fc-9d42-354a0c0d5020-1796120181"}};
   for (var attr in meta) {
     window.ShopifyAnalytics.meta[attr] = meta[attr];
   }
@@ -892,7 +892,7 @@ document.addEventListener('DOMContentLoaded', function() {
       
     };
     trekkie.load(
-      {"Trekkie":{"appName":"storefront","development":false,"defaultAttributes":{"shopId":77521420525,"isMerchantRequest":null,"themeId":161526415597,"themeCityHash":"8389381892139993229","contentLanguage":"en","currency":"CNY","eventMetadataId":"848c7705-5c0a-4be6-8649-a50ae7820702"},"isServerSideCookieWritingEnabled":true,"monorailRegion":"shop_domain","enabledBetaFlags":["7b21cf0b","b13923a8","4c64608a"]},"Session Attribution":{},"S2S":{"facebookCapiEnabled":true,"source":"trekkie-storefront-renderer","apiClientId":580111}}
+      {"Trekkie":{"appName":"storefront","development":false,"defaultAttributes":{"shopId":77521420525,"isMerchantRequest":null,"themeId":161526415597,"themeCityHash":"8389381892139993229","contentLanguage":"en","currency":"CNY","eventMetadataId":"53d46754-4455-477b-905d-35b02c52e75c"},"isServerSideCookieWritingEnabled":true,"monorailRegion":"shop_domain","enabledBetaFlags":["7b21cf0b","b13923a8","4c64608a"]},"Session Attribution":{},"S2S":{"facebookCapiEnabled":true,"source":"trekkie-storefront-renderer","apiClientId":580111}}
     );
 
     var loaded = false;
@@ -911,19 +911,19 @@ document.addEventListener('DOMContentLoaded', function() {
       var token = match? match[1]: undefined;
       if (!hasLoggedConversion(token)) {
         setCookieIfConversion(token);
-        window.ShopifyAnalytics.lib.track("Viewed Product",{"currency":"CNY","variantId":48862204362989,"productId":9137200365805,"productGid":"gid:\/\/shopify\/Product\/9137200365805","name":"SKD LED Bulbs, Emergency Bulb Manufacturing Supply","price":"0.00","sku":null,"brand":"yiwu-jiehui-lighting-electrical-appliance-co-ltd-en","variant":null,"category":"Indoor Lighting","nonInteraction":true,"remote":false,"available":true},undefined,undefined,{"shopifyEmitted":true});
+        window.ShopifyAnalytics.lib.track("Viewed Product",{"currency":"CNY","variantId":68249796935917,"productId":15522088124653,"productGid":"gid:\/\/shopify\/Product\/15522088124653","name":"CHZM 12V DC Low Voltage LED Bulb with Alligator Clips \u0026 Switch for Night Market, Camping \u0026 Emergency (3W-30W)","price":"0.00","sku":null,"brand":"chzmlighting","variant":null,"category":"Indoor Lighting","nonInteraction":true,"remote":false,"available":true},undefined,undefined,{"shopifyEmitted":true});
       }
     });
 
-    window.ShopifyAnalytics.lib.page(null,{"pageType":"product","resourceType":"product","resourceId":9137200365805,"requestId":"26f03ec9-d692-4c80-bcf6-142806f009f0-1796120327","shopifyEmitted":true});
+    window.ShopifyAnalytics.lib.page(null,{"pageType":"product","resourceType":"product","resourceId":15522088124653,"requestId":"20e162fb-a491-45fc-9d42-354a0c0d5020-1796120181","shopifyEmitted":true});
 
     var eventsListenerScript = document.createElement('script');
     eventsListenerScript.async = true;
     eventsListenerScript.src = "//cdn.shopify.com/shopifycloud/storefront/assets/shop_events_listener-819172a8.js";
     document.getElementsByTagName('head')[0].appendChild(eventsListenerScript);
 })();</script>
-<script data-application="storefront-renderer" data-monorail-region="shop_domain" data-page-type="product" data-render-region="gcp-us-west1" data-resource-timing-sampling-rate="10" data-shop-id="77521420525" data-shs="true" data-shs-beacon="true" data-shs-beacon-endpoint="https://www.chzmlighting.com/api/collect" data-shs-export-with-fetch="true" data-shs-logs-sample-rate="1" data-theme-instance-id="161526415597" data-theme-name="Dawn" data-theme-version="15.4.0" defer="" src="https://cdn.shopify.com/shopifycloud/perf-kit/shopify-perf-kit-3.16.1.min.js"></script>
-<meta content="1b51d89c-2a98-4597-a90f-242ee4b26ac6" data-expiration="1827677749000" name="shopify-y"/><meta content="6fefa095-7c84-48e7-83c9-954f383e0dd9" data-expiration="1796121949000" name="shopify-s"/><meta content="26f03ec9-d692-4c80-bcf6-142806f009f0-1796120327" name="request-id"/>
+<script data-application="storefront-renderer" data-monorail-region="shop_domain" data-page-type="product" data-render-region="gcp-us-west1" data-resource-timing-sampling-rate="10" data-shop-id="77521420525" data-shs="true" data-shs-beacon="true" data-shs-beacon-endpoint="https://www.chzmlighting.com/api/collect" data-shs-export-with-fetch="true" data-shs-logs-sample-rate="1" data-theme-instance-id="161526415597" data-theme-name="Dawn" data-theme-version="15.4.0" defer src="https://cdn.shopify.com/shopifycloud/perf-kit/shopify-perf-kit-3.16.1.min.js"></script>
+<meta content="1b51d89c-2a98-4597-a90f-242ee4b26ac6" data-expiration="1827677749000" name="shopify-y"><meta content="6fefa095-7c84-48e7-83c9-954f383e0dd9" data-expiration="1796121949000" name="shopify-s"><meta content="20e162fb-a491-45fc-9d42-354a0c0d5020-1796120181" name="request-id">
 </head>
 <body class="gradient">
 <a class="skip-to-content-link button visually-hidden" href="#MainContent">
@@ -955,7 +955,7 @@ document.addEventListener('DOMContentLoaded', function() {
   
 .shopify-section-header-sticky ~ #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD.sticky-under-header,
 .shopify-section-header-sticky ~ #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD {
-  top: calc(var(--header-height, 60px) - 1px) /* cần xác định chiều cao header */
+  top: calc(var(--header-height, 60px) - 1px) /* c&#7847;n x&aacute;c &#273;&#7883;nh chi&#7873;u cao header */
 }
 #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD.sticky-top {
   top:0;
@@ -968,8 +968,8 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD.sticky-under-header {
-  top: calc(var(--header-height, 60px) - 1px) /* cần xác định chiều cao header */
-  position: sticky; /* Cần thiết để `top` hoạt động */
+  top: calc(var(--header-height, 60px) - 1px) /* c&#7847;n x&aacute;c &#273;&#7883;nh chi&#7873;u cao header */
+  position: sticky; /* C&#7847;n thi&#7871;t &#273;&#7875; `top` ho&#7841;t &#273;&#7897;ng */
 }
 #shopify-section-sections--22512831365357__otsb_sticky_announcement_bar_bTMfQD  a {
   
@@ -1171,11 +1171,11 @@ $store.otsb_xSplide.load($el, {
     });
   });
 </script>
-<script defer="" src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/otsb-sticky-announcement-bar.min.js?v=2369987374126358091785322125"></script>
-</section><div class="shopify-section shopify-section-group-header-group section-header" id="shopify-section-sections--22512831365357__header"><link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/component-list-menu.css?v=151968516119678728991785322125" media="print" onload="this.media='all'" rel="stylesheet"/>
-<link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/component-search.css?v=165164710990765432851785322124" media="print" onload="this.media='all'" rel="stylesheet"/>
-<link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/component-menu-drawer.css?v=147478906057189667651785322125" media="print" onload="this.media='all'" rel="stylesheet"/>
-<link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/component-cart-notification.css?v=54116361853792938221785322125" media="print" onload="this.media='all'" rel="stylesheet"/><link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/component-price.css?v=47596247576480123001785322125" media="print" onload="this.media='all'" rel="stylesheet"/><link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/component-mega-menu.css?v=10110889665867715061785322125" media="print" onload="this.media='all'" rel="stylesheet"/><style>
+<script defer src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/otsb-sticky-announcement-bar.min.js?v=2369987374126358091785322125"></script>
+</section><div class="shopify-section shopify-section-group-header-group section-header" id="shopify-section-sections--22512831365357__header"><link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/component-list-menu.css?v=151968516119678728991785322125" media="print" onload="this.media='all'" rel="stylesheet">
+<link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/component-search.css?v=165164710990765432851785322124" media="print" onload="this.media='all'" rel="stylesheet">
+<link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/component-menu-drawer.css?v=147478906057189667651785322125" media="print" onload="this.media='all'" rel="stylesheet">
+<link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/component-cart-notification.css?v=54116361853792938221785322125" media="print" onload="this.media='all'" rel="stylesheet"><link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/component-price.css?v=47596247576480123001785322125" media="print" onload="this.media='all'" rel="stylesheet"><link href="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/component-mega-menu.css?v=10110889665867715061785322125" media="print" onload="this.media='all'" rel="stylesheet"><style>
   header-drawer {
     justify-self: start;
     margin-left: -1.2rem;
@@ -1241,7 +1241,7 @@ $store.otsb_xSplide.load($el, {
       padding-top: 4px;
       padding-bottom: 4px;
     }
-  }</style><script defer="defer" src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/cart-notification.js?v=133508293167896966491785322125"></script>
+  }</style><script defer src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/cart-notification.js?v=133508293167896966491785322125"></script>
 <sticky-header class="header-wrapper color-scheme-2 gradient header-wrapper--border-bottom" data-sticky-type="on-scroll-up"><header class="header header--middle-left header--mobile-center page-width header--has-menu header--has-account">
 <header-drawer data-breakpoint="tablet">
 <details class="menu-drawer-container" id="Details-menu-drawer-container">
@@ -1530,7 +1530,7 @@ $store.otsb_xSplide.load($el, {
 </details>
 </header-drawer>
 <a class="header__heading-link link link--text focus-inset" href="/chzmlighting/"><div class="header__heading-logo-wrapper">
-<img alt="chzmlighting" class="header__heading-logo motion-reduce" height="118.56" loading="eager" sizes="(max-width: 380px) 50vw, 190px" src="//cdn.shopify.com/s/files/1/0775/2142/0525/files/20251209001545_73_26.png?v=1765210698&amp;width=600" srcset="//cdn.shopify.com/s/files/1/0775/2142/0525/files/20251209001545_73_26.png?v=1765210698&amp;width=190 190w, //cdn.shopify.com/s/files/1/0775/2142/0525/files/20251209001545_73_26.png?v=1765210698&amp;width=285 285w, //cdn.shopify.com/s/files/1/0775/2142/0525/files/20251209001545_73_26.png?v=1765210698&amp;width=380 380w" width="190"/>
+<img alt="chzmlighting" class="header__heading-logo motion-reduce" height="118.56" loading="eager" sizes="(max-width: 380px) 50vw, 190px" src="//cdn.shopify.com/s/files/1/0775/2142/0525/files/20251209001545_73_26.png?v=1765210698&amp;width=600" srcset="//cdn.shopify.com/s/files/1/0775/2142/0525/files/20251209001545_73_26.png?v=1765210698&amp;width=190 190w, //cdn.shopify.com/s/files/1/0775/2142/0525/files/20251209001545_73_26.png?v=1765210698&amp;width=285 285w, //cdn.shopify.com/s/files/1/0775/2142/0525/files/20251209001545_73_26.png?v=1765210698&amp;width=380 380w" width="190">
 </div></a>
 <nav class="header__inline-menu">
 <ul class="list-menu list-menu--inline" role="list"><li><a class="header__menu-item list-menu__item link link--text focus-inset" href="/chzmlighting/" id="HeaderMenu-homepage">
@@ -1724,9 +1724,9 @@ $store.otsb_xSplide.load($el, {
 <div class="modal-overlay"></div>
 <div class="search-modal__content search-modal__content-bottom" tabindex="-1"><predictive-search class="search-modal__form" data-loading-text="Loading..."><form action="javascript:void(0)" class="search search-modal__form" method="get" onsubmit="return false;" role="search">
 <div class="field">
-<input aria-autocomplete="list" aria-controls="predictive-search-results" aria-expanded="false" aria-haspopup="listbox" aria-owns="predictive-search-results" autocapitalize="off" autocomplete="off" autocorrect="off" class="search__input field__input" id="Search-In-Modal" name="q" placeholder="Search" role="combobox" spellcheck="false" type="search" value=""/>
+<input aria-autocomplete="list" aria-controls="predictive-search-results" aria-expanded="false" aria-haspopup="listbox" aria-owns="predictive-search-results" autocapitalize="off" autocomplete="off" autocorrect="off" class="search__input field__input" id="Search-In-Modal" name="q" placeholder="Search" role="combobox" spellcheck="false" type="search" value="">
 <label class="field__label" for="Search-In-Modal">Search</label>
-<input name="options[prefix]" type="hidden" value="last"/>
+<input name="options[prefix]" type="hidden" value="last">
 <button aria-label="Clear search term" class="reset__button field__button hidden" type="reset">
 <span class="svg-wrapper"><svg class="icon icon-close" fill="none" stroke="currentColor" viewbox="0 0 18 18"><circle cx="9" cy="9" r="8.5" stroke-opacity=".2"></circle><path d="M11.83 11.83 6.172 6.17M6.229 11.885l5.544-5.77" stroke-linecap="round" stroke-linejoin="round"></path></svg>
 </span>
@@ -1810,7 +1810,7 @@ Item added to your cart
     "url": "https:\/\/www.chzmlighting.com"
   }
 </script>
-<style> #shopify-section-sections--22512831365357__header /* 主导航菜单字体变大 */.header__menu-item {font-size: 20px; /* 调整字体大小，可根据需要改成20px或22px */ font-weight: 600; /* 可选，让字体更醒目 */} #shopify-section-sections--22512831365357__header /* 子菜单（下拉菜单）字体也变大 */.header__submenu .header__menu-item {font-size: 16px;} #shopify-section-sections--22512831365357__header /* 可选：鼠标悬停时放大或高亮 */.header__menu-item:hover {color: #ff6600; /* 改变悬停颜色 */ transform: scale(1.2); /* 稍微放大 */ transition: all 0.2s ease;} </style></div>
+<style> #shopify-section-sections--22512831365357__header /* &#20027;&#23548;&#33322;&#33756;&#21333;&#23383;&#20307;&#21464;&#22823; */.header__menu-item {font-size: 20px; /* &#35843;&#25972;&#23383;&#20307;&#22823;&#23567;&#65292;&#21487;&#26681;&#25454;&#38656;&#35201;&#25913;&#25104;20px&#25110;22px */ font-weight: 600; /* &#21487;&#36873;&#65292;&#35753;&#23383;&#20307;&#26356;&#37266;&#30446; */} #shopify-section-sections--22512831365357__header /* &#23376;&#33756;&#21333;&#65288;&#19979;&#25289;&#33756;&#21333;&#65289;&#23383;&#20307;&#20063;&#21464;&#22823; */.header__submenu .header__menu-item {font-size: 16px;} #shopify-section-sections--22512831365357__header /* &#21487;&#36873;&#65306;&#40736;&#26631;&#24748;&#20572;&#26102;&#25918;&#22823;&#25110;&#39640;&#20142; */.header__menu-item:hover {color: #ff6600; /* &#25913;&#21464;&#24748;&#20572;&#39068;&#33394; */ transform: scale(1.2); /* &#31245;&#24494;&#25918;&#22823; */ transition: all 0.2s ease;} </style></div>
 <!-- END sections: header-group -->
 <main class="content-for-layout focus-none" id="MainContent" role="main" tabindex="-1">
 <section class="shopify-section section" id="shopify-section-template--22512831955181__main"><style data-shopify="">.section-template--22512831955181__main-padding {
@@ -1826,7 +1826,7 @@ Item added to your cart
   }
 
   
-</style><div class="color-scheme-1 gradient">
+</style><div class="color-scheme-1 gradient" data-wp-gallery="">
 <div class="section-template--22512831955181__main-padding">
 <style>
 .cp{font-family:'Barlow',sans-serif;padding:28px 0 64px}
@@ -1876,37 +1876,93 @@ Item added to your cart
 <div class="cp-w">
 <nav style="font-size:12px;color:#999;margin-bottom:18px;font-family:'Barlow',sans-serif">
 <a href="/chzmlighting/" style="color:#999;text-decoration:none">Home</a> /
-    <a href="/chzmlighting/collections/indoor-lighting/" style="color:#999;text-decoration:none">Indoor lighting</a> /
-    <span style="color:#121212">SKD LED Bulbs, Emergency Bulb Manufacturing Supply</span>
+    <a href="/chzmlighting/collections/led-bulbs/" style="color:#999;text-decoration:none">LED Bulbs</a> /
+    <span style="color:#121212">CHZM 12V DC Low Voltage LED Bulb with Alligator Clips &amp; Switch for Night Market, Camping &amp; Emergency (3W-30W)</span>
 </nav>
-<div class="cp-mhead"><span class="cp-badge">Emergency Bulb</span><div class="cp-title">SKD LED Bulbs, Emergency Bulb Manufacturing Supply</div></div>
+<div class="cp-mhead"><span class="cp-badge">12V LED bulb</span><div class="cp-title">CHZM 12V DC Low Voltage LED Bulb with Alligator Clips &amp; Switch for Night Market, Camping &amp; Emergency (3W-30W)</div></div>
 <div class="cp-grid">
 <!-- Gallery -->
-<div><img alt="SKD LED Bulbs, Emergency Bulb Manufacturing Supply - CHZM Lighting" class="cp-main-img" fetchpriority="high" height="900" id="cp-main" loading="eager" src="//cdn.shopify.com/s/files/1/0775/2142/0525/files/1_43a03a35-0e63-4e75-afb2-f501d641dc35.jpg?v=1762242604&amp;width=900" width="900"/><div class="cp-thumb-row"><img alt="SKD LED Bulbs, Emergency Bulb Manufacturing Supply - CHZM Lighting" class="cp-thumb active" onclick="cpSwap(this,'//cdn.shopify.com/s/files/1/0775/2142/0525/files/1_43a03a35-0e63-4e75-afb2-f501d641dc35.jpg?v=1762242604&amp;width=900')" src="//cdn.shopify.com/s/files/1/0775/2142/0525/files/1_43a03a35-0e63-4e75-afb2-f501d641dc35.jpg?v=1762242604&amp;width=144"/><img alt="SKD LED Bulbs, Emergency Bulb Manufacturing Supply - view 2 - CHZM Lighting" class="cp-thumb" onclick="cpSwap(this,'//cdn.shopify.com/s/files/1/0775/2142/0525/files/2_a310acbc-aec4-4af2-be92-91380eecc996.jpg?v=1762242604&amp;width=900')" src="//cdn.shopify.com/s/files/1/0775/2142/0525/files/2_a310acbc-aec4-4af2-be92-91380eecc996.jpg?v=1762242604&amp;width=144"/></div></div>
+<div><img alt="CHZM 12V DC low voltage LED bulb with hook, switch and alligator battery clips" class="cp-main-img" fetchpriority="high" height="900" id="cp-main" loading="eager" src="//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_01.jpg?v=1794297618&amp;width=900" width="900"><div class="cp-thumb-row"><img alt="CHZM 12V DC low voltage LED bulb with hook, switch and alligator battery clips" class="cp-thumb active" onclick="cpSwap(this,'//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_01.jpg?v=1794297618&amp;width=900')" src="//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_01.jpg?v=1794297618&amp;width=144"><img alt="12V LED bulb lighting a night market stall powered by a battery" class="cp-thumb" onclick="cpSwap(this,'//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_07.jpg?v=1794297618&amp;width=900')" src="//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_07.jpg?v=1794297618&amp;width=144"><img alt="5W 7W 9W 12V hanging LED bulb with switch and battery clips - product information" class="cp-thumb" onclick="cpSwap(this,'//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_02.jpg?v=1794297618&amp;width=900')" src="//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_02.jpg?v=1794297618&amp;width=144"><img alt="7W-30W 12V DC LED T bulb with alligator clips and switch - specifications" class="cp-thumb" onclick="cpSwap(this,'//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_03.jpg?v=1794297618&amp;width=900')" src="//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_03.jpg?v=1794297618&amp;width=144"><img alt="3W-20W 12V DC LED tube light with alligator clips - specifications" class="cp-thumb" onclick="cpSwap(this,'//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_04.jpg?v=1794297618&amp;width=900')" src="//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_04.jpg?v=1794297618&amp;width=144"><img alt="12V LED bulb parts: switch, cable clips and LED bulb" class="cp-thumb" onclick="cpSwap(this,'//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_05.jpg?v=1794297619&amp;width=900')" src="//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_05.jpg?v=1794297619&amp;width=144"></div></div>
 <!-- Info -->
-<div><span class="cp-badge">Emergency Bulb</span><h1 class="cp-title">SKD LED Bulbs, Emergency Bulb Manufacturing Supply</h1>
+<div><span class="cp-badge">12V LED bulb</span><h1 class="cp-title" data-wp-title=""></h1>
 <div class="cp-specs">
 <div class="cp-spec-item"><span class="cp-spec-label">MOQ</span><span class="cp-spec-value">100 pcs</span></div>
-<div class="cp-spec-item"><span class="cp-spec-label">Lead Time</span><span class="cp-spec-value">15–25 days</span></div>
+<div class="cp-spec-item"><span class="cp-spec-label">Lead Time</span><span class="cp-spec-value">15&ndash;25 days</span></div>
 <div class="cp-spec-item"><span class="cp-spec-label">Material</span><span class="cp-spec-value">ABS / Aluminum</span></div>
-<div class="cp-spec-item"><span class="cp-spec-label">Certifications</span><span class="cp-spec-value">CE · RoHS · ISO</span></div>
+<div class="cp-spec-item"><span class="cp-spec-label">Certifications</span><span class="cp-spec-value">CE &middot; RoHS &middot; ISO</span></div>
 </div>
-<div class="cp-desc"><p>High-quality SKD LED bulb components for emergency bulb and solar lamp manufacturing. Designed for efficient production, stable performance, and wholesale supply for indoor lighting applications.</p></div>
+<div class="cp-desc"><h1>CHZM 12V DC Low Voltage LED Bulb&mdash;Light Anywhere, No Mains Power Needed</h1>
+<p>Selling at a night market, camping off-grid, or facing a power cut? The <strong>CHZM 12V low voltage LED bulb</strong> connects straight to any 12V battery with alligator clips and gives bright white light right away. No inverter and no wiring work are needed.</p>
+<h2>Where it is used</h2>
+<ul>
+<li>
+<strong>Night markets &amp; street stalls</strong>: hang it over your stall and power it from a 12V battery</li>
+<li>
+<strong>Outdoor camping &amp; fishing</strong>: tents, canopies and campsites</li>
+<li>
+<strong>Emergency lighting</strong>: power outages, car repair at night, roadside work</li>
+<li>
+<strong>Off-grid areas</strong>: homes and shops with solar + battery systems</li>
+</ul>
+<h2>Why buyers choose it</h2>
+<ul>
+<li>
+<strong>Plug &amp; play</strong>: alligator clips attach directly to the battery terminals</li>
+<li>
+<strong>On/off switch on the cable</strong>: no need to unclip the battery</li>
+<li>
+<strong>Hanging hook</strong>: hang it from a tent pole, canopy or ceiling</li>
+<li>
+<strong>Safe 12V DC</strong>: low voltage, safe to handle outdoors</li>
+<li>
+<strong>Plastic-clad aluminum housing</strong> with high-brightness LED beads and a soft-light lampshade</li>
+<li>
+<strong>Energy saving</strong>: low wattage means long run time from one battery</li>
+</ul>
+<h2>Available Models</h2>
+<p><strong>Hanging LED Bulb with Hook (2m clip wire):</strong></p>
+<ul>
+<li>5W, &Phi;50mm, DC12V, 10000K</li>
+<li>7W, &Phi;60mm, DC12V, 10000K</li>
+<li>9W, &Phi;60mm, DC12V, 10000K</li>
+</ul>
+<p><strong>LED T Bulb with Clips (1.5m clip wire):</strong></p>
+<ul>
+<li>7W, &Phi;60&times;110mm, DC12V, 10000K, 100 pcs/carton</li>
+<li>9W, &Phi;60&times;110mm, DC12V, 10000K, 100 pcs/carton</li>
+<li>12W, &Phi;70&times;120mm, DC12V, 10000K, 100 pcs/carton</li>
+<li>15W, &Phi;70&times;120mm, DC12V, 10000K, 100 pcs/carton</li>
+<li>30W, &Phi;100&times;160mm, DC12V, 10000K, 50 pcs/carton</li>
+</ul>
+<p><strong>LED Tube Light with Clips (1m clip wire):</strong></p>
+<ul>
+<li>3W, 150mm, DC12V, 4000K-6500K, 100 pcs/carton</li>
+<li>6W, 300mm, DC12V, 4000K-6500K, 100 pcs/carton</li>
+<li>10W, 600mm, DC12V, 4000K-6500K, 100 pcs/carton</li>
+<li>16W, 900mm, DC12V, 4000K-6500K, 100 pcs/carton</li>
+<li>20W, 1200mm, DC12V, 4000K-6500K, 50 pcs/carton</li>
+</ul>
+<h2>About CHZM Lighting</h2>
+<p>CHZM is a trusted LED lighting manufacturer based in Yiwu, China &mdash; the world's small commodities trade hub. We supply wholesalers, hardware stores, and engineering contractors across Africa, the Middle East, Southeast Asia, and South America.</p>
+<p><strong>Factory-direct pricing. Bulk order discounts. OEM/ODM supported.</strong></p>
+<h2>Contact for Bulk Pricing</h2>
+<p>WhatsApp / WeChat: <strong>+86 15088264083</strong><br>Website: www.chzmlighting.com<br>Yiwu Showroom: Booth 20392 &amp; 20378, 2nd Street, New Energy Market, 2nd Floor, East Expansion, District 2, Yiwu International Trade City<br>Factory: No.283, Lianhai Road, Jianghai District, Jiangmen City, Guangdong Province</p>
+<p><em>Price shown is for reference. Contact us for EXW factory price, MOQ, and container shipping quote.</em></p></div>
 <div class="cp-trust">
-<span>🏭 Factory Direct</span><span>✅ CE Certified</span><span>🌍 Global Shipping</span><span>🆓 Free Sample</span>
+<span>&#127981; Factory Direct</span><span>&#9989; CE Certified</span><span>&#127757; Global Shipping</span><span>&#127379; Free Sample</span>
 </div>
 <div class="cp-divider"></div>
 <!-- Inquiry Form -->
 <div class="cp-form">
-<h3>Request a Quote</h3><form accept-charset="UTF-8" action="javascript:void(0)" class="contact-form" id="contact_form" method="post" onsubmit="return false;"><input name="form_type" type="hidden" value="contact"/><input name="utf8" type="hidden" value="✓"/><input name="contact[subject]" type="hidden" value="Quote Request: SKD LED Bulbs, Emergency Bulb Manufacturing Supply"/>
-<input name="contact[product_url]" type="hidden" value="https://www.chzmlighting.com/products/skd-bulbs"/>
+<h3>Request a Quote</h3><form accept-charset="UTF-8" action="javascript:void(0)" class="contact-form" id="contact_form" method="post" onsubmit="return false;"><input name="form_type" type="hidden" value="contact"><input name="utf8" type="hidden" value="&#10003;"><input name="contact[subject]" type="hidden" value="Quote Request: CHZM 12V DC Low Voltage LED Bulb with Alligator Clips &amp; Switch for Night Market, Camping &amp; Emergency (3W-30W)">
+<input name="contact[product_url]" type="hidden" value="https://www.chzmlighting.com/products/12v-dc-low-voltage-led-bulb">
 <div class="cp-form-grid">
-<div class="cp-field"><label>Name *</label><input name="contact[name]" placeholder="John Smith" required="" type="text"/></div>
-<div class="cp-field"><label>Company *</label><input name="contact[company]" placeholder="ABC Co." required="" type="text"/></div>
-<div class="cp-field"><label>Email *</label><input name="contact[email]" placeholder="john@company.com" required="" type="email"/></div>
-<div class="cp-field"><label>Phone / WhatsApp</label><input name="contact[phone]" placeholder="+1 234 567 8900" type="tel"/></div>
-<div class="cp-field"><label>Quantity Needed</label><input name="contact[quantity]" placeholder="e.g. 500 pcs" type="text"/></div>
-<div class="cp-field"><label>Country</label><input name="contact[country]" placeholder="United States" type="text"/></div>
+<div class="cp-field"><label>Name *</label><input name="contact[name]" placeholder="John Smith" required="" type="text"></div>
+<div class="cp-field"><label>Company *</label><input name="contact[company]" placeholder="ABC Co." required="" type="text"></div>
+<div class="cp-field"><label>Email *</label><input name="contact[email]" placeholder="john@company.com" required="" type="email"></div>
+<div class="cp-field"><label>Phone / WhatsApp</label><input name="contact[phone]" placeholder="+1 234 567 8900" type="tel"></div>
+<div class="cp-field"><label>Quantity Needed</label><input name="contact[quantity]" placeholder="e.g. 500 pcs" type="text"></div>
+<div class="cp-field"><label>Country</label><input name="contact[country]" placeholder="United States" type="text"></div>
 <div class="cp-field cp-field-full"><label>Message</label><textarea name="contact[body]" placeholder="Custom requirements, colors, packaging..." rows="3"></textarea></div>
 </div>
 <button class="cp-submit" type="submit">Send Inquiry</button></form></div>
@@ -1939,7 +1995,7 @@ function cpSwap(el,src){
                         }
                       </style>
 <div class="image-image_JAUHiL h-full inline-block overflow-hidden">
-<img class="image-hover" height="auto" loading="lazy" sizes="176px" src="//cdn.shopify.com/s/files/1/0775/2142/0525/files/logo-1713360326.png?v=1762431059&amp;width=400" srcset="//cdn.shopify.com/s/files/1/0775/2142/0525/files/logo-1713360326.png?v=1762431059&amp;width=176 176w" width="160"/>
+<img class="image-hover" height="auto" loading="lazy" sizes="176px" src="//cdn.shopify.com/s/files/1/0775/2142/0525/files/logo-1713360326.png?v=1762431059&amp;width=400" srcset="//cdn.shopify.com/s/files/1/0775/2142/0525/files/logo-1713360326.png?v=1762431059&amp;width=176 176w" width="160">
 </div>
 <style data-shopify="">
                         .text-image_JAUHiL {
@@ -1949,9 +2005,7 @@ function cpSwap(el,src){
                           margin-top: 0px;
                         }
                       </style>
-<div class="text-image_JAUHiL rte">
-<p>Your Reliable Manufacturing of High-quality Led lights and lamp solar lights Partner!</p>
-</div>
+<div class="text-image_JAUHiL rte" data-wp-desc=""></div>
 </div></div><div class="footer-col--2 md:pr-[20px] md:first:pl-0 md:mb-[28px] md:pl-[40px] w-full md:w-1/4 ltr"><div class="py-[16px] border-b md:border-none border-opacity-10" x-data="{ open: false }"><div class="relative pr-5 cursor-pointer md:cursor-default duration-200 transition" open="">
 <p class="h4 text-[115%]">Services</p>
 <span :class="open ? 'rotate-180' : ''" class="md:hidden absolute w-[10px] h-[10px] top-1/2 -translate-y-1/2 flex right-3.5"><svg fill="none" height="100%" style="fill: none;" viewbox="0 0 9 7" width="100%" xmlns="http://www.w3.org/2000/svg">
@@ -2083,7 +2137,7 @@ function cpSwap(el,src){
 <div class=""><div class="mb-3 md:mb-2 lg:mb-2">
 </div></div>
 <div class="flex flex-col items-center">
-<div class="mt-4 md:mt-4 base-link text-center lg:mt-4 p-break-words"><p class="inline-block">© 2026, </p>
+<div class="mt-4 md:mt-4 base-link text-center lg:mt-4 p-break-words"><p class="inline-block">&copy; 2026, </p>
 <a href="/chzmlighting/" title="">chzmlighting</a>.
       </div>
 </div>
@@ -2091,7 +2145,7 @@ function cpSwap(el,src){
 </div>
 </div>
 </div>
-<style> #shopify-section-sections--22512831398125__otsb_footer_2_MGttNz/* 设置整个页脚内所有文字为白色 */.section-footer {color: #ffffff !important;} #shopify-section-sections--22512831398125__otsb_footer_2_MGttNz/* 同时确保链接、标题、社交图标颜色也为白色 */.section-footer a, #shopify-section-sections--22512831398125__otsb_footer_2_MGttNz.section-footer p, #shopify-section-sections--22512831398125__otsb_footer_2_MGttNz.section-footer li, #shopify-section-sections--22512831398125__otsb_footer_2_MGttNz.section-footer .h4, #shopify-section-sections--22512831398125__otsb_footer_2_MGttNz.section-footer svg path {color: #ffffff !important; fill: #ffffff !important; /* 图标为白色 */} #shopify-section-sections--22512831398125__otsb_footer_2_MGttNz/* 如果想让鼠标悬停时变浅灰，可加上这个 */.section-footer a:hover {color: #dddddd !important;} </style></section><section class="shopify-section shopify-section-group-footer-group section" id="shopify-section-sections--22512831398125__custom_liquid_KfTARm"><style data-shopify="">.section-sections--22512831398125__custom_liquid_KfTARm-padding {
+<style> #shopify-section-sections--22512831398125__otsb_footer_2_MGttNz/* &#35774;&#32622;&#25972;&#20010;&#39029;&#33050;&#20869;&#25152;&#26377;&#25991;&#23383;&#20026;&#30333;&#33394; */.section-footer {color: #ffffff !important;} #shopify-section-sections--22512831398125__otsb_footer_2_MGttNz/* &#21516;&#26102;&#30830;&#20445;&#38142;&#25509;&#12289;&#26631;&#39064;&#12289;&#31038;&#20132;&#22270;&#26631;&#39068;&#33394;&#20063;&#20026;&#30333;&#33394; */.section-footer a, #shopify-section-sections--22512831398125__otsb_footer_2_MGttNz.section-footer p, #shopify-section-sections--22512831398125__otsb_footer_2_MGttNz.section-footer li, #shopify-section-sections--22512831398125__otsb_footer_2_MGttNz.section-footer .h4, #shopify-section-sections--22512831398125__otsb_footer_2_MGttNz.section-footer svg path {color: #ffffff !important; fill: #ffffff !important; /* &#22270;&#26631;&#20026;&#30333;&#33394; */} #shopify-section-sections--22512831398125__otsb_footer_2_MGttNz/* &#22914;&#26524;&#24819;&#35753;&#40736;&#26631;&#24748;&#20572;&#26102;&#21464;&#27973;&#28784;&#65292;&#21487;&#21152;&#19978;&#36825;&#20010; */.section-footer a:hover {color: #dddddd !important;} </style></section><section class="shopify-section shopify-section-group-footer-group section" id="shopify-section-sections--22512831398125__custom_liquid_KfTARm"><style data-shopify="">.section-sections--22512831398125__custom_liquid_KfTARm-padding {
     padding-top: calc(40px * 0.75);
     padding-bottom: calc(52px  * 0.75);
   }
@@ -2161,7 +2215,7 @@ function cpSwap(el,src){
         recipientFormCollapsed: `Gift card recipient form collapsed`,
         countrySelectorSearchCount: `[count] countries/regions found`,
       };
-    </script><script defer="defer" src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/predictive-search.js?v=57209189334897115771785322125"></script><!-- BEGIN sections: smi-group -->
+    </script><script defer src="//cdn.shopify.com/s/files/1/0775/2142/0525/t/9/assets/predictive-search.js?v=57209189334897115771785322125"></script><!-- BEGIN sections: smi-group -->
 <section class="shopify-section shopify-section-group-smi-group smi-section smi-styles" id="shopify-section-sections--22512831430893__smi_styles_B3cJyJ"><style>
   
   
@@ -2580,7 +2634,7 @@ body .smi-section {
 </style>
 </section>
 <!-- END sections: smi-group --><script>
-  // ── Lenis smooth scroll ──
+  // &#9472;&#9472; Lenis smooth scroll &#9472;&#9472;
   if (window.Lenis && window.gsap && window.ScrollTrigger) {
     const lenis = new Lenis({ lerp: 0.08, smoothWheel: true });
     lenis.on('scroll', ScrollTrigger.update);
@@ -2589,7 +2643,7 @@ body .smi-section {
     window.__lenis = lenis;
   }
 
-  // ── Custom cursor ──
+  // &#9472;&#9472; Custom cursor &#9472;&#9472;
   if (window.gsap && window.ScrollTrigger) {
   const dot  = document.getElementById('chzm-cursor-dot');
   const ring = document.getElementById('chzm-cursor-ring');
@@ -2606,7 +2660,7 @@ body .smi-section {
     moveCursor();
   }
 
-  // ── Scroll reveal animations ──
+  // &#9472;&#9472; Scroll reveal animations &#9472;&#9472;
   gsap.registerPlugin(ScrollTrigger);
 
   // Sections fade-up
@@ -2721,7 +2775,20 @@ body .smi-section {
     }, true);
   })();
 </script>
-<div class="shopify-block shopify-app-block" id="shopify-block-ARy9LQTNzSXlaeHV5U__12299401951132817225"><!-- BEGIN app snippet: metadata --><script>
+<div class="shopify-block shopify-app-block" id="shopify-block-AamljVU9tMHJLSENyT__12016176150940211849"><script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const script = document.createElement('script');
+    script.src = "https://cdn.shopify.com/extensions/01a22fbc-b184-7c82-8699-bebe12bf4625/ot-section-builder-7-112/assets/otsb-vendors.min.js";
+    script.defer = true;
+    document.body.appendChild(script);
+  });
+</script>
+<div id="otsb_trademark_t" style="display:none !important;"><div class="otsb_trademark_root">Powered by <a href="https://apps.shopify.com/ot-section-builder?utm_source=trademark&amp;utm_medium=referral&amp;utm_campaign=otsb" rel="nofollow" target="_blank">Omni Themes</a></div></div>
+<div class="otsb__root">
+<div id="otsb-popup-minimal-left"></div>
+<div id="otsb-popup-minimal-right"></div>
+</div>
+</div><div class="shopify-block shopify-app-block" id="shopify-block-ARy9LQTNzSXlaeHV5U__12299401951132817225"><!-- BEGIN app snippet: metadata --><script>
    window.__primy = window.__primy ?? {};
    window.__primy.shop = {id: "77521420525",
       name: "chzmlighting",
@@ -2737,40 +2804,30 @@ body .smi-section {
    // Current page context, used by direct-add placements to decide where to inject forms
    window.__primy.page = {
       template: "product",
-      productId: 9137200365805,
+      productId: 15522088124653,
       collectionId: null,
       pageId: null
    };
    // Product page context for hidden fields with the "Current product" source (PRI-671).
    // The driver reads the selected variant when the form is read; this map turns its id into a title.
    window.__primy.page.product = {
-      id: "9137200365805",
-      title: "SKD LED Bulbs, Emergency Bulb Manufacturing Supply",
-      url: "https:\/\/www.chzmlighting.com\/products\/skd-bulbs",
+      id: "15522088124653",
+      title: "CHZM 12V DC Low Voltage LED Bulb with Alligator Clips \u0026 Switch for Night Market, Camping \u0026 Emergency (3W-30W)",
+      url: "https:\/\/www.chzmlighting.com\/products\/12v-dc-low-voltage-led-bulb",
       hasOnlyDefaultVariant: true,
-      selectedVariantId: "48862204362989",
+      selectedVariantId: "68249796935917",
       variants: {
-         "48862204362989": { title: "Default Title", sku: "" },
+         "68249796935917": { title: "Default Title", sku: "" },
       }
    };
    // App ID will be set by the form driver after API call
 </script>
 <!-- END app snippet -->
-<link href="https://cdn.shopify.com/extensions/01a21a2b-6c5a-7ed2-b189-513f0e9fc883/primy-form-builder-303/assets/primy-form-driver.css" media="all" rel="stylesheet" type="text/css"/>
-<script defer="" src="https://cdn.shopify.com/extensions/01a21a2b-6c5a-7ed2-b189-513f0e9fc883/primy-form-builder-303/assets/primy-form-driver.js" type="module"></script>
-</div><div class="shopify-block shopify-app-block" id="shopify-block-AamljVU9tMHJLSENyT__12016176150940211849"><script>
-  document.addEventListener('DOMContentLoaded', function () {
-    const script = document.createElement('script');
-    script.src = "https://cdn.shopify.com/extensions/01a22fbc-b184-7c82-8699-bebe12bf4625/ot-section-builder-7-112/assets/otsb-vendors.min.js";
-    script.defer = true;
-    document.body.appendChild(script);
-  });
-</script>
-<div id="otsb_trademark_t" style="display:none !important;"><div class="otsb_trademark_root">Powered by <a href="https://apps.shopify.com/ot-section-builder?utm_source=trademark&amp;utm_medium=referral&amp;utm_campaign=otsb" rel="nofollow" target="_blank">Omni Themes</a></div></div>
-<div class="otsb__root">
-<div id="otsb-popup-minimal-left"></div>
-<div id="otsb-popup-minimal-right"></div>
-</div>
+<link href="https://cdn.shopify.com/extensions/01a21a2b-6c5a-7ed2-b189-513f0e9fc883/primy-form-builder-303/assets/primy-form-driver.css" media="all" rel="stylesheet" type="text/css">
+<script defer src="https://cdn.shopify.com/extensions/01a21a2b-6c5a-7ed2-b189-513f0e9fc883/primy-form-builder-303/assets/primy-form-driver.js" type="module"></script>
 </div><script data-source-attribution="shopify.standard_actions" src="https://cdn.shopify.com/storefront/standard-actions.js" type="module"></script>
-<script id="mirror-lazy-fix">(function(){function fill(){try{var A=["data-src","data-original","data-lazy-src","lazy-src","data-echo","data-img"];document.querySelectorAll("img").forEach(function(i){if(!i.getAttribute("src")){for(var k=0;k<A.length;k++){var s=i.getAttribute(A[k]);if(s){i.src=s;break;}}}if(!i.getAttribute("srcset")){var ss=i.getAttribute("data-srcset")||i.getAttribute("data-lazy-srcset");if(ss)i.srcset=ss;}});document.querySelectorAll("img[lazy-src][src]:not([src=\"\"])").forEach(function(){});document.querySelectorAll("[lazy-src]:not(img)").forEach(function(e){var s=e.getAttribute("lazy-src");if(s&&!e.style.backgroundImage)e.style.backgroundImage='url("'+s+'")';});}catch(e){}}if(document.readyState!=="loading"){fill()}else{document.addEventListener("DOMContentLoaded",fill)}window.addEventListener("load",fill);window.addEventListener("scroll",function(){clearTimeout(window.__mlf);window.__mlf=setTimeout(fill,200)},{passive:true});setTimeout(fill,1200);setTimeout(fill,3000);})();</script></body>
+<script id="mirror-lazy-fix">(function(){function fill(){try{var A=["data-src","data-original","data-lazy-src","lazy-src","data-echo","data-img"];document.querySelectorAll("img").forEach(function(i){if(!i.getAttribute("src")){for(var k=0;k<A.length;k++){var s=i.getAttribute(A[k]);if(s){i.src=s;break;}}}if(!i.getAttribute("srcset")){var ss=i.getAttribute("data-srcset")||i.getAttribute("data-lazy-srcset");if(ss)i.srcset=ss;}});document.querySelectorAll("img[lazy-src][src]:not([src=\"\"])").forEach(function(){});document.querySelectorAll("[lazy-src]:not(img)").forEach(function(e){var s=e.getAttribute("lazy-src");if(s&&!e.style.backgroundImage)e.style.backgroundImage='url("'+s+'")';});}catch(e){}}if(document.readyState!=="loading"){fill()}else{document.addEventListener("DOMContentLoaded",fill)}window.addEventListener("load",fill);window.addEventListener("scroll",function(){clearTimeout(window.__mlf);window.__mlf=setTimeout(fill,200)},{passive:true});setTimeout(fill,1200);setTimeout(fill,3000);})();</script>
+<script>window.WP_CFG={"api":"http://206.119.177.72/wp-chzmlighting/wp-json/mirror/v1","origin":"http://206.119.177.72","brand":"chzmlighting","urlTpl":"/chzmlighting/products/__SLUG__/","cardTpl":"<a class=\"cc-card\" href=\"__HREF__\">\n<div class=\"cc-card-img\"><img alt=\"__TITLE__\" height=\"600\" loading=\"eager\" src=\"__IMG__\" width=\"600\"></div>\n<div class=\"cc-card-body\">\n<h3 class=\"cc-card-title\">__TITLE__</h3>\n<span class=\"cc-card-cta\">Request Quote <span>→</span></span>\n</div>\n</a>","titleSuffix":"CHZM Lighting","galleryTpl":"<div><img alt=\"__ALT__\" class=\"cp-main-img\" fetchpriority=\"high\" height=\"900\" id=\"cp-main\" loading=\"eager\" src=\"__SRC__\" width=\"900\"><div class=\"cp-thumb-row\"><img alt=\"__ALT__\" class=\"cp-thumb active\" onclick=\"cpSwap(this,'//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_01.jpg?v=1794297618&amp;width=900')\" src=\"__SRC__\"><img alt=\"__ALT__\" class=\"cp-thumb\" onclick=\"cpSwap(this,'//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_07.jpg?v=1794297618&amp;width=900')\" src=\"__SRC__\"><img alt=\"__ALT__\" class=\"cp-thumb\" onclick=\"cpSwap(this,'//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_02.jpg?v=1794297618&amp;width=900')\" src=\"__SRC__\"><img alt=\"__ALT__\" class=\"cp-thumb\" onclick=\"cpSwap(this,'//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_03.jpg?v=1794297618&amp;width=900')\" src=\"__SRC__\"><img alt=\"__ALT__\" class=\"cp-thumb\" onclick=\"cpSwap(this,'//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_04.jpg?v=1794297618&amp;width=900')\" src=\"__SRC__\"><img alt=\"__ALT__\" class=\"cp-thumb\" onclick=\"cpSwap(this,'//cdn.shopify.com/s/files/1/0775/2142/0525/files/chzm-12v-low-voltage-led-bulb-xq_05.jpg?v=1794297619&amp;width=900')\" src=\"__SRC__\"></div></div>","thumbTpl":"<img src=\"__SRC__\" alt=\"__ALT__\">","defaultSlug":"12v-dc-low-voltage-led-bulb"};</script>
+<script src="/chzmlighting/assets/wp-runtime.js" defer></script>
+</body>
 </html>
