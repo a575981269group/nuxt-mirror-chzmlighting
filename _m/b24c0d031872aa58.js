@@ -114,6 +114,6 @@
 
     var eventsListenerScript = document.createElement('script');
     eventsListenerScript.async = true;
-    eventsListenerScript.src = "//cdn.shopify.com/shopifycloud/storefront/assets/shop_events_listener-819172a8.js";
+    eventsListenerScript.src = "/chzmlighting/assets/products/5e/5e85f1410b936612e294.js";
     document.getElementsByTagName('head')[0].appendChild(eventsListenerScript);
 })();

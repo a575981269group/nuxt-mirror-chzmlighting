@@ -1,0 +1,412 @@
+(function () {
+  "use strict";
+
+  // Run only once even if the script is embedded twice.
+  if (window.__mooseWaOrderCartLoaded) return;
+  window.__mooseWaOrderCartLoaded = true;
+
+  // Max wa.me URL length before the itemised list is dropped from the message.
+  var SAFE_URL_LENGTH = 1800;
+
+  // Optional slot a theme can add to place the button itself.
+  var CUSTOM_POSITION_ID = "moose-wa-order-cart";
+
+  // Checkout buttons the order button is injected after. Kept narrow on purpose.
+  var CHECKOUT_SELECTOR = "[name='checkout'], .cart__checkout-button";
+
+  // Theme widgets that re-render their contents (cart drawer, item-added popup).
+  var CART_WIDGET_SELECTOR = "cart-drawer, cart-drawer-component, cart-notification";
+
+  // Cart-page regions that re-render on quantity change / remove. Observed only on /cart.
+  var CART_PAGE_SELECTOR = "cart-items, form[action$='/cart']";
+
+  var BUTTON_SELECTOR = ".wa-order-btn[data-placement='cart']";
+
+  // Marker + wrapper reference stored on each checkout anchor we injected after.
+  var BOUND_ATTR = "waOrderBound";
+  var WRAPPER_PROP = "__waOrderWrapper";
+
+  // Events many themes/apps fire after an Ajax cart change.
+  var CART_EVENTS = ["cart:updated", "cart:refresh"];
+
+  // Pre-click signals on our button: refresh the cache just before a likely click.
+  var INTENT_EVENTS = ["mouseenter", "touchstart", "focus"];
+  var onIntent = function () {}; // assigned once config is known
+
+  function getConfig() {
+    var waConfigs = window.waConfigs || {};
+    var settings = waConfigs.order_button_settings;
+    if (
+      !waConfigs.is_enabled_order_button ||
+      !settings ||
+      !settings.enableCartPlacement ||
+      !settings.phoneNumber
+    ) {
+      return null;
+    }
+    return {
+      settings: settings,
+      moneyFormat: waConfigs.money_format || "${{amount}}",
+      storeName: waConfigs.store_name || "",
+    };
+  }
+
+  var SVG_NS = "http://www.w3.org/2000/svg";
+  var CART_ICON_PATH =
+    "M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A.996.996 0 0 0 21.16 4H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z";
+
+  function buildCartSvg() {
+    var svg = document.createElementNS(SVG_NS, "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("fill", "none");
+    svg.setAttribute("aria-hidden", "true");
+    var path = document.createElementNS(SVG_NS, "path");
+    path.setAttribute("fill", "currentColor");
+    path.setAttribute("d", CART_ICON_PATH);
+    svg.appendChild(path);
+    return svg;
+  }
+
+  function isSafeHttpUrl(value) {
+    try {
+      var protocol = new URL(value, window.location.href).protocol;
+      return protocol === "https:" || protocol === "http:";
+    } catch (e) {
+      return false;
+    }
+  }
+
+  // Custom icon (http/https only) or the default SVG. DOM APIs only, no innerHTML.
+  function buildIcon(customIcon) {
+    var span = document.createElement("span");
+    span.className = "wa-order-btn__icon";
+    if (customIcon && isSafeHttpUrl(customIcon)) {
+      var img = document.createElement("img");
+      img.src = customIcon;
+      img.alt = "";
+      span.appendChild(img);
+    } else {
+      span.appendChild(buildCartSvg());
+    }
+    return span;
+  }
+
+  function cornerRadius(corner) {
+    if (corner === "soft") return "8px";
+    if (corner === "square") return "0";
+    return "14px";
+  }
+
+  function sizeZoom(size, customSize) {
+    if (size === "small") return 0.8;
+    if (size === "large") return 1.2;
+    if (size === "custom") return (Number(customSize) || 44) / 44;
+    return 1.0;
+  }
+
+  // Build one order button (wrapper div + button) with click and intent handlers attached.
+  function buildButton(config) {
+    var settings = config.settings;
+    var wrapper = document.createElement("div");
+    wrapper.className = "wa-order-btn-wrapper";
+
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "wa-order-btn wa-order-btn--" + (settings.stylePreset || "solidGreen");
+    button.setAttribute("data-placement", "cart");
+    button.style.setProperty("--wa-radius", cornerRadius(settings.buttonCorner));
+    button.style.setProperty("--wa-zoom", sizeZoom(settings.buttonSize, settings.buttonCustomSize));
+    button.appendChild(buildIcon(settings.customIcon));
+    var label = document.createElement("span");
+    label.className = "wa-order-btn__label";
+    label.textContent = settings.buttonLabel || "Order on WhatsApp";
+    button.appendChild(label);
+
+    button.addEventListener("click", function () {
+      handleButtonClick(config);
+    });
+    for (var i = 0; i < INTENT_EVENTS.length; i++) {
+      button.addEventListener(INTENT_EVENTS[i], onIntent, { passive: true });
+    }
+    wrapper.appendChild(button);
+    applyCacheToButton(button);
+    return wrapper;
+  }
+
+  // Format one cart line: "• T-shirt (Red) x2 — $40.00\n  <product url>".
+  function itemLine(core, item, moneyFormat) {
+    var variant =
+      item.variant_title && item.variant_title !== "Default Title"
+        ? " (" + item.variant_title + ")"
+        : "";
+    var line =
+      "• " +
+      item.product_title +
+      variant +
+      " x" +
+      item.quantity +
+      " — " +
+      core.formatMoney(item.final_line_price, moneyFormat);
+    var url = item.url ? window.location.origin + item.url : "";
+    return url ? line + "\n  " + url : line;
+  }
+
+  // wa.me URL for a cart, or "" when the cart is empty.
+  function buildCartUrl(config, cart) {
+    var core = window.MooseWaButton;
+    var settings = config.settings;
+    if (!cart || !cart.item_count) return "";
+
+    // Itemised list only for small carts (merchant threshold); otherwise a compact summary.
+    var threshold = Number(settings.cartItemThreshold) || 3;
+    var list = "";
+    if (cart.item_count <= threshold) {
+      list = (cart.items || [])
+        .filter(Boolean)
+        .map(function (item) {
+          return itemLine(core, item, config.moneyFormat);
+        })
+        .join("\n");
+    }
+
+    var templateVars = {
+      cart_items_list: list,
+      cart_item_count: cart.item_count,
+      cart_total: core.formatMoney(cart.total_price, config.moneyFormat),
+      cart_permalink: core.buildCartPermalink(cart),
+      store_name: config.storeName,
+    };
+
+    var text = core.renderTemplate(settings.cartMessageTemplate, templateVars);
+    var url = core.buildWaLink(settings.phoneNumber, text);
+
+    // Too long: drop the itemised list and render again.
+    if (url.length > SAFE_URL_LENGTH && list) {
+      templateVars.cart_items_list = "";
+      text = core.renderTemplate(settings.cartMessageTemplate, templateVars);
+      url = core.buildWaLink(settings.phoneNumber, text);
+    }
+    return url;
+  }
+
+  // ---- Cart cache ----
+  // The wa.me URL is built ahead of time so a click can open it synchronously
+  // (no blank tab, not blocked as a popup). Shared by all injected buttons.
+  var cartCache = null; // { url, itemCount } or null while unknown
+  var refreshing = null; // in-flight refresh promise
+  var dirty = false; // a refresh was requested while one was running
+
+  // Disable the button only when the cart is known to be empty.
+  function applyCacheToButton(button) {
+    button.disabled = !!cartCache && cartCache.itemCount === 0;
+  }
+
+  function syncButtons() {
+    var buttons = document.querySelectorAll(BUTTON_SELECTOR);
+    for (var i = 0; i < buttons.length; i++) applyCacheToButton(buttons[i]);
+  }
+
+  // Fetch /cart.js and rebuild the cache. Concurrent calls share one fetch; a call made
+  // mid-flight triggers one more fetch afterwards so the latest cart always wins.
+  function refreshCart(config) {
+    if (refreshing) {
+      dirty = true;
+      return refreshing;
+    }
+    refreshing = Promise.resolve()
+      .then(function () {
+        return window.MooseWaButton.readCart();
+      })
+      .then(function (cart) {
+        var count = (cart && Number(cart.item_count)) || 0;
+        cartCache = { url: count ? buildCartUrl(config, cart) : "", itemCount: count };
+        syncButtons();
+        return cartCache;
+      })
+      .catch(function () {
+        return cartCache; // keep the previous cache on fetch error
+      })
+      .then(function (result) {
+        refreshing = null;
+        if (dirty) {
+          dirty = false;
+          return refreshCart(config);
+        }
+        return result;
+      });
+    return refreshing;
+  }
+
+  // After a cart mutation an "empty" cache may be stale and would keep buttons disabled,
+  // so forget it until the next refresh. A non-empty cache stays usable meanwhile.
+  function invalidateEmptyCache() {
+    if (cartCache && cartCache.itemCount === 0) cartCache = null;
+  }
+
+  function openWhatsApp(url) {
+    window.open(url, "_blank", "noopener,noreferrer");
+  }
+
+  // Click: open the cached URL right away, then refresh for the next click.
+  // No cache yet (click before the first fetch finished): fetch, then open.
+  function handleButtonClick(config) {
+    if (cartCache) {
+      if (cartCache.url) openWhatsApp(cartCache.url);
+      refreshCart(config);
+      return;
+    }
+    refreshCart(config).then(function (cache) {
+      if (cache && cache.url) openWhatsApp(cache.url);
+    });
+  }
+
+  // ---- Injection ----
+  function alreadyHasButton(container) {
+    return !!(
+      container &&
+      container.querySelector &&
+      container.querySelector(".wa-order-btn-wrapper")
+    );
+  }
+
+  function isInsideCartWidget(element) {
+    return !!(element.closest && element.closest(CART_WIDGET_SELECTOR));
+  }
+
+  // True when this anchor already has our button and that button is still in the DOM.
+  function anchorHasButton(anchor) {
+    var wrapper = anchor[WRAPPER_PROP];
+    return anchor.dataset[BOUND_ATTR] === "1" && !!wrapper && wrapper.isConnected;
+  }
+
+  // Insert the button after a checkout anchor and mark the anchor.
+  function injectAfterAnchor(anchor, config) {
+    var wrapper = buildButton(config);
+    anchor.insertAdjacentElement("afterend", wrapper);
+    anchor.dataset[BOUND_ATTR] = "1";
+    anchor[WRAPPER_PROP] = wrapper;
+  }
+
+  // Inject into one scope: use its custom slot if present, else after each checkout button.
+  // skipInsideWidget lets the cart-page pass ignore anything inside a cart widget.
+  function injectIntoScope(scope, config, skipInsideWidget) {
+    var positions = scope.querySelectorAll("#" + CUSTOM_POSITION_ID);
+    var slotFound = false;
+    for (var i = 0; i < positions.length; i++) {
+      if (skipInsideWidget && isInsideCartWidget(positions[i])) continue;
+      slotFound = true;
+      if (!alreadyHasButton(positions[i])) {
+        positions[i].appendChild(buildButton(config));
+      }
+    }
+    if (slotFound) return;
+
+    var anchors = scope.querySelectorAll(CHECKOUT_SELECTOR);
+    for (var j = 0; j < anchors.length; j++) {
+      var anchor = anchors[j];
+      if (skipInsideWidget && isInsideCartWidget(anchor)) continue;
+      if (anchorHasButton(anchor)) continue;
+      injectAfterAnchor(anchor, config);
+    }
+  }
+
+  // Cart widgets (drawer / notification): inject inside each one, on any page.
+  function injectIntoCartWidgets(config) {
+    var widgets = document.querySelectorAll(CART_WIDGET_SELECTOR);
+    for (var i = 0; i < widgets.length; i++) {
+      injectIntoScope(widgets[i], config, false);
+    }
+  }
+
+  // Cart page (/cart only): inject on the page, excluding anything inside a widget.
+  function injectIntoCartPage(config) {
+    if (!/\/cart\/?$/.test(window.location.pathname)) return;
+    injectIntoScope(document, config, true);
+  }
+
+  function injectOrderButton(config) {
+    injectIntoCartWidgets(config);
+    injectIntoCartPage(config);
+  }
+
+  // Wait for the core (window.MooseWaButton) before running onReady. Gives up after ~5s.
+  function whenCoreReady(onReady) {
+    if (window.MooseWaButton) return onReady();
+    var tries = 0;
+    var timer = setInterval(function () {
+      if (window.MooseWaButton || tries++ > 50) {
+        clearInterval(timer);
+        if (window.MooseWaButton) onReady();
+      }
+    }, 100);
+  }
+
+  var config = getConfig();
+  if (!config) return;
+
+  whenCoreReady(function () {
+    var scheduled = false;
+    // widgetObserver: subtree of each cart widget (and cart-page regions on /cart).
+    // bodyObserver: direct children of <body> only, to catch widgets added after load.
+    var widgetObserver = new MutationObserver(scheduleInject);
+    var bodyObserver = new MutationObserver(scheduleInject);
+
+    var observedSelector = /\/cart\/?$/.test(window.location.pathname)
+      ? CART_WIDGET_SELECTOR + ", " + CART_PAGE_SELECTOR
+      : CART_WIDGET_SELECTOR;
+
+    // Re-queried on every run so a replaced widget node is observed again.
+    function armWidgetObserver() {
+      var targets = document.querySelectorAll(observedSelector);
+      for (var i = 0; i < targets.length; i++) {
+        widgetObserver.observe(targets[i], { childList: true, subtree: true });
+      }
+    }
+
+    // Inject with the observer paused (our own writes must not retrigger it), then refresh
+    // the cache since a mutation usually means the cart changed.
+    function runInject() {
+      widgetObserver.disconnect();
+      invalidateEmptyCache();
+      injectOrderButton(config);
+      armWidgetObserver();
+      refreshCart(config);
+    }
+
+    // Merge a burst of mutations into one run (~200ms).
+    function scheduleInject() {
+      if (scheduled) return;
+      scheduled = true;
+      setTimeout(function () {
+        scheduled = false;
+        runInject();
+      }, 200);
+    }
+
+    function onCartEvent() {
+      refreshCart(config);
+    }
+    onIntent = onCartEvent;
+
+    runInject();
+    bodyObserver.observe(document.body, { childList: true });
+
+    for (var i = 0; i < CART_EVENTS.length; i++) {
+      document.addEventListener(CART_EVENTS[i], onCartEvent);
+    }
+    // Theme editor re-renders a section (e.g. the header holding the drawer).
+    document.addEventListener("shopify:section:load", scheduleInject);
+
+    window.addEventListener("pagehide", function () {
+      widgetObserver.disconnect();
+      bodyObserver.disconnect();
+    });
+    // Back from bfcache: re-arm observers and refresh (cart may have changed meanwhile).
+    window.addEventListener("pageshow", function (event) {
+      if (!event.persisted) return;
+      armWidgetObserver();
+      bodyObserver.observe(document.body, { childList: true });
+      refreshCart(config);
+    });
+  });
+})();
