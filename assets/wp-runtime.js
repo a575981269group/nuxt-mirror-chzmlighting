@@ -28,6 +28,17 @@
         .then(function (j) {
           all = all.concat(j.items || []);
           if (page < (j.pages || 1)) { page++; next(); return; }
+          if (!all.length) {
+            grid.innerHTML =
+              '<div class="wp-empty-series" style="padding:48px 0;text-align:center">' +
+              '<h2 style="font-size:22px;margin:0 0 12px">This collection is coming soon</h2>' +
+              '<p style="opacity:.75;margin:0 0 18px">The products in this series are being prepared. Please contact our sales team for the latest catalog and wholesale pricing.</p>' +
+              '<a class="cc-card-cta" href="/chzmlighting/pages/contact/" style="display:inline-block;padding:10px 22px;border:1px solid currentColor;border-radius:8px;text-decoration:none">Send an inquiry</a>' +
+              '</div>';
+            document.querySelectorAll('.pagination, ul.pagination, .page-numbers').forEach(function (e) { e.remove(); });
+            if (C.onReady) C.onReady(grid);
+            return;
+          }
           grid.innerHTML = all.map(function (p) {
             return fill(C.cardTpl, {
               HREF: fill(C.urlTpl, { SLUG: p.slug }),
@@ -53,6 +64,34 @@
     }).join('');
     return '<h3 style="margin:32px 0 12px;font-size:20px">Specifications</h3>' +
       '<table style="width:100%;border-collapse:collapse;font-size:15px">' + rows + '</table>';
+  }
+
+  function updateSchema(p) {
+    if (!p) return;
+    var productUrl = C.origin + '/chzmlighting/products/' + encodeURIComponent(p.slug || '') + '/';
+    var productImg = p.cover || (p.gallery && p.gallery[0]) || '';
+    document.querySelectorAll('script[type="application/ld+json"]').forEach(function (s) {
+      var j; try { j = JSON.parse(s.textContent); } catch (e) { return; }
+      var arr = Array.isArray(j) ? j : [j];
+      var changed = false;
+      arr.forEach(function (x) {
+        if (!x || typeof x !== 'object') return;
+        if (x['@type'] === 'Product') {
+          x.name = dec(p.title);
+          x.sku = p.model || p.sku || '';
+          x.image = productImg ? abs(productImg) : (x.image || '');
+          x.description = p.excerpt || p.content || x.description || '';
+          x.url = productUrl;
+          if (p.brand) x.brand = { '@type': 'Brand', name: p.brand };
+          changed = true;
+        }
+        if (x['@type'] === 'BreadcrumbList' && Array.isArray(x.itemListElement)) {
+          var last = x.itemListElement[x.itemListElement.length - 1];
+          if (last) { last.name = dec(p.title); last.item = productUrl; changed = true; }
+        }
+      });
+      if (changed) s.textContent = JSON.stringify(Array.isArray(j) ? arr : arr[0]);
+    });
   }
 
   function setMeta(img, p) {
@@ -96,6 +135,7 @@
       document.title = dec(p.title) + (C.titleSuffix ? ' - ' + C.titleSuffix : '');
       var img = p.cover || (p.gallery && p.gallery[0]) || '';
       setMeta(abs(img), p);
+      try { updateSchema(p); } catch (e) { /* 结构化数据刷新失败不阻断详情图库/正文渲染 */ }
 
       var sp = document.querySelector("[data-wp-specs]");
       if (sp) {

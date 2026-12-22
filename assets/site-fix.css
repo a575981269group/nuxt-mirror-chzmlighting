@@ -1,0 +1,61 @@
+/* CHZM mirror 可访问性 / 响应式 / 对比度修复覆盖层 */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0);
+  white-space: nowrap; border: 0;
+}
+
+html, body { max-width: 100%; overflow-x: hidden; }
+
+/* 768px 平板：约束轮播项宽度，消除横向溢出 */
+@media (max-width: 1024px) {
+  .splide__track, .x-splide-track { overflow: hidden !important; }
+  .splide__slide, .x-splide-slide {
+    max-width: 100% !important;
+    flex: 0 0 100% !important;
+  }
+}
+
+/* 轮播箭头焦点可见 */
+button.splide__arrow:focus-visible,
+button[class*="splide__arrow"]:focus-visible {
+  outline: 3px solid #1f6feb !important;
+  outline-offset: 2px;
+}
+
+/* 表单占位符与次级文本对比度（WCAG AA 基线，具体色值以 axe 复核为准） */
+input::placeholder, textarea::placeholder { color: #4b5563 !important; opacity: 1; }
+.field__label, label { color: #1f2937 !important; }
+
+/* 搜索无结果 / 空目录提示 */
+.predictive-search__empty, .wp-empty-series { color: #1f2937; }
+.wp-empty-series a { color: #0a4d8c; }
+
+/* QLT-08 对比度：深色 header 给显式背景（axe 不识别渐变背景图），面包屑 #aaa 加深 */
+sticky-header.header-wrapper,
+.header-wrapper,
+.header { background-color: #111827 !important; }
+.header__inline-menu .header__menu-item,
+.header__inline-menu .header__menu-item span { color: #f9fafb !important; }
+div[style*="color:#aaa"],
+a[style*="color:#aaa"],
+div[style*="color:#999"],
+a[style*="color:#999"] { color: #4b5563 !important; }
+#news { background-color: #111827 !important; }
+#news .section-tag,
+#news .section-subtitle,
+#news .news-date,
+#news .news-date strong,
+#news .news-cat,
+#news h3,
+#news p { color: #e5e7eb !important; }
+#news .section-title { color: #f9fafb !important; }
+#news .btn-link { color: #bfdbfe !important; }
+
+/* QLT-08: 红色主按钮文字改为白色，达到 WCAG AA 对比度 */
+.oem-content .btn-primary,
+.btn-primary.btn[href$="#contact"] { color: #ffffff !important; }
+.section-soft .section-subtitle,
+#process .section-subtitle { color: #374151 !important; }
